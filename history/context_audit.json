@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-27T21:53+00:00",
+ "generated_at": "2026-11-28T14:45+00:00",
  "rules_version": 1,
- "items": 515,
+ "items": 519,
  "categories": {
   "coach_fired_or_hired": {
    "items": 3,
@@ -45,16 +45,16 @@
   },
   "motivation_or_locker_room": {
    "items": 34,
-   "graded": 28,
-   "cover_rate_vs_close": 0.536,
-   "cover_p": 0.3527,
+   "graded": 29,
+   "cover_rate_vs_close": 0.517,
+   "cover_p": 0.4263,
    "with_line_move": 29,
    "avg_line_move_toward": 0.34,
    "move_p": 0.0353,
    "candidate": false
   },
   "offensive_line_shuffle": {
-   "items": 113,
+   "items": 116,
    "graded": 100,
    "cover_rate_vs_close": 0.54,
    "cover_p": 0.2119,
@@ -65,19 +65,19 @@
   },
   "other": {
    "items": 182,
-   "graded": 158,
+   "graded": 160,
    "cover_rate_vs_close": 0.494,
-   "cover_p": 0.5632,
+   "cover_p": 0.5628,
    "with_line_move": 161,
    "avg_line_move_toward": 0.34,
    "move_p": 0.0043,
    "candidate": false
   },
   "play_caller_change": {
-   "items": 23,
-   "graded": 21,
-   "cover_rate_vs_close": 0.81,
-   "cover_p": 0.0023,
+   "items": 24,
+   "graded": 22,
+   "cover_rate_vs_close": 0.773,
+   "cover_p": 0.0053,
    "with_line_move": 23,
    "avg_line_move_toward": 1.29,
    "move_p": 0.0194,
@@ -95,9 +95,9 @@
   },
   "scheme_or_role_change": {
    "items": 30,
-   "graded": 27,
-   "cover_rate_vs_close": 0.519,
-   "cover_p": 0.4237,
+   "graded": 28,
+   "cover_rate_vs_close": 0.5,
+   "cover_p": 0.5,
    "with_line_move": 27,
    "avg_line_move_toward": 0.19,
    "move_p": 0.1814,
@@ -126,42 +126,6 @@
  },
  "recent": [
   {
-   "game_id": "2026_12_NYG_IND",
-   "team": "NYG",
-   "category": "coach_fired_or_hired",
-   "direction": "helps",
-   "seen": "2026-11-24T14:46+00:00",
-   "summary": "John Harbaugh is the head coach of the Giants and has implemented a winning makeover with roster depth.",
-   "implied_side": "away"
-  },
-  {
-   "game_id": "2026_12_ATL_MIN",
-   "team": "MIN",
-   "category": "other",
-   "direction": "helps",
-   "seen": "2026-11-24T16:20+00:00",
-   "summary": "Vikings have five of their last seven games at home after finishing their early schedule.",
-   "implied_side": "home"
-  },
-  {
-   "game_id": "2026_12_TEN_JAX",
-   "team": "TEN",
-   "category": "other",
-   "direction": "hurts",
-   "seen": "2026-11-24T20:30+00:00",
-   "summary": "Titans defense allowed scores on every drive in recent game, indicating significant defensive performance issues.",
-   "implied_side": "home"
-  },
-  {
-   "game_id": "2026_12_CAR_TB",
-   "team": "CAR",
-   "category": "offensive_line_shuffle",
-   "direction": "hurts",
-   "seen": "2026-11-24T21:17+00:00",
-   "summary": "Brady Christensen reverts to season-ending injured reserve after failing to activate within 21-day window.",
-   "implied_side": "home"
-  },
-  {
    "game_id": "2026_12_KC_BUF",
    "team": "BUF",
    "category": "other",
@@ -180,7 +144,8 @@
    "seen": "2026-11-25T00:04+00:00",
    "summary": "Broncos suspended a running back for conduct detrimental to the team ahead of Friday's matchup against Pittsburgh.",
    "implied_side": "home",
-   "line_move_toward": -2.0
+   "line_move_toward": -2.0,
+   "result_vs_close": "win"
   },
   {
    "game_id": "2026_12_SEA_SF",
@@ -199,7 +164,8 @@
    "seen": "2026-11-25T05:16+00:00",
    "summary": "Aaron Rodgers benched in favor of Mason Rudolph at QB for Broncos game.",
    "implied_side": "away",
-   "line_move_toward": 1.5
+   "line_move_toward": 1.5,
+   "result_vs_close": "loss"
   },
   {
    "game_id": "2026_12_DEN_PIT",
@@ -209,7 +175,8 @@
    "seen": "2026-11-25T05:32+00:00",
    "summary": "Steelers benched starting QB Aaron Rodgers in favor of Mason Rudolph for Week 12.",
    "implied_side": "away",
-   "line_move_toward": 1.5
+   "line_move_toward": 1.5,
+   "result_vs_close": "loss"
   },
   {
    "game_id": "2026_12_DEN_PIT",
@@ -219,7 +186,8 @@
    "seen": "2026-11-25T14:42+00:00",
    "summary": "Aaron Rodgers did not attend Steelers morning meeting after being benched; the benching decision was reportedly unpopular with players.",
    "implied_side": "away",
-   "line_move_toward": 1.5
+   "line_move_toward": 1.5,
+   "result_vs_close": "loss"
   },
   {
    "game_id": "2026_12_PHI_DAL",
@@ -412,6 +380,42 @@
    "seen": "2026-11-27T21:08+00:00",
    "summary": "Mac Jones on standby as Brock Purdy's availability uncertain with ankle injury.",
    "implied_side": "away"
+  },
+  {
+   "game_id": "2026_12_LV_CLE",
+   "team": "LV",
+   "category": "offensive_line_shuffle",
+   "direction": "hurts",
+   "seen": "2026-11-27T21:40+00:00",
+   "summary": "Jackson Powers-Johnson suffered a potentially serious injury at practice and was ruled out for Sunday.",
+   "implied_side": "home"
+  },
+  {
+   "game_id": "2026_12_WAS_ARI",
+   "team": "ARI",
+   "category": "offensive_line_shuffle",
+   "direction": "hurts",
+   "seen": "2026-11-27T21:40+00:00",
+   "summary": "Cardinals are without their primary quarterback option (Beck) and will rely on Josh Johnson.",
+   "implied_side": "away"
+  },
+  {
+   "game_id": "2026_12_SEA_SF",
+   "team": "SF",
+   "category": "play_caller_change",
+   "direction": "hurts",
+   "seen": "2026-11-27T14:32+00:00",
+   "summary": "Mac Jones starting for Brock Purdy against SEA, marking a significant QB change.",
+   "implied_side": "away"
+  },
+  {
+   "game_id": "2026_13_PHI_ARI",
+   "team": "PHI",
+   "category": "offensive_line_shuffle",
+   "direction": "hurts",
+   "seen": "2026-11-28T07:00+00:00",
+   "summary": "Eagles adjusting snap counts after tight end Dallas Goedert left Thanksgiving game.",
+   "implied_side": "home"
   }
  ]
 }

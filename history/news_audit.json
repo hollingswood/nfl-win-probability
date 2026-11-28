@@ -1,96 +1,597 @@
 {
- "generated_at": "2026-11-27T21:53+00:00",
- "signals": 20507,
- "units": 4612,
+ "generated_at": "2026-11-28T14:44+00:00",
+ "signals": 20735,
+ "units": 4640,
  "skipped": {
-  "team_unclear": 452,
+  "team_unclear": 456,
   "no_game": 544,
-  "not_game_week": 1382
+  "not_game_week": 1387
  },
  "roster_check": {
-  "match": 19320,
-  "team_mismatch": 706,
-  "not_found": 478,
+  "match": 19532,
+  "team_mismatch": 718,
+  "not_found": 482,
   "ambiguous": 3
  },
- "graded": 2217,
- "pending": 110,
+ "graded": 2236,
+ "pending": 104,
  "overall": {
-  "n": 2217,
-  "correct": 1815,
+  "n": 2236,
+  "correct": 1831,
   "pct": 81.9
  },
  "by_signal": {
   "benched": {
-   "n": 13,
-   "correct": 7,
-   "pct": 53.8
+   "n": 14,
+   "correct": 8,
+   "pct": 57.1
   },
   "doubtful": {
-   "n": 41,
-   "correct": 36,
-   "pct": 87.8
+   "n": 42,
+   "correct": 37,
+   "pct": 88.1
   },
   "expected_to_play": {
-   "n": 602,
-   "correct": 470,
+   "n": 604,
+   "correct": 472,
    "pct": 78.1
   },
   "injured_reserve": {
-   "n": 274,
-   "correct": 226,
-   "pct": 82.5
+   "n": 276,
+   "correct": 228,
+   "pct": 82.6
   },
   "out": {
-   "n": 768,
-   "correct": 692,
+   "n": 774,
+   "correct": 697,
    "pct": 90.1
   },
   "returning": {
-   "n": 350,
-   "correct": 255,
-   "pct": 72.9
+   "n": 352,
+   "correct": 257,
+   "pct": 73.0
   },
   "suspended": {
-   "n": 7,
-   "correct": 4,
-   "pct": 57.1
+   "n": 9,
+   "correct": 5,
+   "pct": 55.6
   },
   "will_start": {
-   "n": 162,
-   "correct": 125,
-   "pct": 77.2
+   "n": 165,
+   "correct": 127,
+   "pct": 77.0
   }
  },
  "qb": {
-  "n": 240,
-  "correct": 157,
-  "pct": 65.4,
+  "n": 244,
+  "correct": 160,
+  "pct": 65.6,
   "pending": 26
  },
  "rule_population": {
-  "n": 193,
-  "correct": 138,
-  "pct": 71.5,
-  "pending": 20
+  "n": 196,
+  "correct": 141,
+  "pct": 71.9,
+  "pending": 22
  },
  "official_report_agreement": {
-  "n": 1916,
-  "agree": 1413,
+  "n": 1932,
+  "agree": 1424,
   "pct": 73.7
  },
  "lead_vs_report_hours": {
-  "n": 2327,
-  "median": 23.2,
-  "share_before_report": 64.5
+  "n": 2340,
+  "median": 22.6,
+  "share_before_report": 64.2
  },
  "qb_line_move_6h": {
-  "n": 409,
-  "avg_abs_after": 0.57,
-  "avg_abs_before": 0.37,
-  "avg_after_negative_signals": -0.29
+  "n": 414,
+  "avg_abs_after": 0.59,
+  "avg_abs_before": 0.39,
+  "avg_after_negative_signals": -0.34
  },
  "rows": [
+  {
+   "seen_at": "2026-11-28T05:50+00:00",
+   "player": "David Onyemata",
+   "team": "NYJ",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_12_NYJ_MIA",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -8.8,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-28T05:50+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Jets getting much-needed defensive reinforcement with David Onyemata\u2019s return",
+     "quote": "will return Sunday against Miami after missing nearly 10 weeks",
+     "link": "https://sports.yahoo.com/nfl/articles/jets-getting-much-needed-defensive-052048067.html",
+     "player": "David Onyemata",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-28T01:07+00:00",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -4.1,
+   "line_move": {
+    "after": 0.0,
+    "before": -4.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-28T01:07+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Kyle Shanahan: Brock Purdy's ankle sprain is \"more mid than low\"",
+     "quote": "ankle injury",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-brock-purdys-ankle-sprain-is-more-mid-than-low",
+     "player": "Brock Purdy",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-11-28T01:22+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Kyle Shanahan: Brock Purdy&#39;s ankle sprain is &quot;more mid than low&quot;",
+     "quote": "ankle sprain is \"more mid than low\"",
+     "link": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-brock-purdys-ankle-010029930.html",
+     "player": "Brock Purdy",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-28T00:52+00:00",
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "signal": "returning",
+   "qb": true,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -3.9,
+   "line_move": {
+    "after": -0.0,
+    "before": 4.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-28T00:52+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Mike Macdonald on Sam Darnold, when healthy: \"I think he's done a good job\"",
+     "quote": "Quarterback Sam Darnold is back as Seattle's starter this week, after missing two games due to quad and rib injuries.",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-on-sam-darnold-when-healthy-i-think-hes-done-a-good-job",
+     "player": "Sam Darnold",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-28T00:52+00:00",
+   "player": "Jarran Reed",
+   "team": "SEA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -3.9,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-28T00:52+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Seahawks-49ers game designations: Jarran Reed out, but Leonard Williams returns",
+     "quote": "Jarran Reed out",
+     "link": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-game-designations-jarran-000204951.html",
+     "player": "Jarran Reed",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-28T00:52+00:00",
+   "player": "Leonard Williams",
+   "team": "SEA",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -3.9,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-28T00:52+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Seahawks-49ers game designations: Jarran Reed out, but Leonard Williams returns",
+     "quote": "Leonard Williams returns",
+     "link": "https://sports.yahoo.com/nfl/articles/seahawks-49ers-game-designations-jarran-000204951.html",
+     "player": "Leonard Williams",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-28T00:23+00:00",
+   "player": "Marlon Humphrey",
+   "team": "BAL",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_12_BAL_HOU",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -3.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-28T00:23+00:00",
+     "source": "team_sites_1",
+     "outlet": "Baltimore Ravens",
+     "title": "Marlon Humphrey Set to Play vs. Texans | News & Notes - Baltimore Ravens",
+     "quote": "Marlon Humphrey Set to Play vs. Texans",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRmJfQUxNRFVpNjhUX0hWWXZ0YkpaeDBVaGJ6NkFXVEE2VTVUM2RsdDU1NmwtR09UdjFYLUZfUHRyQVhqRHYydVllMnlWX2hBeXRNa1pEWnJub3NDbzZmRThqT3VxODRlUlhpWEl3Nk0xdk9jTEEtQWRtc1FhY1dDaUhPLWpkSktYeGVkRkZWZW00YmdObS1VajRQYmZ6a3JXVzhUUHh2ZndUVVZtSzhYNQ?oc=5",
+     "player": "Marlon Humphrey",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-27T22:43+00:00",
+   "player": "Johnson",
+   "team": "NO",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_12_NO_CIN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -1.7,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Saints rule TE Johnson out vs. Bengals; TE Fant questionable - ESPN",
+     "quote": "rule TE Johnson out vs. Bengals",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcU10NzlqT1JUNUVhM3JqNkJ4UUx4VmN2d2ItanBuaFc4MG5xM1ZFZzk0OUUxUUgwa3h1Z1ZDUHQ3VHlPcDJHN2hGQmhFQUZCNHhrSGJUMFFkUmtpNnI0R1o1UGFvNDNRTjZzS2hsZU9JN0hmTVV5UV9pUkpSSzBnQXR6czVuQ25UMEY2bGxfNXRjOXdVUUtvQ1NoS25nZ2RabG13?oc=5",
+     "player": "Johnson",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-27T22:23+00:00",
+   "player": "Mac Jones",
+   "team": "SF",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -1.4,
+   "line_move": {
+    "after": -4.0,
+    "before": -0.25
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "49ers rule out QB Brock Purdy (ankle), Mac Jones to start vs. Seahawks",
+     "quote": "Mac Jones to start vs. Seahawks",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/49ers-rule-out-qb-brock-purdy-ankle-mac-jones-to-start-vs-seahawks-222208865.html",
+     "player": "Mac Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mattmaiocco.bsky.social (SF)",
+     "title": "QB Brock Purdy (ankle) is ruled OUT for the 49ers\u2019 Week 12 game against the Seattle Seahawks on Sunday, 49ers coach Kyle Shanahan said. Mac ",
+     "quote": "Mac Jones will make his first start of the season",
+     "link": "https://bsky.app/profile/mattmaiocco.bsky.social/post/3n3d7w3ys4c2h",
+     "player": "Mac Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mingemi.bsky.social (DET)",
+     "title": "Mac Jones is playing this week and Drake Maye is not",
+     "quote": "Mac Jones is playing this week and Drake Maye is not",
+     "link": "https://bsky.app/profile/mingemi.bsky.social/post/3n3da4nhejste",
+     "player": "Mac Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "49ers rule out QB Brock Purdy (ankle); Mac Jones to start vs. Seahawks - Yahoo Sports",
+     "quote": "Mac Jones to start vs. Seahawks",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUJZTWh3WUNONkh3bEs3ak5EVkZzNFNXMXJ0eEhGOHl5MmFTam9OcjJrRE9WTzhXSmx6SnZzU3RkM1FvMjg5aGtNWV9lc3Z1aU5CME1pejcwSE9TRFA0Z1l6NFp6TE5Uei1SRm82X1NoN0pTSDhYZGRuMDlSY0VuelBfZU5JQno2UTJkeU83cHY3QXYwODVVX2F3NW9rWTN2VFJzT2ZGOEJnTk94R3RZSzdCcGc4NGFkTnp5dmdfcy1yVDAxcnpCYTZzMFA?oc=5",
+     "player": "Mac Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "Brock Purdy (ankle) ruled out for 49ers' game vs. Seahawks; Mac Jones to start at QB - NFL.com",
+     "quote": "Mac Jones to start at QB",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWk1Z18yMXZiQUhyMzRianhQN1huSGRnYjZDSnFGNzg2VE1DLXRsdE5xd2ZMRU5pdzkySHE2bTV6aVFuNWxwcDQ0YkZ1UTA0aEUzZTkwWmNfaEtkRk1FbFNaRVFsUVROLXN1UVJVamVQT3FiTTBYS2ctQ1lMQlBWQzlTVQ?oc=5",
+     "player": "Mac Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:59+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Brock Purdy ruled out of Seahawks vs. 49ers rematch",
+     "quote": "Mac Jones will make his first career start against the Seahawks",
+     "link": "https://sports.yahoo.com/nfl/articles/brock-purdy-ruled-seahawks-vs-224631287.html",
+     "player": "Mac Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:59+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "49ers announce Mac Jones will start vs. Seahawks, Brock Purdy is out",
+     "quote": "Mac Jones will start vs. Seahawks",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-announce-mac-jones-will-start-vs-seahawks-brock-purdy-is-out",
+     "player": "Mac Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T23:23+00:00",
+     "source": "google_qb",
+     "outlet": "ESPN",
+     "title": "49ers rule QB Brock Purdy (ankle) out; Mac Jones to start vs. Seahawks - ESPN",
+     "quote": "Mac Jones to start vs. Seahawks",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjdKZlVLek5mZ1RkQmxLU21RT0JxVk92TWxBTG9oM05tOGRaRWV6V3NIdDlFVkp1UXp6UGh3c201TnhkcWxIZlVVU0NwRVpJTERpS2dEUTlFYmlGc29zdHVnUmtZV2t6MTY4ZjZaNC1CelBxbV9XNndRVHVmYVQwY3JtUTUxSlRhTVBGZHR2NzNZYzcyVGtOLUp3?oc=5",
+     "player": "Mac Jones",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-27T22:23+00:00",
+   "player": "Jordan Watkins",
+   "team": "SF",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -1.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mattmaiocco.bsky.social (SF)",
+     "title": "49ers injury report OUT QB Brock Purdy (ankle) WR Jordan Watkins (groin) Questionable WR Mike Evans (Achilles) CB Upton Stout (shoulder, nec",
+     "quote": "OUT WR Jordan Watkins (groin)",
+     "link": "https://bsky.app/profile/mattmaiocco.bsky.social/post/3n3d7zxgxf22h",
+     "player": "Jordan Watkins",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-27T22:23+00:00",
+   "player": "Jaxon Smith-Njigba",
+   "team": "SEA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -1.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "RotoBaller",
+     "title": "Jaxon Smith-Njigba Off the Injury Report vs. 49ers - NFL News | Fantasy Football - RotoBaller",
+     "quote": "Jaxon Smith-Njigba Off the Injury Report vs. 49ers",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORnNxY3RjUmoteERQNlJoTTh3WllGVUp4Zlk1RWJwa01lOU8tc2RvUTNfTW1pZjVDN3ExZ2tRMGxwV05JOElmR0ZDWHRmRGxVT3VOS2NNUncycFNMVmRRV0N3bm9oU2NMR3dKR3JKN0VlaGl0NFBCS1ZlNElfWjFtQjBLMU1UUW5oVEVQVmUwLU10SjRTcDFLdzlqYlZyQ1BwejZJV0F0ek5mVW1f?oc=5",
+     "player": "Jaxon Smith-Njigba",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-27T22:03+00:00",
+   "player": "Jackson Powers-Johnson",
+   "team": "LV",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_12_LV_CLE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -1.1,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-27T22:03+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Raiders\u2019 Jackson Powers-Johnson suffers potentially serious injury at practice",
+     "quote": "ruled out for Sunday's game",
+     "link": "https://sports.yahoo.com/nfl/articles/raiders-jackson-powers-johnson-suffers-214010877.html",
+     "player": "Jackson Powers-Johnson",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-27T22:03+00:00",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": -1.1,
+   "line_move": {
+    "after": -4.0,
+    "before": -0.25
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-27T22:03+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Brock Purdy not practicing on Friday, putting Mac Jones in line to start",
+     "quote": "Brock Purdy will not be able to play Sunday's game against the Seahawks",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-not-practicing-on-friday-putting-mac-jones-in-line-to-start",
+     "player": "Brock Purdy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "49ers rule out QB Brock Purdy (ankle), Mac Jones to start vs. Seahawks",
+     "quote": "49ers rule out QB Brock Purdy (ankle)",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/49ers-rule-out-qb-brock-purdy-ankle-mac-jones-to-start-vs-seahawks-222208865.html",
+     "player": "Brock Purdy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mattmaiocco.bsky.social (SF)",
+     "title": "49ers injury report OUT QB Brock Purdy (ankle) WR Jordan Watkins (groin) Questionable WR Mike Evans (Achilles) CB Upton Stout (shoulder, nec",
+     "quote": "OUT QB Brock Purdy (ankle)",
+     "link": "https://bsky.app/profile/mattmaiocco.bsky.social/post/3n3d7zxgxf22h",
+     "player": "Brock Purdy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mattmaiocco.bsky.social (SF)",
+     "title": "QB Brock Purdy (ankle) is ruled OUT for the 49ers\u2019 Week 12 game against the Seattle Seahawks on Sunday, 49ers coach Kyle Shanahan said. Mac ",
+     "quote": "QB Brock Purdy (ankle) is ruled OUT for the 49ers' Week 12 game",
+     "link": "https://bsky.app/profile/mattmaiocco.bsky.social/post/3n3d7w3ys4c2h",
+     "player": "Brock Purdy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "49ers rule out QB Brock Purdy (ankle); Mac Jones to start vs. Seahawks - Yahoo Sports",
+     "quote": "rule out QB Brock Purdy (ankle)",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMUJZTWh3WUNONkh3bEs3ak5EVkZzNFNXMXJ0eEhGOHl5MmFTam9OcjJrRE9WTzhXSmx6SnZzU3RkM1FvMjg5aGtNWV9lc3Z1aU5CME1pejcwSE9TRFA0Z1l6NFp6TE5Uei1SRm82X1NoN0pTSDhYZGRuMDlSY0VuelBfZU5JQno2UTJkeU83cHY3QXYwODVVX2F3NW9rWTN2VFJzT2ZGOEJnTk94R3RZSzdCcGc4NGFkTnp5dmdfcy1yVDAxcnpCYTZzMFA?oc=5",
+     "player": "Brock Purdy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "Brock Purdy (ankle) ruled out for 49ers' game vs. Seahawks; Mac Jones to start at QB - NFL.com",
+     "quote": "ruled out for 49ers' game vs. Seahawks",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQWk1Z18yMXZiQUhyMzRianhQN1huSGRnYjZDSnFGNzg2VE1DLXRsdE5xd2ZMRU5pdzkySHE2bTV6aVFuNWxwcDQ0YkZ1UTA0aEUzZTkwWmNfaEtkRk1FbFNaRVFsUVROLXN1UVJVamVQT3FiTTBYS2ctQ1lMQlBWQzlTVQ?oc=5",
+     "player": "Brock Purdy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:59+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Brock Purdy ruled out of Seahawks vs. 49ers rematch",
+     "quote": "Brock Purdy ruled out of Seahawks vs. 49ers rematch",
+     "link": "https://sports.yahoo.com/nfl/articles/brock-purdy-ruled-seahawks-vs-224631287.html",
+     "player": "Brock Purdy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:59+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "49ers announce Mac Jones will start vs. Seahawks, Brock Purdy is out",
+     "quote": "Brock Purdy is out",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-announce-mac-jones-will-start-vs-seahawks-brock-purdy-is-out",
+     "player": "Brock Purdy",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-27T22:03+00:00",
+   "player": "Shelby Harris",
+   "team": "NYG",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_12_NYG_IND",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -1.1,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-27T22:03+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Giants-Colts Friday injury report: Abdul Carter expected to play",
+     "quote": "without starting defensive tackle Shelby Harris",
+     "link": "https://sports.yahoo.com/nfl/articles/giants-colts-friday-injury-report-211219566.html",
+     "player": "Shelby Harris",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Giants Injury Report: Shelby Harris Out, Abdul Carter Good to Go Sunday https://www.si.com/nfl/giants/onsi/giants-shelby-harris-out-abdul-ca",
+     "quote": "Shelby Harris Out",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n3d7fcgrr22r",
+     "player": "Shelby Harris",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-11-27T21:23+00:00",
    "player": "Mason Rudolph",
@@ -137,6 +638,16 @@
      "title": "For the #AZCardinals, QB Carson Beck and OL Jon Gaines are out for Sunday's game. TE Hunter Long, LB Karson Sharar, and LB Cody Simon are qu",
      "quote": "QB Carson Beck and OL Jon Gaines are out for Sunday's game",
      "link": "https://bsky.app/profile/darrenurban.bsky.social/post/3n3d3lyd53k2t",
+     "player": "Jon Gaines",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-28T00:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Cardinals injury report: QB Carson Beck, OL Jon Gaines ruled out - Yahoo Sports",
+     "quote": "QB Carson Beck, OL Jon Gaines ruled out",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTjZoR1h2cjhSMVNNQTBEdW4yRkt6ajR1cmNsTElqbEpQaVZ3SlRmeGdFOWJ0NzZKaDVUaDlhbzVVWTVRSmRDaU43aW1TanpYSWk5TndELWh4aXJjZy0yaW9NRno0WlMxQnJ0OTBORG5UWUVRUkt3NktxMkJzWjhHY2hVU2tianpVOXRpcGlKQQ?oc=5",
      "player": "Jon Gaines",
      "signal": "out"
     }
@@ -212,6 +723,76 @@
      "title": "NFL injury tracker Week 12: Latest news, fantasy implications as Brock Purdy (ankle) misses practice again; Justin Herbert (concussion) remains in protocol; Parker Washington (shoulder), Bhayshul Tuten (ankle/foot) ruled out",
      "quote": "Bhayshul Tuten (ankle/foot) ruled out",
      "link": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-12-latest-news-fantasy-implications-as-brock-purdy-ankle-misses-practice-again-justin-herbert-concussion-remains-in-protocol-parker-washington-shoulder-bhayshul-tuten-anklefoot-ruled-out-210030008.html",
+     "player": "Bhayshul Tuten",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:03+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Jaguars Bhayshul Tuten Out For Titans Game",
+     "quote": "list running back Bhayshul Tuten as out for Sunday's game",
+     "link": "https://sports.yahoo.com/nfl/articles/jaguars-bhayshul-tuten-titans-game-213000714.html",
+     "player": "Bhayshul Tuten",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "NFL injury tracker Week 12: Latest news, fantasy implications as Brock Purdy (ankle) misses practice again; Justin Herbert (concussion) remains in protocol; Parker Washington (shoulder), Bhayshul Tuten (ankle/foot) ruled out - Yahoo Sports",
+     "quote": "ruled out",
+     "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQa1JZT0pia2N4LXVNZklTTG9tNFJNcGZVcEJ5MmpFLVpNQm1BREJES2ROVk5PNjBuMjhtaklibE1saE10RWR6a3F3UUdLcHdJcGcwWDkwNFUzNzVSRnY1aEozbXFIcEcyYUZYUGQ1OUxib1duZmhWWEtjNExaSk1wUnFNVU1nTVY3dkZWSzJhcl9oSU9wR2tRUndsWlRUeEh5UUVXcDFoSWFTVE82UHhoeElhNDBOMjd3akhfMnV1c0dEQWFlMHFrNFAweFBYb2ZLSUZOeC1ZYWdzbXBSVzh5MnNFcklaSnVsbm9PTWFYanhSVURYZm5ROFM1WGtDTWVHWUxQZ1JORnFxdUNPTExhb1pVX0hkdnlwenU5YmZMX1IxMU0wLXgyZHRkQVVEVWloSTA0b3lXTzkweVkzMGswcXY2Mk9jY01CQ2RlUjZrMkVpMGVtQnVxTmU5dnI5SVpmcERscF9IYndid2UwY3hJTUpnbExINHJFejNMRXRPUQ?oc=5",
+     "player": "Bhayshul Tuten",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-28T00:00+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "NFL injury tracker Week 12: Latest news, fantasy implications as Brock Purdy (ankle), Justin Herbert (concussion) ruled out; Parker Washington (shoulder), Bhayshul Tuten (ankle/foot) out for Sunday - Yahoo Sports",
+     "quote": "Parker Washington (shoulder), Bhayshul Tuten (ankle/foot) out for Sunday",
+     "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNRzhNaG1YZVNzWnV2Vy1jN2ZrV0hYMXIwS1lRZEJPcHJBbENQenJ6b0RuSW0wQ3JXbE40Qk16d3FKYkJ2clJxT3R4UlRWczZ2djJrWW4ydHdHTnFCY0lRUk0ya1RrYmptTVZiSGxCX1dhZDZsSmJOamItOEZ1MkhVQW5xOTFpM3lEYzYtNEItWVp3VXFTUFBCd2pmMThQdXdlUkFxYkZQdzdhbmtSZ3NrVlVNWDBrdEIxV0JJQ2JXcG1wTmFlN1V0aDh3N3B3b0pYSHNodTdmUzFCRVlLRnVCMUhaZlhkOU8xbXlUdk05QnlvckRzWUZvNUtfWC1JY2duSHNFeWRBajVmbEFldDZUazR2VWl3Z2tEZ2pfazhFb3R1c1RwQ1hmMzVURGVEQTh6VUNnOUpmeU5uNnBta09Qc1VzeVVEVnByc09NYnJpM00wWWFpRFJaUzhSYw?oc=5",
+     "player": "Bhayshul Tuten",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-28T00:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jaguars\u2019 Bhayshul Tuten, Parker Washington officially ruled out for Titans tilt - Yahoo Sports",
+     "quote": "Jaguars' Bhayshul Tuten, Parker Washington officially ruled out for Titans tilt",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWpKSTRabld3TFg2c2pqNGljVzA4a3Qwcm16UVYtbzVaOE8ydDQxaGoyT25PX1dSOEVTUVIwTHBCeHd4VzdMOUlvY19mUVVKd0JIRWlwZ0NCVF9mN01KSVdZVnNKd0J5VFJ3MFNTc2xoUVpxWU8yNkllNlBBR05MOFN4VnRBVjVCTUNCWk5senFyb2lIV2tqdA?oc=5",
+     "player": "Bhayshul Tuten",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-28T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Bhayshul Tuten injury update, fantasy football impact: Jaguars RB misses NFL Week 12 vs. Titans - Yahoo Sports",
+     "quote": "Jaguars RB misses NFL Week 12 vs. Titans",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2ZHNFdaWkd1TjVUNk9pazdGNXk5aGhEUUNrUi1mT3h6dUxXQm1nem9VRUVjN3czZlJLSmp0TFh1MnBHSXh3Vm1qRHZDcWVHMDZmNVQ2djBIMVN3Y2ZUcTQtdUNvSzE2bXQ4YUpoa0F3SDhIWC15X3RpNlZvM2Z4WGZfUnUtZFpXLVpTQXY0bFgtZjlCRUh0cmVqMA?oc=5",
+     "player": "Bhayshul Tuten",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-28T07:53+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jaguars Rule Out Bhayshul Tuten vs. Titans, Joining Parker Washington on Sideline - Yahoo Sports",
+     "quote": "Jaguars Rule Out Bhayshul Tuten vs. Titans",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNnUydlNXZXJvUkVaYnRoOFlubENmUmxxRHJldUFoLXNpR3N4ZnRKSEpmV051UUNCMDZpbjBKU1h1aGpENUt4dEo2dThXZWVnQXgzeGEwZ19FVEE0ZS1qTC1aLVUxWTA3a3NmVlFrenJKTDJ1OU9oUmRGUTlUS01TWmpuSlJvUlY3cDdR?oc=5",
+     "player": "Bhayshul Tuten",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-28T08:48+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Sports",
+     "title": "Jaguars rule out Bhayshul Tuten (foot/ankle) - NBC Sports",
+     "quote": "rule out Bhayshul Tuten (foot/ankle)",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXU1d3lfZndmWVQ0WVp3TnBhd194RUF0NE5mWHNEU2NJalRnWlBJU2VrQVkyWmFVS25aOVF5d0NoNTJHVXY2UTlRRGpHTnl4ejdfQ0ozMmF3X2s1VkY1WXp3WVlzUDlfN3B1TlhaQTg5Unc5Y0tKY1FubUdvV0swQ3diMlo5Yk04UndWaGxXcVZzZjIwYjJIRFBiVC12cTJNa2RzYUMzOHJaajFR?oc=5",
      "player": "Bhayshul Tuten",
      "signal": "out"
     }
@@ -519,6 +1100,16 @@
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-rule-out-wr-jahan-dotson-lg-matthew-bergeron",
      "player": "Matthew Bergeron",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:59+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Falcons vs. Vikings injury report: Matthew Bergeron, four others ruled out",
+     "quote": "Matthew Bergeron, four others ruled out",
+     "link": "https://sports.yahoo.com/nfl/articles/falcons-vs-vikings-injury-report-224234947.html",
+     "player": "Matthew Bergeron",
+     "signal": "out"
     }
    ]
   },
@@ -532,7 +1123,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -46.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -649,6 +1243,16 @@
      "link": "https://sports.yahoo.com/nfl/articles/christian-barmore-questionable-patriots-alijah-182954220.html",
      "player": "Alijah Vera-Tucker",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-27T23:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Christian Barmore questionable for Patriots, Alijah Vera-Tucker will travel to L.A. - Yahoo Sports",
+     "quote": "Alijah Vera-Tucker will travel to L.A.",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSV82TnM3QUd0WkhnZkhyZkl5bWtJdS1nQ1hYTW9ZLTBpWGVJT3ZQV0hqakFpSXFVb1JXM3FRa01IUWRVNnl2UGxlTWlSQ3lLYWd4S01fZjJuYmR1a3NsVDg1VTJVOGYzbS1rQ21Cc0tYTnlxcm9EMFNkbVVWbXNhcE5wa3hfSW55dkFWeWFvUWxMempfQXB5MllqeWNXaXlI?oc=5",
+     "player": "Alijah Vera-Tucker",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -712,6 +1316,16 @@
      "title": "Commanders vs. Cardinals Friday injury report: Key cornerback to miss second straight game",
      "quote": "formally ruled cornerback Amik Robertson out",
      "link": "https://sports.yahoo.com/nfl/articles/commanders-vs-cardinals-friday-injury-210451879.html",
+     "player": "Amik Robertson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T23:23+00:00",
+     "source": "team_sites_4",
+     "outlet": "Washington Commanders",
+     "title": "Game status | Amik Robertson ruled out vs. Cardinals - Washington Commanders",
+     "quote": "Amik Robertson ruled out vs. Cardinals",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSeUZIX2hOU0hBQ1J3dGpCLWI1MVdIeG8yc1JoX1ByTEVlRmJlX0V1VWtZRE5wbV9rVWc0dTlXb0JWa0xjMWt1cXRhSmRQbnhiaGFMU1dELTZQYUxmbnBmdGVUQk8yYl9ZSjF6WGctcnRXMmVYeU5Ld0NWNFE?oc=5",
      "player": "Amik Robertson",
      "signal": "out"
     }
@@ -794,6 +1408,16 @@
      "link": "https://sports.yahoo.com/nfl/articles/omar-cooper-jets-return-comes-172736959.html",
      "player": "Omar Cooper",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "New York Jets",
+     "title": "Jets Notebook | WR Omar Cooper Jr. Ruled Out vs. Dolphins, DT Help Could be on the Way - New York Jets",
+     "quote": "WR Omar Cooper Jr. Ruled Out vs. Dolphins",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdGhhNmJ4QUhnYm1xa193ZGFMQm9UbzE5b3paTmVBYlA2RmR2X0RfYlRsS2swUy1PMTduMUFaaWJfSFJJeXJMVlRNQzRJZnFxOWtDWjNuNjkxdkNKV3lVem5sM1JLcUV4Y08xTDhISFpNTTdBVV9jaFJLLVFiOVFyZ3doX2Y1NlVvcDBDcVlTaFBrRmdYY21fRTh3?oc=5",
+     "player": "Omar Cooper Jr.",
+     "signal": "out"
     }
    ]
   },
@@ -807,7 +1431,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 4.3,
-   "line_move": null,
+   "line_move": {
+    "after": -0.5,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -818,6 +1445,76 @@
      "title": "Justin Herbert remains in concussion protocol as DJ Uiagalelei prepares for start - The Sporting Tribune",
      "quote": "DJ Uiagalelei prepares for start",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSHJ2Sll4WkFhSkhnT0JzSFhUcWhXLVBGblJva3NJVDhkQnQzRGRWUjNBLUwxYTdnNlpsQ1hDcmxVRTVXQUN0Tm5LSDdFNG9lZ1pFeHlKTUk4VW8xMEthQnd4ZFpZZzVMMHRRTGlXd3ZtdjJWSUxwNFNFVGpaWGFqV2Y5MWRGemNLNDNYOVU0Ykl6S0ZybHRZN05nbWRYa1BsaGRZSDZPUzNaT1lzMUtzNmZPcGxCdU9nc1VqUnJLcUtLUlhMV0E?oc=5",
+     "player": "DJ Uiagalelei",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Chargers QB Justin Herbert (concussion) to miss Week 12, DJ Uiagalelei to make first NFL start vs. Patriots",
+     "quote": "DJ Uiagalelei to make first NFL start vs. Patriots",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-qb-justin-herbert-concussion-to-miss-week-12-dj-uiagalelei-to-make-first-nfl-start-vs-patriots-221722717.html",
+     "player": "DJ Uiagalelei",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "The New York Times",
+     "title": "Chargers QB Justin Herbert ruled out with concussion; DJ Uiagalelei to start vs. Patriots - The New York Times",
+     "quote": "DJ Uiagalelei to start vs. Patriots",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlRIZ2ptcS1lZDZsbkw4Q1d5SHMwbEdHQXlmTkl4aWNKOFZ3T3JJQ2pSQXVTUEc5andlejRCVkxJMktGdHhIQVFLYTNpTks0bEs3UjRmNkwtOFhLcUxmUmJNXzJINURhblRsb2NjckE3UW1acng3WjFKWk1yOEdrVUhxbVNQNDVIV0hYM3Q5SXdMVm82aWNrODZmb2V5UUVLOEFtVHpjZ1ozYWJUQWhN?oc=5",
+     "player": "DJ Uiagalelei",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "Chargers' Justin Herbert (concussion) ruled out; DJ Uiagalelei to make first career start vs. Pats - NFL.com",
+     "quote": "DJ Uiagalelei to make first career start vs. Pats",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM19kUE95c2xkM3d3Y01YUXJPeVBSVVFaVmtkbVB3TmxGckZNLTZwT09hYVQ3dDhpQXdhY2ptMkotc3ZXMmdHMEpBNVJyVVFDTDdmOUp6NkhOZzNWS2dZbWI1RDJDanA1dGp2ZW5oVnBSQUIweTB2Rl9PMEZLV08xakNRb1FCMmdNMmVwVHZZcVAydzlxeWpFeThIYnd1LVNJdjduZFZWZnl1amhLYlVmWXNLUmJpRVByUTJn?oc=5",
+     "player": "DJ Uiagalelei",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Chargers QB Justin Herbert (concussion) to miss Week 12, DJ Uiagalelei will make first NFL start vs. Patriots - Yahoo Sports",
+     "quote": "will make first NFL start vs. Patriots",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObjI5Vmt1SmcxNzczWnB6THNaemIxTkJaQTFsVU5yU1Z1S0dIOUtRb0lpS2tiSjZPZkRiQVZ4U0p6ZE9tZi1JcUhRT3JYbTlhN0hXdnE0cGdoSmlQSGtMU0Mxb3Q0UzZVbjM5VENHOUpNN3hXcjJvNE42SXVSVHVSTjdpVEFmb2x5dWJ2UTdtMUtuR3dEYjVRaFBxRXZYN3lHRkZTME5hUXppbzhPT1pybVNFcXdCSjdxMVBIVXBmRTR3cHNmZjY1Z3UtZ3RWbVlpOEVOYVVRblJHVWQ3TkdtbnZHWWRmbG90emtuV3RPd01Vek9TTDZkRzZDS0lUWURt?oc=5",
+     "player": "DJ Uiagalelei",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "KSL News",
+     "title": "Chargers QB Justin Herbert ruled out with concussion. DJ Uiagalelei will make first NFL start - KSL News",
+     "quote": "will make first NFL start",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHFsMnNTLS1WZDBvRk9zRkczZEExMkJwMzhENlh6OFlFWC1NbHRzWk5KUi1BU1VlWDhmcmh6YUFjdWVxMHh0SUR1dFh2R1dHRGdibko4NHA5azJZc1ZId3VaWGlYVE95d01DY29kajQxNmVmWUQzdVdVakY5MEM1ZFpNaVVNY1RrWTBoMFpNMEphRHdjemtTcmtpc2tBSDlzay1HNFQ2ZUVyeWl2SjV4ZjJDNzFyYXBsdXRrWmZ4cENDcTdtTWNUSA?oc=5",
+     "player": "DJ Uiagalelei",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "The Killeen Daily Herald",
+     "title": "Chargers QB Justin Herbert ruled out with concussion. DJ Uiagalelei will make first NFL start - The Killeen Daily Herald",
+     "quote": "will make first NFL start",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPQTdIa0xXalJBNk1IZ2ExVTJfQU5QT1QydEk4SUdud3V0eGRCMHZuZHhaUTRCdERqb3lZUUlTRHdQMjBIX2ZFUGRvelZZYmpzdFZuS3RneTdVYkJaYlVvNHpzTUhWc1cydW5HU2lzN1VMU05zb25tM1ozYi1zTUNWOWZvUjlvN3dhM2F4NU1YQ3lWNFRHVUFGczd1dlRlSEhKMmQtbVBRT3dsYlRkSjFrMFJRQ284dDlWcHZzaTVISXMwczZ1TXJpMld6MmI4aV9BbTYtZWZPYlpReDFCVjdpT05JajBXd3RUTFVrQjNySzVFZEpSQ19ycVlYR2puN0RrSk9N?oc=5",
+     "player": "DJ Uiagalelei",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Chargers QB Justin Herbert (concussion) to miss Week 12, DJ Uiagalelei will make first NFL start vs. Patriots",
+     "quote": "will make his first NFL start in Herbert's place",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-qb-justin-herbert-concussion-to-miss-week-12-dj-uiagalelei-will-make-first-nfl-start-vs-patriots-223704177.html",
      "player": "DJ Uiagalelei",
      "signal": "will_start"
     }
@@ -1062,6 +1759,16 @@
      "title": "NFL Insider Gives Hopeful Update on Brock Purdy\u2019s Ankle Injury - Yahoo Sports",
      "quote": "Hopeful Update on Brock Purdy's Ankle Injury",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZDlGaWFiSEo3UUdmWndNMUJ0TlNpSDdNRE1TNkJ4bTRxNlF2QkRQZDRLTDhIT0tSVEp1RXRGMFVBb2JBTDA1Sy14YlhCaVRlWjIxY25Zc1lDOHJaZXIyMUdzdHdIUFo2Qk5ZVDU0WGxNN3NfOW96WnhmU3NxZGgyZjhseG9JMWxPN0tHMw?oc=5",
+     "player": "Brock Purdy",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mattmaiocco.bsky.social (SF)",
+     "title": "Kyle Shanahan said Brock Purdy does not need surgery. He says he's optimistic about Purdy playing next week. But he said he was optimistic e",
+     "quote": "optimistic about Purdy playing next week",
+     "link": "https://bsky.app/profile/mattmaiocco.bsky.social/post/3n3da4g37vc2h",
      "player": "Brock Purdy",
      "signal": "expected_to_play"
     }
@@ -1543,6 +2250,16 @@
      "link": "https://sports.yahoo.com/nfl/articles/thursday-saints-vs-bengals-injury-234815054.html",
      "player": "Juwan Johnson",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:03+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Saints rule TE Juwan Johnson out vs. Bengals; TE Noah Fant questionable - ESPN",
+     "quote": "rule TE Juwan Johnson out vs. Bengals",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYkZtYkVrUDlPSXZ2a0NZTk42UHNpYzBXRHl2V0hkeXVsUGQwSnRjcllmV2RLc29SdE5NT2VGMFY3UDFuekhRdm9ZcTdfZUMyeVdWRE9FcnBQMWY3WXlZSWRvYUhZNktJbmZkZTdudHRBbG5ycGwtUHozRmFhTlluVk11aDMyMzYyWEVCQWEySE5tcUlfc1ctSEh2N0l4WUhyTjNLaw?oc=5",
+     "player": "Juwan Johnson",
+     "signal": "out"
     }
    ]
   },
@@ -1610,7 +2327,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -26.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1720,7 +2440,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -23.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1810,7 +2533,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -22.7,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2443,6 +3169,36 @@
      "link": "https://bsky.app/profile/nateatkins.bsky.social/post/3n36yo4wb6c2u",
      "player": "Bill Murray",
      "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-11-28T08:48+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Rams guard Bill Murray out for season after torn Achilles in first career start",
+     "quote": "out for season after torn Achilles",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-guard-bill-murray-out-for-season-after-torn-achilles-in-first-career-start",
+     "player": "Bill Murray",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-11-28T09:03+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Rams guard Bill Murray out for season after torn Achilles in first career start",
+     "quote": "out for season after torn Achilles",
+     "link": "https://sports.yahoo.com/nfl/articles/rams-guard-bill-murray-season-084133862.html",
+     "player": "Bill Murray",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-11-28T12:43+00:00",
+     "source": "google_context",
+     "outlet": "The Big Lead",
+     "title": "Rams\u2019 Bill Murray suffers brutal injury blow after first NFL start - The Big Lead",
+     "quote": "suffers brutal injury blow after first NFL start",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RbXp5SDhYaU90MUg4Wk95TzdnQ1BPTGJnUk9EbXlhdWd0YWw5TGpQdk1DdlhDTkV6SGVBVFRjRmY5S3AxQ0l5R1l2aGY4bXllVXNDcjlIRENFYU42WmQ5ekdSS3JkSzRzZEZkeEFKREdRR2dWZ2c?oc=5",
+     "player": "Bill Murray",
+     "signal": "injured_reserve"
     }
    ]
   },
@@ -2525,6 +3281,26 @@
      "title": "Why the Seahawks are turning back to quarterback Sam Darnold vs. the 49ers - ESPN",
      "quote": "Seahawks are turning back to quarterback Sam Darnold vs. the 49ers",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQei1jTGVQR19QcEdkcXd4RjJLNE1ET1VBb181RjdvSTRGR3hGX0kteDJtbDl2UmtzbVdJV0x0cWlrS0tlbFVMV0NEbmV1Ni1XcEptY2NMRkctYXZ6UG0zaDFlVjdxelM3cjlxbFZMMjJNTkMxd1ZMUGVJN01ZYWFaTndtSkIySmtlOEc3T3NHM3Q1LUdHTFVHcTdNYw?oc=5",
+     "player": "Sam Darnold",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Sam Darnold officially off injury report, set to start vs. 49ers",
+     "quote": "officially off injury report, set to start vs. 49ers",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sam-darnold-officially-off-injury-report-set-to-start-vs-49ers",
+     "player": "Sam Darnold",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Sam Darnold officially off injury report, set to start vs. 49ers",
+     "quote": "officially back",
+     "link": "https://sports.yahoo.com/nfl/articles/sam-darnold-officially-off-injury-222244433.html",
      "player": "Sam Darnold",
      "signal": "will_start"
     }
@@ -2650,7 +3426,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -1.9,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2685,7 +3464,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -1.9,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2730,6 +3512,36 @@
      "title": "Giants injury news: Abdul Carter should be \u2018fine\u2019 despite missing practice",
      "quote": "Abdul Carter should be 'fine' despite missing practice",
      "link": "https://sports.yahoo.com/nfl/articles/giants-injury-news-abdul-carter-212820995.html",
+     "player": "Abdul Carter",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-27T22:03+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Giants-Colts Friday injury report: Abdul Carter expected to play",
+     "quote": "expected to play",
+     "link": "https://sports.yahoo.com/nfl/articles/giants-colts-friday-injury-report-211219566.html",
+     "player": "Abdul Carter",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Giants Injury Report: Shelby Harris Out, Abdul Carter Good to Go Sunday https://www.si.com/nfl/giants/onsi/giants-shelby-harris-out-abdul-ca",
+     "quote": "Abdul Carter Good to Go Sunday",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n3d7fcgrr22r",
+     "player": "Abdul Carter",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-28T11:23+00:00",
+     "source": "google_context",
+     "outlet": "NBC Sports",
+     "title": "Abdul Carter (calf/illness) cleared to play Wk 12 - NBC Sports",
+     "quote": "cleared to play Wk 12",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZER4Qkh2cjFydGtBNGw2LWpyZ0Jhc2RncHlCLVV3R2JMQnQ0LUhXY2N3S3NmNndaUVItV0l2bVRGamIydU83Y3dkT1hNemJxbWR6RkUzcEdiM0xzUTJmN29uX0N3Y00tNmZfdUg2RzdfbUg2WDlNelZoZUZ1SS1FWl85VmJFV2g1TVk3aTNOYmFQM1FOQXBjZkdWRmJzQjJSSDFScUF6Rm1nb0JoYjRyWUV6dw?oc=5",
      "player": "Abdul Carter",
      "signal": "expected_to_play"
     }
@@ -3260,6 +4072,76 @@
      "link": "https://sports.yahoo.com/nfl/articles/los-angeles-chargers-news-d-145000444.html",
      "player": "Justin Herbert",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Chargers QB Justin Herbert (concussion) to miss Week 12, DJ Uiagalelei to make first NFL start vs. Patriots",
+     "quote": "Chargers QB Justin Herbert (concussion) to miss Week 12",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/chargers-qb-justin-herbert-concussion-to-miss-week-12-dj-uiagalelei-to-make-first-nfl-start-vs-patriots-221722717.html",
+     "player": "Justin Herbert",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "The New York Times",
+     "title": "Chargers QB Justin Herbert ruled out with concussion; DJ Uiagalelei to start vs. Patriots - The New York Times",
+     "quote": "Chargers QB Justin Herbert ruled out with concussion",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVlRIZ2ptcS1lZDZsbkw4Q1d5SHMwbEdHQXlmTkl4aWNKOFZ3T3JJQ2pSQXVTUEc5andlejRCVkxJMktGdHhIQVFLYTNpTks0bEs3UjRmNkwtOFhLcUxmUmJNXzJINURhblRsb2NjckE3UW1acng3WjFKWk1yOEdrVUhxbVNQNDVIV0hYM3Q5SXdMVm82aWNrODZmb2V5UUVLOEFtVHpjZ1ozYWJUQWhN?oc=5",
+     "player": "Justin Herbert",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "Chargers' Justin Herbert (concussion) ruled out; DJ Uiagalelei to make first career start vs. Pats - NFL.com",
+     "quote": "Chargers' Justin Herbert (concussion) ruled out",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNM19kUE95c2xkM3d3Y01YUXJPeVBSVVFaVmtkbVB3TmxGckZNLTZwT09hYVQ3dDhpQXdhY2ptMkotc3ZXMmdHMEpBNVJyVVFDTDdmOUp6NkhOZzNWS2dZbWI1RDJDanA1dGp2ZW5oVnBSQUIweTB2Rl9PMEZLV08xakNRb1FCMmdNMmVwVHZZcVAydzlxeWpFeThIYnd1LVNJdjduZFZWZnl1amhLYlVmWXNLUmJpRVByUTJn?oc=5",
+     "player": "Justin Herbert",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:23+00:00",
+     "source": "google_qb",
+     "outlet": "Los Angeles Times",
+     "title": "Justin Herbert remains in concussion protocol, will not play against Patriots - Los Angeles Times",
+     "quote": "Justin Herbert remains in concussion protocol, will not play against Patriots",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeWxVRHhIejVRaHFjRWE5ZURudG4tczRLb2tKNXlNWUJXSmp5Y05PLVNtdU01YWZCZVlCN0RDc215VW1wYWp4TGZ0c1oxazVKMllqYTB6TU5WU3kxdjBBXzI4dXRZNlp5ZnR3QmJOelpOUXc1VTlCN01RY21XRm1NcjZiQ3dpWXRFWHExWDYyNzNGNkJRclRvb016N0QtampWdGFOSlZ3STNGMkQxc3VBWDRkUFVRZ2pRdlE?oc=5",
+     "player": "Justin Herbert",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "Fantasy Footballers Podcast",
+     "title": "Justin Herbert Ruled out for Sunday's game versus New England - Fantasy Footballers Podcast",
+     "quote": "Ruled out for Sunday's game versus New England",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUhUeHBiRzVDUVllZGlUdlRQSm1NVW5LbTcwSE9QaGZ0UUhyb3R4SjZtaDBwZ2FUTENMV0NrUVdhT0RTeDh4RmZ2VXVyUXJvMXh1S0ZXQ1QwSkZXaWZoZHhYZU1EWmJjb0JmakVVX2JuR0xITTJhVkxsdjhrYjhzQThqN2sxbVp5RnI0V3ptY3VEVjZUVFpyZERKM0haT1B1bksxSXYzRnl5N1cxU2lsUA?oc=5",
+     "player": "Justin Herbert",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Chargers QB Justin Herbert (concussion) to miss Week 12, DJ Uiagalelei will make first NFL start vs. Patriots - Yahoo Sports",
+     "quote": "to miss Week 12",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObjI5Vmt1SmcxNzczWnB6THNaemIxTkJaQTFsVU5yU1Z1S0dIOUtRb0lpS2tiSjZPZkRiQVZ4U0p6ZE9tZi1JcUhRT3JYbTlhN0hXdnE0cGdoSmlQSGtMU0Mxb3Q0UzZVbjM5VENHOUpNN3hXcjJvNE42SXVSVHVSTjdpVEFmb2x5dWJ2UTdtMUtuR3dEYjVRaFBxRXZYN3lHRkZTME5hUXppbzhPT1pybVNFcXdCSjdxMVBIVXBmRTR3cHNmZjY1Z3UtZ3RWbVlpOEVOYVVRblJHVWQ3TkdtbnZHWWRmbG90emtuV3RPd01Vek9TTDZkRzZDS0lUWURt?oc=5",
+     "player": "Justin Herbert",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-27T22:43+00:00",
+     "source": "google_injury",
+     "outlet": "KSL News",
+     "title": "Chargers QB Justin Herbert ruled out with concussion. DJ Uiagalelei will make first NFL start - KSL News",
+     "quote": "ruled out with concussion",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOHFsMnNTLS1WZDBvRk9zRkczZEExMkJwMzhENlh6OFlFWC1NbHRzWk5KUi1BU1VlWDhmcmh6YUFjdWVxMHh0SUR1dFh2R1dHRGdibko4NHA5azJZc1ZId3VaWGlYVE95d01DY29kajQxNmVmWUQzdVdVakY5MEM1ZFpNaVVNY1RrWTBoMFpNMEphRHdjemtTcmtpc2tBSDlzay1HNFQ2ZUVyeWl2SjV4ZjJDNzFyYXBsdXRrWmZ4cENDcTdtTWNUSA?oc=5",
+     "player": "Justin Herbert",
+     "signal": "out"
     }
    ]
   },
@@ -3344,7 +4226,10 @@
     "after": 0.0,
     "before": -1.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": true,
    "evidence": [
     {
@@ -3443,7 +4328,10 @@
     "after": 0.0,
     "before": -0.75
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": true,
    "evidence": [
     {
@@ -3492,7 +4380,10 @@
     "after": 0.0,
     "before": -0.75
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -3708,7 +4599,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 21.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3753,7 +4647,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 21.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3823,7 +4720,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 23.2,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4430,7 +5330,7 @@
     "before": -0.0
    },
    "verdict": "pending",
-   "in_rule_population": false,
+   "in_rule_population": true,
    "evidence": [
     {
      "seen_at": "2026-11-24T13:23+00:00",
@@ -4756,7 +5656,10 @@
     "after": 0.0,
     "before": 0.5
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4781,7 +5684,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 47.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4985,7 +5891,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 47.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5557,7 +6466,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 61.9,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5973,7 +6885,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 71.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6008,7 +6923,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 71.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6033,7 +6951,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 72.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10893,6 +11814,16 @@
      "title": "Colts\u2019 Seth McGowan picks up hamstring injury to make TNF nightmare vs. Texans even worse - ClutchPoints",
      "quote": "picks up hamstring injury",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQay1oX25XSVdBQjFya25ydlJsNkNJeHoyN2dyc2VWX2N3RzAxdzRoRHNPUnd2Y3lDQ0ZxY0l5SGFRLVRYeW85RG5Zb2dHbk12MDhyalBILWJiRkxELUpZUC1IMXNRblI0STZ2eUhCNEdOQU1jN1YtNDA1U0tKbmFlV2tVSzRtSWJEcF9LMERMNVBibkpNa1ZiZEZxVzV4VnVtODJiODUzenQ1WnBFMTR6akNJTC1SRC05ZEdsVUh3OHFHRGJQWTRCQVpn?oc=5",
+     "player": "Seth McGowan",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-11-28T12:43+00:00",
+     "source": "google_injury",
+     "outlet": "Broncos Wire",
+     "title": "Colts host ex-Broncos running backs for tryouts after Seth McGowan injury - Broncos Wire",
+     "quote": "after Seth McGowan injury",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPekQ0SjVaOG1GQmwyeVZZZ2lSX0QtWExCd1Rja1VsR09NNkZoNnNFY2lTVk0wQVZheEl6bXJNMjcxQUdIZjl3QS1zZmtVRzV4MHZFNVFJVV9UMDNVdFQtWEhlRFlXXzhZSHU3TGpESW9ISnAwSEczQ01YLXB6YUpnWlpWUzNCM2VRM25SZzU3a0JORy1xc3Y4dkdWMEtSRTY2SzBMQ2NUZU4wMEx5TnNpcnhicFpHaEEwR25aX0YyekdQQXFpNHFtXzlhNmxVOWFmT0VXazM4WHdsNE0?oc=5",
      "player": "Seth McGowan",
      "signal": "injured_reserve"
     }
@@ -101537,9 +102468,9 @@
   "reasons": [
    "precision 72% (needs >= 95%)"
   ],
-  "n": 193,
-  "correct": 138,
-  "precision": 0.715,
+  "n": 196,
+  "correct": 141,
+  "precision": 0.7194,
   "rules_version": 1,
   "min_n": 25,
   "min_precision": 0.95
