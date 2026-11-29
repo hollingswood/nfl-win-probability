@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-11-29T20:16+00:00",
- "signals": 21034,
- "units": 4734,
+ "generated_at": "2026-11-29T23:17+00:00",
+ "signals": 21093,
+ "units": 4752,
  "skipped": {
   "team_unclear": 461,
-  "no_game": 545,
-  "not_game_week": 1411
+  "no_game": 546,
+  "not_game_week": 1432
  },
  "roster_check": {
-  "match": 19816,
-  "team_mismatch": 727,
+  "match": 19874,
+  "team_mismatch": 728,
   "not_found": 488,
   "ambiguous": 3
  },
- "graded": 2236,
- "pending": 171,
+ "graded": 2256,
+ "pending": 163,
  "overall": {
-  "n": 2236,
-  "correct": 1831,
+  "n": 2256,
+  "correct": 1848,
   "pct": 81.9
  },
  "by_signal": {
@@ -32,24 +32,24 @@
    "pct": 88.1
   },
   "expected_to_play": {
-   "n": 604,
-   "correct": 472,
-   "pct": 78.1
+   "n": 612,
+   "correct": 480,
+   "pct": 78.4
   },
   "injured_reserve": {
-   "n": 276,
-   "correct": 228,
-   "pct": 82.6
+   "n": 277,
+   "correct": 229,
+   "pct": 82.7
   },
   "out": {
-   "n": 774,
+   "n": 777,
    "correct": 697,
-   "pct": 90.1
+   "pct": 89.7
   },
   "returning": {
-   "n": 352,
-   "correct": 257,
-   "pct": 73.0
+   "n": 356,
+   "correct": 261,
+   "pct": 73.3
   },
   "suspended": {
    "n": 9,
@@ -57,40 +57,383 @@
    "pct": 55.6
   },
   "will_start": {
-   "n": 165,
-   "correct": 127,
-   "pct": 77.0
+   "n": 169,
+   "correct": 131,
+   "pct": 77.5
   }
  },
  "qb": {
-  "n": 244,
-  "correct": 160,
-  "pct": 65.6,
+  "n": 247,
+  "correct": 163,
+  "pct": 66.0,
   "pending": 28
  },
  "rule_population": {
-  "n": 196,
-  "correct": 141,
-  "pct": 71.9,
-  "pending": 23
+  "n": 199,
+  "correct": 144,
+  "pct": 72.4,
+  "pending": 21
  },
  "official_report_agreement": {
-  "n": 1932,
-  "agree": 1424,
-  "pct": 73.7
+  "n": 1951,
+  "agree": 1440,
+  "pct": 73.8
  },
  "lead_vs_report_hours": {
-  "n": 2407,
-  "median": 21.3,
-  "share_before_report": 63.1
+  "n": 2419,
+  "median": 21.6,
+  "share_before_report": 63.2
  },
  "qb_line_move_6h": {
-  "n": 415,
+  "n": 416,
   "avg_abs_after": 0.58,
   "avg_abs_before": 0.39,
   "avg_after_negative_signals": -0.34
  },
  "rows": [
+  {
+   "seen_at": "2026-11-29T22:49+00:00",
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_13_LAC_TB",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 118.2,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T22:49+00:00",
+     "source": "google_qb",
+     "outlet": "Athlon Sports",
+     "title": "What Happened to Justin Herbert? Why Chargers QB Is Not Playing vs Patriots - Athlon Sports",
+     "quote": "Chargers QB Is Not Playing vs Patriots",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc29WZVFDbG1waV84bzl5eWd0NGdTR3Y5U2dSMEx4eWFlWU85V25YdW9vTEs1SHBLbHYzYTlkdk11ME9VWW9ZbnJUUjNzWTQwWW96Rmp6NWp0WHBMYWdNbVlpbGg0T0xCS1VEQno2NTQ5V1BCaTFxMEV3aG04UEYtODlTYmE3U0RoQ2prX2l2dDJ6ZGU5WTdUX1M5ak5pcXlHTmIxc3p4UkRSVlVfckdNWUNB?oc=5",
+     "player": "Justin Herbert",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T22:23+00:00",
+   "player": "Christian Barmore",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_BUF_NE",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 118.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T22:23+00:00",
+     "source": "team_sites_3",
+     "outlet": "Official website of the New England Patriots",
+     "title": "Inactives Analysis: DT Christian Barmore, G Alijah Vera-Tucker officially active for Sunday's Week 12 matchup vs. the Chargers - Official website of the New England Patriots",
+     "quote": "officially active for Sunday's Week 12 matchup",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQWJqRWpXTDVldUJETk5vSndPYm84WVlNb3Z2cnhJMTZLc2VMSmtlUWRnMjIyS2plcGNjQTYteHFpM2ZwMFZWOTIydlYtSGpQSl9DU0o3ZEVRX3NnckRjSmJYMDI5a1M0N1RzMnlVNFZURzRxaF92TFQ1d3pWU1Y1dFJUTFBBZGtGOG5mbUZrNlRpQTRxb3dEU2JnRkhRWkMxOU12VzZNYkxpTHdLei1WbS1GOF82ODYyWWpfVFBxNHVhWUYxMTVnVTBaM0pqRVlScEh5Y1dYVUZrVDRic3VEVHNuc3lxU3JZ?oc=5",
+     "player": "Christian Barmore",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T22:23+00:00",
+   "player": "Alijah Vera-Tucker",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_BUF_NE",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 118.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T22:23+00:00",
+     "source": "team_sites_3",
+     "outlet": "Official website of the New England Patriots",
+     "title": "Inactives Analysis: DT Christian Barmore, G Alijah Vera-Tucker officially active for Sunday's Week 12 matchup vs. the Chargers - Official website of the New England Patriots",
+     "quote": "officially active for Sunday's Week 12 matchup",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQWJqRWpXTDVldUJETk5vSndPYm84WVlNb3Z2cnhJMTZLc2VMSmtlUWRnMjIyS2plcGNjQTYteHFpM2ZwMFZWOTIydlYtSGpQSl9DU0o3ZEVRX3NnckRjSmJYMDI5a1M0N1RzMnlVNFZURzRxaF92TFQ1d3pWU1Y1dFJUTFBBZGtGOG5mbUZrNlRpQTRxb3dEU2JnRkhRWkMxOU12VzZNYkxpTHdLei1WbS1GOF82ODYyWWpfVFBxNHVhWUYxMTVnVTBaM0pqRVlScEh5Y1dYVUZrVDRic3VEVHNuc3lxU3JZ?oc=5",
+     "player": "Alijah Vera-Tucker",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T22:02+00:00",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_13_CIN_CLE",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 119.0,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T22:02+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Joe Burrow on ankle injury: \"I'll be alright\"",
+     "quote": "I'll be alright",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-on-ankle-injury-ill-be-alright",
+     "player": "Joe Burrow",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-29T22:02+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Joe Burrow on ankle injury: &quot;I&#39;ll be alright&quot;",
+     "quote": "I'll be alright",
+     "link": "https://sports.yahoo.com/nfl/articles/joe-burrow-ankle-injury-ill-214756333.html",
+     "player": "Joe Burrow",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T21:23+00:00",
+   "player": "D.J. Uiagalelei",
+   "team": "LAC",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_13_LAC_TB",
+   "roster": "team_mismatch",
+   "certainty": 0.95,
+   "lead_vs_report_h": 119.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:christopherprice.bsky.social (NE)",
+     "title": "D.J. Uiagalelei under center for LA.",
+     "quote": "D.J. Uiagalelei under center for LA",
+     "link": "https://bsky.app/profile/christopherprice.bsky.social/post/3n3i4on6b7c2j",
+     "player": "D.J. Uiagalelei",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T20:49+00:00",
+   "player": "Alontae Taylor",
+   "team": "TEN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_WAS_TEN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 120.2,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T20:49+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Alontae Taylor ruled out of Week 12 game - Yahoo Sports",
+     "quote": "ruled out of Week 12 game",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLTc5cHVZQVhwVEZtbDI2MTFCZk56MUt6UGtkSDJiT1IzS0dGcmhTbW1MZFljakVzc3pHMzl2ZVZDWFlKQXlLT3NwMWZMR0ZpQW9Pc2hJUXFUaEw3dDFFaXgzMFF6NXB6cGo0MDZLUm15dTJXYjhyNmFoTDBRNURPWFJseS10SGRi?oc=5",
+     "player": "Alontae Taylor",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T20:43+00:00",
+   "player": "Kaevon Merriweather",
+   "team": "JAX",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_JAX_CHI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 120.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T20:43+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Kaevon Merriweather, Wyatt Milum downgraded to out vs. Titans",
+     "quote": "downgraded to out for the remainder of Week 12",
+     "link": "https://sports.yahoo.com/nfl/articles/kaevon-merriweather-wyatt-milum-downgraded-201932852.html",
+     "player": "Kaevon Merriweather",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T20:43+00:00",
+   "player": "Wyatt Milum",
+   "team": "JAX",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_JAX_CHI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 120.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T20:43+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Kaevon Merriweather, Wyatt Milum downgraded to out vs. Titans",
+     "quote": "downgraded to out for the remainder of Week 12",
+     "link": "https://sports.yahoo.com/nfl/articles/kaevon-merriweather-wyatt-milum-downgraded-201932852.html",
+     "player": "Wyatt Milum",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T20:24+00:00",
+   "player": "Lucas Patrick",
+   "team": "WAS",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_12_WAS_ARI",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -47.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T20:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Lucas Patrick is active for Commanders-Cardinals",
+     "quote": "he will still play Sunday's game against the Cardinals",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lucas-patrick-is-active-for-commanders-cardinals",
+     "player": "Lucas Patrick",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T20:24+00:00",
+   "player": "Dre Greenlaw",
+   "team": "SF",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_12_SEA_SF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -47.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T20:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Mike Evans, Dre Greenlaw are active for the 49ers",
+     "quote": "active for the 49ers",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-dre-greenlaw-are-active-for-the-49ers",
+     "player": "Dre Greenlaw",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T20:24+00:00",
+   "player": "Christian Barmore",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_12_NE_LAC",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": -47.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T20:24+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Patriots vs. Chargers inactives: Christian Barmore ready to go despite knee issue",
+     "quote": "Christian Barmore ready to go despite knee issue",
+     "link": "https://sports.yahoo.com/nfl/articles/patriots-vs-chargers-inactives-christian-194824495.html",
+     "player": "Christian Barmore",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-29T20:24+00:00",
+   "player": "Will Anderson Jr.",
+   "team": "HOU",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_HOU_PIT",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 120.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-29T20:24+00:00",
+     "source": "google_injury",
+     "outlet": "Rock Hill Herald",
+     "title": "Texans DE Will Anderson Jr. ruled out with eye injury - Rock Hill Herald",
+     "quote": "Texans DE Will Anderson Jr. ruled out with eye injury",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00TjNDb0xEWHZfQzRZd1VUem8tcGVmREF6OGViWXZhamJtcUUydGw5N0szWTNpcVJocllCWExKVHNFQjJQSHRLUXIzZktVWE05LXhIQ2otVjdMelpnNlV3ZjQtZHNyU3RiXzM5RjFB?oc=5",
+     "player": "Will Anderson Jr.",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-29T22:02+00:00",
+     "source": "google_injury",
+     "outlet": "Fantasy Footballers Podcast",
+     "title": "Will Anderson Jr. Taken to hospital for eye injury - Fantasy Footballers Podcast",
+     "quote": "Taken to hospital for eye injury",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEQ2MnZlcmJEVG5wNG5EaEZac3FlNnl1RE14RHRmc0ZJOER2aGZCcVVLRzhXYmxBbXpqUHNsZlV5Qm5uUHV6WUZ4M0RnVlhzU2V2T0ZLT1lLT1pybDZrSk9ncURCYTZhUlNFMnFkbko1VFh1LUJRQ05OM1d2dVFVbk1YbnFZaXR2RzBjYg?oc=5",
+     "player": "Will Anderson Jr.",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-29T22:02+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Texans' NFL sack leader Will Anderson Jr. sent to hospital after being poked in eye in comeback win vs. Ravens - Yahoo Sports",
+     "quote": "sent to hospital after being poked in eye",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPMDF4VkJmY2ZnLUVYcThwMnM2YUtWSkNuU1RVRHJpbWU3cVlpTzVBZzJXVzVKTEdnaEZIT3JIYUM2dlpYVzdqVFdrbHVMdmV2Wlh0a3QzQmZCdElVZjNWRExZbl9xbGw4aGFuZGhVRGxKcWx5Wk5DTWFkcnRLVnowOVFzMDRxWGNwcFIwRzN5Qkd5WHk2azBldm1zNzdjMEFHWURFNEZ4X25zaWdBWmszei1KcXVoc3RHVVpDVVBuN3JJZVN0eWQ5RzFxMVR5UE01V2JBdnhIWHVxazZyMlNMRllCUm1Ba3BDblp2ODBGQkNvckVWRkFON2JSOVp0eDE0cUJr?oc=5",
+     "player": "Will Anderson Jr.",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-29T22:02+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Will Anderson went to the hospital to have eye injury evaluated",
+     "quote": "win on Sunday despite playing without star defensive end Will Anderson for most of the game",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-anderson-went-to-the-hospital-to-have-eye-injury-evaluated",
+     "player": "Will Anderson Jr.",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-11-29T19:58+00:00",
    "player": "Ephesians Prysock",
@@ -258,6 +601,16 @@
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQ09fcjdFeXRLM1BHMHRSSWVSY1FtZjZfNFAzX1BsYWtEWG9oek5ReGIzcGFyMkE0dHE1NUZTaFlRV2FpYThrc3IwRHVVNi1rRmpfVVZ1MVkxSDZKZFk3RFcwekpOek9PNlg0TkJFbWMwVFZLaEVtUGZLY1pBQUtJdnZTTFlzX2g0UFB4WXZMdTRIMERnUFNpRjN5QmFMNXpiTm9xUzlBaWFHY1RjZmszN2RwblhfellQdnJBMWxGbzZBSjhqNEg5am5uLWxWOUEzaXVraDBPSHhYVkRNcG16SzJQTDM0THl0ZEFr?oc=5",
      "player": "Tee Higgins",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-29T21:47+00:00",
+     "source": "google_injury",
+     "outlet": "BVM Sports",
+     "title": "Details on Tee Higgins injury sidelining him against Saints | Sunday NFL Countdown - BVM Sports",
+     "quote": "injury sidelining him against Saints",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMFRXckZyaFhRUUk4eFY1ZGtTNmtFMzhZLXhici11NFZVaW5oT0RIUFh1WlN0OHlYUDhQYXhXQTc2cW94VlpQUEptdFRfOWpnQmxjcWRYTDktejd4VG9PMGtXOVVxd1U2S1oxUXIwSWdyYm1mWEdlQ3ltU3h5bG5UTVd1Y2dyNHJCc1Zqc2FQZDVnWWE0eXpza1dlZXVRYmNIY1JpdTFBXzQxQ0pUVy1uLWhlT2s?oc=5",
+     "player": "Tee Higgins",
+     "signal": "out"
     }
    ]
   },
@@ -323,6 +676,16 @@
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaENLUERNN2Z3ZG1vellObmFqY09CVml5UGNLdUpWV3NaZUt2Q1lxc1lzX3c1N01EQ1FfZUFncDI3QUM1cVRkc1VnRER2NFQ1RXhxQ0V6akZFVm94eDRaTzFLVnlqc1FBeHRrZ21WajhiS2lvYWJLMlZFaC1VeDZrR00yVnNWTlNoYklKX3dsVURvNUxYa0h1T3Q2cUFlT0tKR01QSVJqMA?oc=5",
      "player": "Justin Tucker",
      "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-29T20:49+00:00",
+     "source": "google_context",
+     "outlet": "ESPN Singapore",
+     "title": "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker - ESPN Singapore",
+     "quote": "benching struggling Harrison Butker in favor of Justin Tucker",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXlfdnc5ZjNOa0xRX2d5ckpZaXZhUHhwaDRrV1k4d2t1a1F0a3ZJN21kVzdFbkNVYkZsTnpaY3RuSW9EZkNHcE52Mzd2VkFBaWZiMUNoQXI3SFJOQkxlWFlmZFktZlQ3eEVvRS1mLVdVT0hWY3FkLURiNVNtYmx3TTVNd0ZOUXVQTHJvNmFSV1pqdFNHWllhaWJGTlhDbnJIZ1Mw?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
     }
    ]
   },
@@ -348,6 +711,26 @@
      "link": "https://sports.yahoo.com/nfl/articles/josh-jacobs-chance-play-week-173944314.html",
      "player": "Josh Jacobs",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-29T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Josh Jacobs \u2018expected\u2019 to play vs. New Orleans Saints",
+     "quote": "Josh Jacobs 'expected' to play vs. New Orleans Saints",
+     "link": "https://sports.yahoo.com/nfl/articles/josh-jacobs-expected-play-vs-205256453.html",
+     "player": "Josh Jacobs",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-29T22:02+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Packers RB Josh Jacobs expected to return from injury vs. Saints - Yahoo Sports",
+     "quote": "Josh Jacobs expected to return from injury vs. Saints",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHpDNG1HODUyc0Y2QWlrV2syVnJ1WjNja1FFQnl0WjVKaXp4a1ZDblZDdmlhWFYyaERDU0YtUTU5U2Jyb3ViVzNLVm1OcXpLMTdPWVBCTElmamo1ZXhkMHNVMEhmS1ZOM29pYmdDbjJjaDN0V3VoZkZ3TkN4b3JHQzgxSnNJUUxOSFA3Mg?oc=5",
+     "player": "Josh Jacobs",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -361,7 +744,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": -45.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -386,7 +772,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -44.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -411,7 +800,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -44.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -436,7 +828,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -461,7 +856,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -486,7 +884,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -511,7 +912,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -536,7 +940,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -561,7 +968,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -586,7 +996,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -611,7 +1024,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -676,7 +1092,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -701,7 +1120,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -726,7 +1148,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -751,7 +1176,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -826,7 +1254,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -41.4,
-   "line_move": null,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -889,6 +1320,16 @@
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-is-expected-to-play-against-the-seahawks",
      "player": "Mike Evans",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-29T20:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Mike Evans, Dre Greenlaw are active for the 49ers",
+     "quote": "active for the 49ers",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-dre-greenlaw-are-active-for-the-49ers",
+     "player": "Mike Evans",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -902,7 +1343,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": -36.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -927,7 +1371,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -31.7,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -952,7 +1399,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -31.7,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -977,7 +1427,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -31.1,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1226,7 +1679,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -24.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1251,7 +1707,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -24.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1336,7 +1795,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -24.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1361,7 +1823,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -24.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2066,7 +2531,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -18.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2091,7 +2559,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -8.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2264,7 +2735,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -3.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2299,7 +2773,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -1.7,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2607,7 +3084,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -1.1,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2748,7 +3228,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -0.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2773,7 +3256,10 @@
    "roster": "team_mismatch",
    "certainty": 1.0,
    "lead_vs_report_h": -0.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2953,7 +3439,10 @@
    "roster": "team_mismatch",
    "certainty": 0.8,
    "lead_vs_report_h": 0.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2978,7 +3467,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 1.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3033,7 +3525,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 1.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3088,7 +3583,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 1.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3143,7 +3641,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 1.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3213,7 +3714,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 1.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3238,7 +3742,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 1.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3526,7 +4033,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 4.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3690,7 +4200,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 5.2,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3785,7 +4298,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 5.2,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3830,7 +4346,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 5.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3855,7 +4374,10 @@
    "roster": "match",
    "certainty": 0.65,
    "lead_vs_report_h": 6.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4408,7 +4930,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 21.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4447,7 +4972,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -4525,7 +5053,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 22.2,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5702,7 +6233,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 47.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6746,7 +7280,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 66.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6895,7 +7432,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 70.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7088,7 +7628,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 71.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7988,7 +8531,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 95.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8418,7 +8964,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": true,
    "evidence": [
     {
@@ -8443,7 +8992,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 101.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8468,7 +9020,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 101.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8743,6 +9298,16 @@
      "link": "https://sports.yahoo.com/nfl/articles/alijah-vera-tucker-activation-placing-010114382.html",
      "player": "Alijah Vera-Tucker",
      "signal": "returning"
+    },
+    {
+     "seen_at": "2026-11-29T20:24+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Patriots game day roster: Alijah Vera-Tucker return shakes up O-line",
+     "quote": "Alijah Vera-Tucker return shakes up O-line",
+     "link": "https://sports.yahoo.com/nfl/articles/patriots-game-day-roster-alijah-200424655.html",
+     "player": "Alijah Vera-Tucker",
+     "signal": "returning"
     }
    ]
   },
@@ -8954,7 +9519,10 @@
    "roster": "team_mismatch",
    "certainty": 1.0,
    "lead_vs_report_h": 113.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9092,7 +9660,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 118.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9781,7 +10352,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 123.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10893,7 +11467,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 127.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10928,7 +11505,10 @@
    "roster": "match",
    "certainty": 0.98,
    "lead_vs_report_h": 127.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -13684,7 +14264,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 171.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -14019,7 +14602,10 @@
     "after": 0.0,
     "before": -1.5
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -14114,7 +14700,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 185.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -14181,7 +14770,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 186.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -104778,9 +105370,9 @@
   "reasons": [
    "precision 72% (needs >= 95%)"
   ],
-  "n": 196,
-  "correct": 141,
-  "precision": 0.7194,
+  "n": 199,
+  "correct": 144,
+  "precision": 0.7236,
   "rules_version": 1,
   "min_n": 25,
   "min_precision": 0.95
