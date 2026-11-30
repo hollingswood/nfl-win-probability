@@ -44,3 +44,12 @@ def test_record_counts_results():
            {"status": "skipped", "rules_version": 1}]
     r = PF.record(led, R)
     assert (r["graded"], r["wins"], r["losses"], r["skipped"]) == (2, 1, 1, 1) and not r["passed"]
+
+
+def test_texas_never_matches_texas_am():
+    ev = {"id": "e2", "home_team": "Texas A&M Aggies", "away_team": "Texas Longhorns", "commence_time": "2026-11-28T00:30:00Z",
+          "bookmakers": [{"key": "fanduel", "title": "FanDuel", "markets": [{"key": "h2h", "outcomes": [
+              {"name": "Texas A&M Aggies", "price": 375}, {"name": "Texas Longhorns", "price": -500}]}]}]}
+    x = {**PICK, "market": "moneyline", "side": "Texas", "home": "Texas A&M", "away": "Texas"}
+    o = PF.best_offer(ev, x, ["fanduel"])
+    assert o["team"] == "Texas Longhorns" and o["price"] == -500

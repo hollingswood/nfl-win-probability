@@ -76,7 +76,9 @@ def best_offer(ev: dict, x: dict, books: list[str]) -> dict | None:
     if mk == "totals":
         name, side = str(x["side"]).capitalize(), str(x["side"]).lower()
     else:
-        m = cfb_matcher([x["side"]])
+        # map BOTH feed teams with both CFBD names, so "Texas" can't match "Texas A&M Aggies" (2026-11-30 bug:
+        # Texas ML was bet as Texas A&M +375)
+        m = cfb_matcher([x["home"], x["away"]])
         name = next((t for t in (ev["home_team"], ev["away_team"]) if m(t) == x["side"]), None)
         if name is None:
             return None
