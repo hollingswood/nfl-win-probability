@@ -83,3 +83,19 @@ def test_moneyline_v1_block_gets_alerts_and_links():
             "board": {"new": [{"id": "x"}]}}
     assert [k for k, _ in N.collect(pred)] == ["bets", "spread_bets"]
     assert N.is_bet_block("bets") and not N.is_bet_block("board")
+
+
+def test_email_only_for_chosen_tracks(monkeypatch):
+    from nflpred import notify as N
+    sent = []
+    monkeypatch.setenv("GMAIL_USER", "a@b.c"); monkeypatch.setenv("GMAIL_APP_PASSWORD", "x"); monkeypatch.setenv("EMAIL_TO", "d@e.f")
+    monkeypatch.setattr(N, "send_email", lambda subj, html, text: sent.append((subj, html, text)) or True)
+    monkeypatch.setattr(N.betslip, "for_bet", lambda *a, **k: None)
+    pred = {"upcoming": []}
+    items = [("bets", {"id": "2026_13_A_B:home", "game_id": "2026_13_A_B", "team": "B", "price": -150, "book": "FanDuel", "edge": 0.05}),
+             ("aplus_ml_bets", {"id": "x", "game_id": "2026_13_A_B", "team": "A", "price": 130, "book": "DraftKings"})]
+    assert N.email_bets(items, pred)
+    subj, html, text = sent[0]
+    assert "1 new" in subj and "Moneyline v1" in subj and "B ML -150" in html and "A+ moneyline" not in html
+    monkeypatch.delenv("EMAIL_TO")
+    assert not N.email_bets(items, pred)       # not configured -> silently skipped

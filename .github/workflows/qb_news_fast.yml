@@ -26,6 +26,10 @@ env:
   PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
   TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
   TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  # email for Moneyline v1 / Spread v1 / Wind under picks (notify.EMAIL_TRACKS)
+  GMAIL_USER: ${{ secrets.GMAIL_USER }}
+  GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+  EMAIL_TO: ${{ secrets.EMAIL_TO }}
 
 jobs:
   wait:

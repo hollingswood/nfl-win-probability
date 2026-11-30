@@ -26,6 +26,10 @@ TRACK_NAMES = {
     "exchange_value_bets": "Exchange value", "preseason_prior_bets": "Preseason prior", "tuesday_move_bets": "Tuesday move", "cfb_ml_bets": "College ML", "cfb_shop_bets": "College shop vs sharp", "cfb_shop_v3_bets": "College shop, stricter overs (test)", "cfb_aplus_bets": "College A+", "qb_news_bets": "QB news (speed)", "cfb_body_clock_bets": "College body clock (unvalidated)", "cfb_picker_follow_bets": "Following Brandon Marcello",
 }
 QUIET_TRACKS = {"props_unders_bets"}
+# Email (2026-11-30, Tyler): these tracks' new picks also go out by email, one email per run. Needs GitHub secrets
+# GMAIL_USER + GMAIL_APP_PASSWORD (a Gmail app password, sent through smtp.gmail.com) and EMAIL_TO (comma-separated).
+# The address lives only in secrets: the repo is public.
+EMAIL_TRACKS = {"bets", "spread_bets", "totals_wind_bets"}
 PRIORITY_TRACKS = {"qb_news_bets", "cfb_shop_bets", "cfb_aplus_bets", "preseason_prior_bets", "tuesday_move_bets", "aplus_ml_bets", "aplus_spread_bets", "aplus_totals_bets", "ml_v4_bets", "props_receptions_bets"}
 
 
@@ -287,12 +291,80 @@ def send_bet(k: str, b: dict, keys: list[str], pred: dict, accts=None, prefix: s
               actions=acts)
 
 
+def email_configured() -> bool:
+    e = os.environ
+    return bool(e.get("GMAIL_USER") and e.get("GMAIL_APP_PASSWORD") and e.get("EMAIL_TO"))
+
+
+def send_email(subject: str, html: str, text: str) -> bool:
+    """Send through Gmail SMTP (app password). False (never raises) when not configured or on failure."""
+    if not email_configured():
+        return False
+    import smtplib
+    import ssl
+    from email.message import EmailMessage
+    e = os.environ
+    msg = EmailMessage()
+    msg["Subject"], msg["From"] = subject, f"NFL picks <{e['GMAIL_USER']}>"
+    msg["To"] = ", ".join(x.strip() for x in e["EMAIL_TO"].split(",") if x.strip())
+    msg.set_content(text)
+    msg.add_alternative(html, subtype="html")
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=20) as smtp:
+            smtp.login(e["GMAIL_USER"], e["GMAIL_APP_PASSWORD"])
+            smtp.send_message(msg)
+        return True
+    except Exception as ex:
+        print("email failed:", type(ex).__name__, ex)
+        return False
+
+
+def email_bets(items: list[tuple[str, dict]], pred: dict, prefix: str = "") -> bool:
+    """One email listing every new pick from EMAIL_TRACKS in this run: pick, price, book, game, kickoff (AZ), edge,
+    plus the bet-slip link and the I placed it link."""
+    import html as H
+    from .placed import log_url
+    rows = [(k, b) for k, b in items if k in EMAIL_TRACKS]
+    if not rows or not email_configured():
+        return False
+    trs, txt = [], []
+    for k, b in rows:
+        price = b.get("price")
+        px = f"{price:+d}" if isinstance(price, int) else str(price or "")
+        pick, mu, kick = pick_of(k, b), matchup(b, pred), _kick(b, pred)
+        slip = betslip.for_bet(b, pred, college=is_college(k, b))
+        links = ([f'<a href="{H.escape(slip["url"])}">{H.escape(betslip.label(slip))}</a>'] if slip else []) + \
+                [f'<a href="{H.escape(log_url(b))}">I placed it</a>']
+        edge = f"{b['edge']:+.1%}" if b.get("edge") is not None else ""
+        trs.append("<tr>" + "".join(f'<td style="padding:6px 10px;border-bottom:1px solid #ddd">{c}</td>' for c in (
+            H.escape(TRACK_NAMES.get(k, k)), f"<b>{H.escape(pick)} {H.escape(px)}</b>", H.escape(b.get("book", "")),
+            H.escape(mu), H.escape(kick), edge, " · ".join(links))) + "</tr>")
+        txt.append(f"{TRACK_NAMES.get(k, k)}: {pick} {px} at {b.get('book', '?')} · {mu} · {kick}"
+                   + (f" · edge {edge}" if edge else "") + (f"\n  Bet: {slip['url']}" if slip else "")
+                   + f"\n  I placed it: {log_url(b)}")
+    head = "".join(f'<th style="text-align:left;padding:6px 10px;border-bottom:2px solid #333">{h}</th>'
+                   for h in ("Track", "Pick", "Book", "Game", "Kickoff", "Edge", "Links"))
+    note = "Paper tracks, not yet validated. Prices move within hours; check the price before you bet. Not financial advice."
+    html = (f'<div style="font-family:Arial,sans-serif;font-size:14px"><p>{len(rows)} new pick{"s" if len(rows) > 1 else ""}:</p>'
+            f'<table style="border-collapse:collapse">{head}{"".join(trs)}</table>'
+            f'<p><a href="{DASHBOARD}">Dashboard</a></p><p style="color:#666;font-size:12px">{note}</p></div>')
+    names = ", ".join(dict.fromkeys(TRACK_NAMES.get(k, k) for k, _ in rows))
+    subj = f"{prefix}NFL picks: {len(rows)} new ({names})"
+    ok = send_email(subj, html, "\n".join(txt) + f"\n\nDashboard: {DASHBOARD}\n{note}")
+    print(f"email: {'sent' if ok else 'NOT sent'} {len(rows)} pick(s)")
+    return ok
+
+
 def new_bets(pred: dict, exclude_ids: set | None = None, max_single: int = 5) -> bool:
     """exclude_ids: 'new' bets already present before this run (blocks a watch run did not refresh).
     Up to `max_single` bets: one push each with an "I placed it" button (pre-filled log form).
     More than that: one combined push; log bets from the dashboard."""
     from .placed import log_url
     items = [(k, b) for k, b in collect(pred) if b.get("id") not in (exclude_ids or set())]
+    try:
+        email_bets(items, pred)
+    except Exception as ex:   # email never blocks the phone alerts
+        print("email failed:", ex)
     quiet = [(k, b) for k, b in items if k in QUIET_TRACKS]
     items = [(k, b) for k, b in items if k not in QUIET_TRACKS]
     if quiet:  # blind every-player tracks: one summary push, not one per bet
@@ -323,6 +395,18 @@ def new_bets(pred: dict, exclude_ids: set | None = None, max_single: int = 5) ->
     return bool(sent)
 
 
+if __name__ == "__main__" and sys.argv[1:2] == ["--sample-email"]:
+    # TEST email with the currently open picks of the emailed tracks (workflow 'Test phone alert')
+    from pathlib import Path
+    pred = json.loads((Path(__file__).resolve().parents[2] / "output" / "predictions.json").read_text())
+    items = [(k, b) for k in EMAIL_TRACKS for b in ((pred.get(k) or {}).get("open") or [])][:6]
+    if not email_configured():
+        print("email not configured: add GMAIL_USER, GMAIL_APP_PASSWORD and EMAIL_TO as GitHub secrets")
+        sys.exit(1)
+    ok = email_bets(items, pred, prefix="TEST · ") if items else send_email(
+        "TEST · NFL picks email works", "<p>Email alerts work. No open Moneyline v1, Spread v1 or Wind under picks right now.</p>",
+        "Email alerts work. No open Moneyline v1, Spread v1 or Wind under picks right now.")
+    sys.exit(0 if ok else 1)
 if __name__ == "__main__" and sys.argv[1:2] == ["--sample-bet"]:
     # real alert for a currently open paper bet, marked TEST (workflow 'Test phone alert')
     from pathlib import Path
