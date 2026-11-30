@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-11-30T14:36+00:00",
- "signals": 21233,
- "units": 4784,
+ "generated_at": "2026-11-30T23:12+00:00",
+ "signals": 21384,
+ "units": 4829,
  "skipped": {
-  "team_unclear": 462,
-  "no_game": 551,
-  "not_game_week": 1479
+  "team_unclear": 467,
+  "no_game": 552,
+  "not_game_week": 1498
  },
  "roster_check": {
-  "match": 20009,
-  "team_mismatch": 732,
-  "not_found": 489,
+  "match": 20152,
+  "team_mismatch": 734,
+  "not_found": 495,
   "ambiguous": 3
  },
  "graded": 2374,
- "pending": 65,
+ "pending": 90,
  "overall": {
   "n": 2374,
   "correct": 1949,
@@ -66,13 +66,13 @@
   "n": 268,
   "correct": 176,
   "pct": 65.7,
-  "pending": 13
+  "pending": 19
  },
  "rule_population": {
   "n": 216,
   "correct": 156,
   "pct": 72.2,
-  "pending": 11
+  "pending": 15
  },
  "official_report_agreement": {
   "n": 2056,
@@ -80,17 +80,891 @@
   "pct": 73.5
  },
  "lead_vs_report_hours": {
-  "n": 2439,
-  "median": 22.2,
-  "share_before_report": 63.4
+  "n": 2464,
+  "median": 22.6,
+  "share_before_report": 63.7
  },
  "qb_line_move_6h": {
-  "n": 421,
+  "n": 424,
   "avg_abs_after": 0.58,
-  "avg_abs_before": 0.39,
+  "avg_abs_before": 0.38,
   "avg_after_negative_signals": -0.33
  },
  "rows": [
+  {
+   "seen_at": "2026-11-30T22:53+00:00",
+   "player": "Will Anderson",
+   "team": "HOU",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_HOU_PIT",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 94.1,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T22:53+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "DeMeco Ryans: Testing positive on Will Anderson, optimistic about this week",
+     "quote": "they are hopeful that he'll be back in action for Week 13's Sunday night game against the Steelers",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-testing-positive-on-will-anderson-optimistic-about-this-week",
+     "player": "Will Anderson",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T22:53+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "NFL news roundup: Dolphins' Malik Washington suffers torn ACL; good news for Will Anderson Jr. - NFL.com",
+     "quote": "good news for Will Anderson Jr.",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEdHMkFKSDN4OWZzb3VpeTlsVHZ3V2g2ZEMwUjV1M1JlSzNXWGl5RFNjSm5TN0hYaXNiQV9abjVYcHFqMWtjeVA5N2VZUG1PU1FJNFRHQmI5UExFemFSV191THlpZm1fcXRDamJpcjBxelA2QXVYZlFsbnZDc2o3OUZzUnQ0MVljSUE?oc=5",
+     "player": "Will Anderson Jr.",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T21:42+00:00",
+   "player": "Kedon Slovis",
+   "team": "ARI",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_13_PHI_ARI",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 95.3,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T21:42+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:darrenurban.bsky.social (ARI)",
+     "title": "Mike LaFleur: Will see how Carson Beck is this week to be able to play this week. If Beck isn\u2019t ready, Kedon Slovis will start at QB.",
+     "quote": "If Beck isn't ready, Kedon Slovis will start at QB",
+     "link": "https://bsky.app/profile/darrenurban.bsky.social/post/3n3koqq4fi22a",
+     "player": "Kedon Slovis",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T21:57+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Kedon Slovis to start at QB for Cardinals if Carson Beck remains out",
+     "quote": "Kedon Slovis to start at QB for Cardinals if Carson Beck remains out",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-to-start-at-qb-for-cardinals-if-carson-beck-remains-out",
+     "player": "Kedon Slovis",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Kedon Slovis to start at QB for Cardinals if Carson Beck remains out",
+     "quote": "Kedon Slovis to start at QB for Cardinals if Carson Beck remains out",
+     "link": "https://sports.yahoo.com/nfl/articles/kedon-slovis-start-qb-cardinals-214700061.html",
+     "player": "Kedon Slovis",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T22:38+00:00",
+     "source": "google_qb",
+     "outlet": "Arizona Sports",
+     "title": "Cardinals to start Kedon Slovis at QB if Carson Beck cannot go - Arizona Sports",
+     "quote": "Cardinals to start Kedon Slovis at QB if Carson Beck cannot go",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeXEyMHc4T2Q1YTh6c0pnNHpuWjA0ZFc0bnBnMXA1b2pUMXdGOUJ5RlpWNjBGVHVxLXNzZzRWSVZwLXNhRXd2MHZieHB5LUYzRVJzdXVlSkRVZy1CVVhKOUhCaHBjT1ozY0tGTVVkdW1lMFBVZ2JnZXRubWJlQTlXX2prMXRVMkUweHgzcFMxb0pfVXBYREtHUlR5T0JGOWhJMHhHYUhlSHdDNWVnOXVN?oc=5",
+     "player": "Kedon Slovis",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T22:38+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Sports",
+     "title": "LaFleur: Slovis will start if Beck (back) can\u2019t go - NBC Sports",
+     "quote": "Slovis will start if Beck (back) can't go",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeDFBMG1OVlVEb2VhUjJaMHBNdlRWLW45UzF0dTYzUEV4d0xSQVVMV3ZON18zTDBlR2R6dWFjcjlCNHJCUTNyMm41R2JOcHAyYzFaSTBIOEFXbUlMc2tGVlB5TWE1aTk4V0VYamdySFB6eXhlZ3JIbm5KdlpwV183T1k5VlQ3TGtVTjY5R2RFVEFJWFV1OERQTERRdlAyc0VnNDlVNElmYS1RbmNjRWJxenF3?oc=5",
+     "player": "Kedon Slovis",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T21:42+00:00",
+   "player": "Devin White",
+   "team": "DET",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_13_DET_ATL",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 95.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T21:42+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Detroit Lions activate Devin White, place another DL on IR",
+     "quote": "Detroit Lions activate Devin White",
+     "link": "https://sports.yahoo.com/nfl/articles/detroit-lions-activate-devin-white-213331593.html",
+     "player": "Devin White",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-11-30T21:42+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Lions roster moves today: Placed DE Anthony Lucas on Practice Squad: Reserved/Injured. Activated LB Devin White from Reserved/Injured. White",
+     "quote": "Activated LB Devin White from Reserved/Injured",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n3komrzwws2a",
+     "player": "Devin White",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-11-30T21:57+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:detroitfootball.net (DET)",
+     "title": "Campbell puts Bears loss to be with Qs about uncovered flats, bad penalties and decisions to throw the ball late. We get injury updates on R",
+     "quote": "LB White activated off IR",
+     "link": "https://bsky.app/profile/detroitfootball.net/post/3n3kperex2w2c",
+     "player": "Devin White",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-11-30T22:38+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Lions activate Devin White off injured reserve",
+     "quote": "Lions linebacker Devin White is ready to return from the broken arm",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-activate-devin-white-off-injured-reserve",
+     "player": "Devin White",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-11-30T22:38+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Lions activate Devin White off injured reserve",
+     "quote": "Lions linebacker Devin White is ready to return from the broken arm",
+     "link": "https://sports.yahoo.com/nfl/articles/lions-activate-devin-white-off-222441753.html",
+     "player": "Devin White",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T21:23+00:00",
+   "player": "Jack Campbell",
+   "team": "DET",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_DET_ATL",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 95.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Dan Campbell with a Jack Campbell update: \u201cHe's hitting these checklists of what he is trying to overcome and these little things he's tryin",
+     "quote": "He's hitting these checklists of what he is trying to overcome and these little things he's trying to get done and he is improving",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n3knnfht5s27",
+     "player": "Jack Campbell",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T22:53+00:00",
+     "source": "google_injury",
+     "outlet": "LancasterOnline",
+     "title": "Lions All-Pro linebacker Jack Campbell is improving from a neck injury, coach Dan Campbell says - LancasterOnline",
+     "quote": "Lions All-Pro linebacker Jack Campbell is improving from a neck injury",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPX2poUE1aekdpVnF5ZGZ6cmh3Z3VuN2ZmRU5CZzdITERTYUQ0OGN2OW9IRUd1THd6djJ0b0dqWFpIVE9VYmZwallBM3FIX0t1dXJqOEtBVlN2UjhMMU5LRlEyT2VZWGppQ29KM1A1ay1kdTZZdk1Wd3JFUjJVT0xxV2E1VnhxMmpwd3ZYU3g3OGVpMm9TSFJ3SW8zdVIzMmx4Uk5tWk9rU0xFenZVM1YyUjlxam84MDBDT0VBZFVZcmpxNmo3aV9lNEcxQjlnSGxjNU54TlJENXgxTjZ2bTBXY0ZaWllrTkpUbFNfUFdyN05QV1RUMFFJVWJKcXd3WEZyNXlDS3lyVE1TQQ?oc=5",
+     "player": "Jack Campbell",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T21:23+00:00",
+   "player": "Thomas Incoom",
+   "team": "CAR",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_12_CAR_TB",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -48.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikekayefootball.bsky.social (CAR)",
+     "title": "The #Panthers have activated OLB Thomas Incoom from IR and waived RB AJ Dillon. The team also elevated OLB Nick Hampton from the p-squad. RB",
+     "quote": "activated OLB Thomas Incoom from IR",
+     "link": "https://bsky.app/profile/mikekayefootball.bsky.social/post/3n3kn2znbns2h",
+     "player": "Thomas Incoom",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-11-30T21:42+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Panthers activate LB Thomas Incoom ahead of Monday night's game",
+     "quote": "Panthers activate LB Thomas Incoom ahead of Monday night's game",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-activate-lb-thomas-incoom-ahead-of-monday-nights-game",
+     "player": "Thomas Incoom",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T21:23+00:00",
+   "player": "Jonathon Brooks",
+   "team": "CAR",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_12_CAR_TB",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -48.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikekayefootball.bsky.social (CAR)",
+     "title": "The #Panthers have activated OLB Thomas Incoom from IR and waived RB AJ Dillon. The team also elevated OLB Nick Hampton from the p-squad. RB",
+     "quote": "RB Jonathon Brooks remains on IR. His window closes Wednesday",
+     "link": "https://bsky.app/profile/mikekayefootball.bsky.social/post/3n3kn2znbns2h",
+     "player": "Jonathon Brooks",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T20:23+00:00",
+   "player": "Treylon Burks",
+   "team": "WAS",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_WAS_TEN",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 96.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T20:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "Quinn said Burks showed a tremendous amount of toughness playing through his hip injury. He said he'll be limited in practice, but he's opti",
+     "quote": "he's optimistic he'll play against the Titans",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n3kjzwtoes2n",
+     "player": "Treylon Burks",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T20:23+00:00",
+   "player": "Jarrian Jones",
+   "team": "JAX",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_13_JAX_CHI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 96.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Jaguars announce Walker Little and Jarrian Jones suffered season-ending knee injuries",
+     "quote": "suffered season-ending knee injuries",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-announce-walker-little-and-jarrian-jones-suffered-season-ending-knee-injuries",
+     "player": "Jarrian Jones",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T20:23+00:00",
+   "player": "Dyami Brown",
+   "team": "WAS",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_WAS_TEN",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 96.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T20:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "#Commanders HC Dan Quinn confirmed Williams will have surgery on his meniscus and said they won't know his potential recovery timeline until",
+     "quote": "He expressed optimism that Dyami Brown can return",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n3kjrpf4zs2n",
+     "player": "Dyami Brown",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T19:38+00:00",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_13_SF_NYG",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 97.4,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T19:38+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "49ers news: Brock Purdy protector the latest to join SF's injury-filled campaign - ClutchPoints",
+     "quote": "Brock Purdy protector the latest to join SF's injury-filled campaign",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdTVLSFgyRklaZ2RSTW40ci1ObjRISWJncTE0Y0o4WFU0WG1FTnMtYUFETDlaMnFjMWlXUy1BZTRlbVJiMGJqeldpNXZDQmNwOUxDbTF5di0zOUctdjJ1djZLdUowWmRiTWp0am5wajk0SFJRcmlOU19nekNSSUVUZGc4NkMwX0Z1Z3Z3YlMwSEhmc0tFQUNxaGpVMHJmbmp0dG55Mi1CbTZkUS1sajRuUUFmMjZrenpKZGowV1pLR1d6ODNiZGllUS1Yb3NleEk2bWZnVXNVZ0QzSFFo?oc=5",
+     "player": "Brock Purdy",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T19:38+00:00",
+   "player": "Blake Cashman",
+   "team": "MIN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_CAR_MIN",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 97.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T19:38+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Kevin O\u2019Connell said the Vikings \"came out relatively healthy\" from the Falcons game, and added Blake Cashman, Jordan Addison, Isaiah Rodger",
+     "quote": "making progress in their return from injury. O'Connell said the Vikings hope to get at least a few of them back for Sunday",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n3khizybc62s",
+     "player": "Blake Cashman",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T19:38+00:00",
+   "player": "Jordan Addison",
+   "team": "MIN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_CAR_MIN",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 97.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T19:38+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Kevin O\u2019Connell said the Vikings \"came out relatively healthy\" from the Falcons game, and added Blake Cashman, Jordan Addison, Isaiah Rodger",
+     "quote": "making progress in their return from injury. O'Connell said the Vikings hope to get at least a few of them back for Sunday",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n3khizybc62s",
+     "player": "Jordan Addison",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T19:38+00:00",
+   "player": "Isaiah Rodgers",
+   "team": "MIN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_CAR_MIN",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 97.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T19:38+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Kevin O\u2019Connell said the Vikings \"came out relatively healthy\" from the Falcons game, and added Blake Cashman, Jordan Addison, Isaiah Rodger",
+     "quote": "making progress in their return from injury. O'Connell said the Vikings hope to get at least a few of them back for Sunday",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n3khizybc62s",
+     "player": "Isaiah Rodgers",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T19:38+00:00",
+   "player": "Christian Darrisaw",
+   "team": "MIN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_CAR_MIN",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 97.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T19:38+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Kevin O\u2019Connell said the Vikings \"came out relatively healthy\" from the Falcons game, and added Blake Cashman, Jordan Addison, Isaiah Rodger",
+     "quote": "making progress in their return from injury. O'Connell said the Vikings hope to get at least a few of them back for Sunday",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n3khizybc62s",
+     "player": "Christian Darrisaw",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T19:23+00:00",
+   "player": "Shedeur Sanders",
+   "team": "CLE",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_13_CIN_CLE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 97.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T19:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:spencito.bsky.social (CLE)",
+     "title": "Browns HC Todd Monken confirms Shedeur Sanders will become the team's QB1.",
+     "quote": "Browns HC Todd Monken confirms Shedeur Sanders will become the team's QB1",
+     "link": "https://bsky.app/profile/spencito.bsky.social/post/3n3kgaeiwbk2g",
+     "player": "Shedeur Sanders",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T19:53+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Todd Monken: Shedeur Sanders has grown leaps and bounds, I expect him to play well",
+     "quote": "Shedeur Sanders will now take over as Cleveland's starting quarterback",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-shedeur-sanders-has-grown-leaps-and-bounds-i-expect-him-to-play-well",
+     "player": "Shedeur Sanders",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T19:53+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Shedeur Sanders set to start for Browns after Deshaun Watson injury - Yahoo Sports",
+     "quote": "Shedeur Sanders set to start for Browns after Deshaun Watson injury",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdDJfR0o1QzVIc25pYW9vMVAtM25vdk52Sl9oU0taN2JXSWFkdkRsR1E5bGZUaG8zTmlIRnR3dmRyU1FyUVVFZGVfei1qN0NkbDZmQXF6VFVMLTlIazZHSU9mWVFUbnlmNVlJc2ZRNExEdkZiQ0phUGpKQkRlcjl6YXRBeHRyZmdMY0oxMFJn?oc=5",
+     "player": "Shedeur Sanders",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T20:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:spencito.bsky.social (CLE)",
+     "title": "Deshaun Watson's season is over, but Todd Monken expects Shedeur Sanders to play well in his absence as Browns playoff chase continues. roun",
+     "quote": "expects Shedeur Sanders to play well in his absence",
+     "link": "https://bsky.app/profile/spencito.bsky.social/post/3n3kkixcbok2g",
+     "player": "Shedeur Sanders",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T20:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Browns name Shedeur Sanders starter after Deshaun Watson injury",
+     "quote": "Browns name Shedeur Sanders starter after Deshaun Watson injury",
+     "link": "https://sports.yahoo.com/nfl/articles/browns-name-shedeur-sanders-starter-194611267.html",
+     "player": "Shedeur Sanders",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T20:38+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Deshaun Watson\u2019s injury details, out for the year; Browns turn to Shedeur Sanders",
+     "quote": "Shedeur Sanders takes over",
+     "link": "https://sports.yahoo.com/nfl/articles/deshaun-watson-injury-details-browns-202429782.html",
+     "player": "Shedeur Sanders",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T21:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Browns officially name new starting quarterback - Yahoo Sports",
+     "quote": "Browns officially name new starting quarterback",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3lmNG40MzBqT3V3MmxheC1IdEZKR3BwR2RYQmJpMGdZdG41QlZKdlBuVHJEMms1NzhQRnJOdzZGUUp5ckVJQnRTVDNsNjE4czVmQjBBTXdzSGlTbzZ5SWh2S3Z5T2pRbXZlaWxITFQ0cFNqMDhGWmxhWFQ1UFhyN0l2VE9vM21EQmRjUlhVM2ptTUZ1TUY0SHVGVGo?oc=5",
+     "player": "Shedeur Sanders",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T18:40+00:00",
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_13_DET_ATL",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 98.3,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T18:40+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Kevin Stefanski &#39;anticipates&#39; Michael Penix Jr. remaining starter as Falcons reportedly sign Daniel Jones",
+     "quote": "Kevin Stefanski 'anticipates' Michael Penix Jr. remaining starter",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/kevin-stefanski-anticipates-michael-penix-jr-remaining-starter-as-falcons-reportedly-sign-daniel-jones-183428374.html",
+     "player": "Michael Penix Jr.",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T18:55+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Kevin Stefanski sticking with Michael Penix Jr.: \"I believe in his ability to bounce back\"",
+     "quote": "Kevin Stefanski is not going to make a change",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kevin-stefanski-sticking-with-michael-penix-jr-i-believe-in-his-ability-to-bounce-back",
+     "player": "Michael Penix Jr.",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T18:40+00:00",
+   "player": "Antonio Williams",
+   "team": "WAS",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_13_WAS_TEN",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 98.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T18:40+00:00",
+     "source": "google_injury",
+     "outlet": "The Big Lead",
+     "title": "Commanders suffer concerning injury to breakout player Antonio Williams - The Big Lead",
+     "quote": "Commanders suffer concerning injury to breakout player Antonio Williams",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTFNQjNjTmNNNEpaeTB4RmZTY2tXLTF6WHBsMjdxY2xxZm9DVDQ1eVVyVWNNYmk2MjBmR29IbENtUUM5NDB1MGF6NFVmSWtQTXU5d2xpVDg2TldQdkFVN2h0UHVlR0hvR1ZTYzlCRGVOcFNzUG9ZWlBPdndvNVg2TklOa2ZzX1U?oc=5",
+     "player": "Antonio Williams",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T18:23+00:00",
+   "player": "Antonio Williams",
+   "team": "WAS",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_WAS_TEN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 98.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T18:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Commanders rookie WR Antonio Williams to have meniscus surgery",
+     "quote": "Commanders rookie wide receiver Antonio Williams is reportedly headed for the operating room after injuring his knee in Sunday's win over the Cardinals",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-commanders-rookie-wr-antonio-williams-to-have-meniscus-surgery",
+     "player": "Antonio Williams",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T18:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Report: Commanders rookie WR Antonio Williams to have meniscus surgery",
+     "quote": "Commanders rookie wide receiver Antonio Williams is reportedly headed for the operating room after injuring his knee in Sunday's win over the Cardinals",
+     "link": "https://sports.yahoo.com/nfl/articles/report-commanders-rookie-wr-antonio-180834221.html",
+     "player": "Antonio Williams",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T18:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "#Commanders WR Antonio Williams needs meniscus surgery, per source. He was injured in the fourth quarter against the Cardinals. His potentia",
+     "quote": "#Commanders WR Antonio Williams needs meniscus surgery, per source. He was injured in the fourth quarter against the Cardinals",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n3kcwmz4z22j",
+     "player": "Antonio Williams",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T19:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Commanders expected to lose one of their top WRs to injury as Washington challenges for NFC East",
+     "quote": "Rookie Antonio Williams could miss just a few weeks or the rest of the year",
+     "link": "https://www.cbssports.com/nfl/news/commanders-antonio-williams-expected-to-have-surgery-miss-few-weeks/",
+     "player": "Antonio Williams",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T17:42+00:00",
+   "player": "Tyrone Tracy",
+   "team": "NYG",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_13_SF_NYG",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 99.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T17:42+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Cam Skattebo injury: Severity of calf injury for Giants\u2019 RB is uncertain",
+     "quote": "Tyrone Tracy expected back from IR this week",
+     "link": "https://sports.yahoo.com/nfl/articles/cam-skattebo-injury-severity-calf-172705091.html",
+     "player": "Tyrone Tracy",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T17:38+00:00",
+   "player": "Malik Washington",
+   "team": "MIA",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_13_MIA_DEN",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 99.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T17:38+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Malik Washington out for year after Jets game",
+     "quote": "out for year after Jets game",
+     "link": "https://sports.yahoo.com/nfl/articles/malik-washington-jets-game-171639058.html",
+     "player": "Malik Washington",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T17:19+00:00",
+   "player": "Malik Washington",
+   "team": "MIA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_MIA_DEN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 99.7,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T17:19+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Dolphins WR Malik Washington tore his ACL on Sunday",
+     "quote": "tore his ACL on Sunday and will not return to action this season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-dolphins-wr-malik-washington-tore-his-acl-on-sunday",
+     "player": "Malik Washington",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Report: Dolphins WR Malik Washington tore his ACL on Sunday",
+     "quote": "tore his ACL on Sunday... will not return to action this season",
+     "link": "https://sports.yahoo.com/nfl/articles/report-dolphins-wr-malik-washington-171507981.html",
+     "player": "Malik Washington",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T22:53+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "NFL news roundup: Dolphins' Malik Washington suffers torn ACL; good news for Will Anderson Jr. - NFL.com",
+     "quote": "Dolphins' Malik Washington suffers torn ACL",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEdHMkFKSDN4OWZzb3VpeTlsVHZ3V2g2ZEMwUjV1M1JlSzNXWGl5RFNjSm5TN0hYaXNiQV9abjVYcHFqMWtjeVA5N2VZUG1PU1FJNFRHQmI5UExFemFSV191THlpZm1fcXRDamJpcjBxelA2QXVYZlFsbnZDc2o3OUZzUnQ0MVljSUE?oc=5",
+     "player": "Malik Washington",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T17:19+00:00",
+   "player": "Shedeur Sanders",
+   "team": "CLE",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_13_CIN_CLE",
+   "roster": "team_mismatch",
+   "certainty": 0.75,
+   "lead_vs_report_h": 99.7,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T17:19+00:00",
+     "source": "google_qb",
+     "outlet": "Cincinnati Enquirer",
+     "title": "Shedeur Sanders expected to start at QB in Bengals-Browns Week 13 game - Cincinnati Enquirer",
+     "quote": "expected to start at QB in Bengals-Browns Week 13 game",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWkJvTHAxRW5BYzZ0aWI3dmdzV1AzQ094dzlIaFI0S1F6a3d6S19KbDZZenc4cTQxeTd0QVJFbHpDT01XNnZySXN0TzhzZE9kbDVrNk55b2ZNNW83czhuck5vVENuSG9TR19HT2lLV0ViQWJ6VFBUZjBNU180M0JxaERLaFdIZFpyWHZYWGY3RDRqbTY2ZlpwWl82bGNXdnFSTFZILTBudnRjRVZkT0xabDVKTFNhRkVWelVBQ3hjZG1NOVF1bXhveVRHSy1YVkd3?oc=5",
+     "player": "Shedeur Sanders",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T20:38+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Shedeur Sanders expected to start at QB in Bengals-Browns Week 13 game - Yahoo Sports",
+     "quote": "expected to start at QB in Bengals-Browns Week 13 game",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQellTYkxEUTNPU2hGVUlDbmxlYWVrajJqU3QwUHRCZUdKekJDZnllSktQWmxieTg0dE9DaGpEYmVDUWNYX0xuMUFidHhPcXpSMHlSN1ZHRVEtVGJLRHRDckNCVDNWUm9Td19sbldCcXR2eW9wdFZOQURFTk5tWUFVczloRkd2eThKbUxMN290SQ?oc=5",
+     "player": "Shedeur Sanders",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T15:40+00:00",
+   "player": "Will Anderson",
+   "team": "HOU",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_13_HOU_PIT",
+   "roster": "team_mismatch",
+   "certainty": 0.5,
+   "lead_vs_report_h": 101.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T15:40+00:00",
+     "source": "google_injury",
+     "outlet": "Lineups",
+     "title": "NFL Monday Medical Report: Will Anderson Suffers Eye Injury - Lineups",
+     "quote": "Will Anderson Suffers Eye Injury",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcDNlYUhZdUdoM3J1R3pKQ1prbklveFhFLVlSVi1vVzV0ZDhENHhxX25OaHZqdVE2NVk5Y1MtWGM5Z2F3QjExM1hkRzNvdzFkS3dkSm12RWhFUjgtb1hZbUFidy15TURaNlA3R1BHTUtmOEJBZVVMU1dkNFgwUy1QalczTWN1WmZUT2hjZ1pqYnNQT1NJZ25WRm1LbjJtZUFrU3paQ1REcllBQkVWRVF5S2ZtOFpkZFJ3aVBvd2lUbnNEUXJHdGs0U1NZcXl4eVA5SllOLXlUa3B0dVNwWER5SGpwVQ?oc=5",
+     "player": "Will Anderson",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T15:23+00:00",
+   "player": "Tyler Higbee",
+   "team": "LA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_KC_LA",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 53.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Rams injury updates: Higbee & Avila practice Sunday",
+     "quote": "trending upward on the Rams injury report",
+     "link": "https://sports.yahoo.com/nfl/articles/rams-injury-updates-higbee-avila-150300775.html",
+     "player": "Tyler Higbee",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T14:53+00:00",
+   "player": "Deshaun Watson",
+   "team": "CLE",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_13_CIN_CLE",
+   "roster": "match",
+   "certainty": 0.4,
+   "lead_vs_report_h": 102.1,
+   "line_move": {
+    "after": 1.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T14:53+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "How long is Deshaun Watson out? Browns QB injury update",
+     "quote": "expected to miss time with the knee injury",
+     "link": "https://sports.yahoo.com/nfl/articles/long-deshaun-watson-browns-qb-143720623.html",
+     "player": "Deshaun Watson",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
   {
    "seen_at": "2026-11-30T14:23+00:00",
    "player": "Walker Little",
@@ -111,6 +985,16 @@
      "title": "Jaguars Fear LT Walker Little Will Miss Season With Knee Injury - NFLTradeRumors.co",
      "quote": "Jaguars Fear LT Walker Little Will Miss Season With Knee Injury",
      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVW5FelRwcVdncE9aeTE0YTdGZUw0c1hEWUNnb2dIX19jMTFpUWNvZ2dWRk5IaWNJcTMwUkp3cXkwOS1QemdEbTBxMlBPRm1HVlJYUHREU1Z0MV9yMzR6aDluTmRWdk54NUhiSFF2cTdKTm1Qa2dSRFo2WTJjVUVpVlp6ZTREVFVvX3hLb3NOTEJqdDF0?oc=5",
+     "player": "Walker Little",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-11-30T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Jaguars announce Walker Little and Jarrian Jones suffered season-ending knee injuries",
+     "quote": "suffered season-ending knee injuries",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-announce-walker-little-and-jarrian-jones-suffered-season-ending-knee-injuries",
      "player": "Walker Little",
      "signal": "injured_reserve"
     }
@@ -148,6 +1032,26 @@
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-fear-left-tackle-walker-little-will-miss-the-rest-of-the-season-with-knee-injury",
      "player": "Walker Little",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T15:40+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jaguars LT Walker Little Feared to Have Suffered Season-Ending Injury - Yahoo Sports",
+     "quote": "Feared to Have Suffered Season-Ending Injury",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjJPZU5JcGNzSjE4WkdpanF0cFp3MUtXX2VtczlFTVhsVXBiUjFLNWs2LXFOMFFYWktlQ0ZJOWRySzRzaHZFR29MQmVMSWZNWHpOaU8ycXFNQkZiWEVxazFxa2JTQVhLaWlCSExFLTJqYmhxLS16M1ZZbDBDSWhQWV9Na1c4d3dBVE9DRA?oc=5",
+     "player": "Walker Little",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T21:42+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Sources: Jaguars fear starting LT Walker Little will miss rest of season - ESPN",
+     "quote": "Jaguars fear starting LT Walker Little will miss rest of season",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaC1USzhZLXZYWTZRd21od2VZTHlkbkxmUHk3cFl3V284bkhtQ0VWZV9SMk45cFkwM2dKUXhsWi02eGJfVWwzNVNHWnEtSk5GSnlENXl4ZHc4UllLT2NUOUpoVzJPbFpLY0RKalpILVFaWERuU3VmTmhfclEwcFJsbEhDMUs4OVM4Q1NrcTR2aUV5ZGdnZE1kZ1NvX3o0dw?oc=5",
+     "player": "Walker Little",
+     "signal": "out"
     }
    ]
   },
@@ -161,7 +1065,10 @@
    "roster": "match",
    "certainty": 0.65,
    "lead_vs_report_h": 128.8,
-   "line_move": null,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": false,
    "evidence": [
@@ -1009,6 +1916,36 @@
      "title": "\u2018I'll be alright' \u2013 Bengals quarterback Joe Burrow follows tough victory over Saints with encouraging injury update - Yahoo Sports",
      "quote": "'I'll be alright'",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUnFJY0RxRzdiYldCVDRBU19DNTZNY3kyVERPb3c3aVBFZHgyYnlHVWRQRWVxbXIzeTBndlk3WTR1Y3hmbWdOck9NRHBLa0JCMkRaSnRVWm5sQzZMaGl5T205SHZoQWx0M1kzWXluS2xXNHFnTVlJb0FlanlmNVJfRDY5eF9SVGxqSDVtZmlzekF2QQ?oc=5",
+     "player": "Joe Burrow",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Joe Burrow's ankle is sore, no concern about Week 13 availability",
+     "quote": "no concern about Week 13 availability",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrows-ankle-is-sore-no-concern-about-week-13-availability",
+     "player": "Joe Burrow",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T20:38+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Joe Burrow should be ready for Week 13",
+     "quote": "Zac Taylor expects him to play in next game",
+     "link": "https://sports.yahoo.com/nfl/articles/joe-burrow-ready-week-13-201813651.html",
+     "player": "Joe Burrow",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T20:38+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Joe Burrow&#39;s ankle is sore, no concern about Week 13 availability",
+     "quote": "no concern about Week 13 availability",
+     "link": "https://sports.yahoo.com/nfl/articles/joe-burrows-ankle-sore-no-201653813.html",
      "player": "Joe Burrow",
      "signal": "expected_to_play"
     }
@@ -2500,6 +3437,16 @@
      "link": "https://sports.yahoo.com/nfl/articles/buccaneers-place-cb-morrison-injured-232639469.html",
      "player": "Benjamin Morrison",
      "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-11-30T21:23+00:00",
+     "source": "team_sites_4",
+     "outlet": "Tampa Bay Buccaneers",
+     "title": "Buccaneers Place CB Benjamin Morrison on Injured Reserve - Tampa Bay Buccaneers",
+     "quote": "Place CB Benjamin Morrison on Injured Reserve",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmEzMFN1QVpMZFgxN0NKNlMzVjNkUWRackVfTmJuQVhCTlJCeGdFN3VkX185REpmS0lsam9tcTVHWE45bjFtRVdfLXZvVEhMZnh6VktOTEtaU1JXLWZoRGlaaUFVYmxlVGxuLTAzb2E5MV9VOGVNZldMeWphUVQweGkzMzJrZjZnOHJUSUlB?oc=5",
+     "player": "Benjamin Morrison",
+     "signal": "injured_reserve"
     }
    ]
   },
@@ -3135,6 +4082,16 @@
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUVJ2RjlONXpyaXI1STZOWFY0bjhTejVBUS11Q3RydTNsSGRrZjBzZ2h0TXVBdDZJWlhEdVl2TEk2TGlIOUQydTl2NU9pWlJManhFQ1FJa0lrV0Z3dWRpYklNRjdac0M0TnpLM1p5T09lRFU0QWJMQmY0dElNcjJ3dF9vMVVaZFU0bnJSdjl0OA?oc=5",
      "player": "Colston Loveland",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T20:53+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "With Colston Loveland expected back \u2018at some point,\u2019 Chicago Bears are confident in other tight end options www.chicagotribune.com/2026/11/3",
+     "quote": "expected back 'at some point'",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n3kmcxkjcc2z",
+     "player": "Colston Loveland",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -3468,6 +4425,16 @@
      "title": "Sean McVay confirms an Achilles rupture for Rams OL Bill Murray, whom he said apologized to McVay for getting hurt Good news is that Rams LG",
      "quote": "expected to practice this week and hopefully play vs. Chiefs",
      "link": "https://bsky.app/profile/adamgrosbard.bsky.social/post/3n3f4uvb5v22w",
+     "player": "Steve Avila",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Rams injury updates: Higbee & Avila practice Sunday",
+     "quote": "trending upward on the Rams injury report",
+     "link": "https://sports.yahoo.com/nfl/articles/rams-injury-updates-higbee-avila-150300775.html",
      "player": "Steve Avila",
      "signal": "expected_to_play"
     }
@@ -6244,6 +7211,26 @@
      "title": "Bears\u2019 Colston Loveland week-to-week after dodging serious knee injury - Yahoo Sports",
      "quote": "Colston Loveland week-to-week after dodging serious knee injury",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYVBacUh4Q0t5NmZ1WjBILUs0aTZWeDlRYzd5WVF0ZU9fNXpBVjhpSzJKVmwtLUdIRXRtME94a3RHYlZqSzFuRkQwSW52T1RyX1VHMHVTajBCZVR0XzV0bnhnSkpxblczMm50a2ZrRFVPd0ZRSVVSUzRkNE9wUE1kcXRqM1QyMzZMOHo0X05B?oc=5",
+     "player": "Colston Loveland",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T17:52+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "Bears coach Ben Johnson on TE Colston Loveland's knee injury: \"The good news was we should be able to get him back at some point this year.\"",
+     "quote": "we should be able to get him back at some point this year",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n3kc2av44c2n",
+     "player": "Colston Loveland",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-11-30T20:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Ben Johnson on losing Colston Loveland: \"It impacts us. He's too good of a player for it not to. And yet, we've got some guys that can step ",
+     "quote": "losing Colston Loveland",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n3kkoe23dc2y",
      "player": "Colston Loveland",
      "signal": "out"
     }
