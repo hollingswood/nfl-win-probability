@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-11-30T23:12+00:00",
- "signals": 21384,
- "units": 4829,
+ "generated_at": "2026-12-01T14:43+00:00",
+ "signals": 21493,
+ "units": 4852,
  "skipped": {
-  "team_unclear": 467,
-  "no_game": 552,
-  "not_game_week": 1498
+  "team_unclear": 482,
+  "no_game": 563,
+  "not_game_week": 1504
  },
  "roster_check": {
-  "match": 20152,
-  "team_mismatch": 734,
-  "not_found": 495,
+  "match": 20244,
+  "team_mismatch": 736,
+  "not_found": 510,
   "ambiguous": 3
  },
- "graded": 2374,
- "pending": 90,
+ "graded": 2388,
+ "pending": 91,
  "overall": {
-  "n": 2374,
-  "correct": 1949,
-  "pct": 82.1
+  "n": 2388,
+  "correct": 1962,
+  "pct": 82.2
  },
  "by_signal": {
   "benched": {
@@ -32,24 +32,24 @@
    "pct": 88.1
   },
   "expected_to_play": {
-   "n": 634,
-   "correct": 495,
-   "pct": 78.1
+   "n": 637,
+   "correct": 497,
+   "pct": 78.0
   },
   "injured_reserve": {
-   "n": 290,
-   "correct": 241,
-   "pct": 83.1
+   "n": 293,
+   "correct": 244,
+   "pct": 83.3
   },
   "out": {
-   "n": 832,
-   "correct": 752,
-   "pct": 90.4
+   "n": 838,
+   "correct": 758,
+   "pct": 90.5
   },
   "returning": {
-   "n": 374,
-   "correct": 275,
-   "pct": 73.5
+   "n": 375,
+   "correct": 276,
+   "pct": 73.6
   },
   "suspended": {
    "n": 9,
@@ -57,40 +57,539 @@
    "pct": 55.6
   },
   "will_start": {
-   "n": 179,
-   "correct": 136,
-   "pct": 76.0
+   "n": 180,
+   "correct": 137,
+   "pct": 76.1
   }
  },
  "qb": {
-  "n": 268,
-  "correct": 176,
-  "pct": 65.7,
-  "pending": 19
+  "n": 269,
+  "correct": 177,
+  "pct": 65.8,
+  "pending": 20
  },
  "rule_population": {
-  "n": 216,
-  "correct": 156,
-  "pct": 72.2,
+  "n": 217,
+  "correct": 157,
+  "pct": 72.4,
   "pending": 15
  },
  "official_report_agreement": {
-  "n": 2056,
-  "agree": 1512,
+  "n": 2067,
+  "agree": 1520,
   "pct": 73.5
  },
  "lead_vs_report_hours": {
-  "n": 2464,
-  "median": 22.6,
-  "share_before_report": 63.7
+  "n": 2479,
+  "median": 23.2,
+  "share_before_report": 63.8
  },
  "qb_line_move_6h": {
-  "n": 424,
-  "avg_abs_after": 0.58,
-  "avg_abs_before": 0.38,
-  "avg_after_negative_signals": -0.33
+  "n": 438,
+  "avg_abs_after": 0.57,
+  "avg_abs_before": 0.39,
+  "avg_after_negative_signals": -0.32
  },
  "rows": [
+  {
+   "seen_at": "2026-12-01T12:41+00:00",
+   "player": "Aaron Donald",
+   "team": "LA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_KC_LA",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 32.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T12:41+00:00",
+     "source": "yahoo",
+     "outlet": "LA Times",
+     "title": "Aaron Donald is back to blowing up backfields ahead of showdown with Patrick Mahomes",
+     "quote": "Aaron Donald appears to be hitting his stride just in time for Thursday's showdown",
+     "link": "https://sports.yahoo.com/nfl/articles/aaron-donald-back-blowing-backfields-120000292.html",
+     "player": "Aaron Donald",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T12:23+00:00",
+   "player": "TJ Bass",
+   "team": "DAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_DAL_SEA",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 104.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T12:23+00:00",
+     "source": "team_sites_2",
+     "outlet": "Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "title": "TJ Bass to miss time, Cowboys OL options explained - Dallas Cowboys | Official Site of the Dallas Cowboys",
+     "quote": "TJ Bass to miss time",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaS02ejU0NGZ1WXJzR3NVZnFURVpoSEVTdlV0NS1fRFpoWFFVa2dFUnEtQjBxQnNTU0s5UFdvSjhTb3h3Y3FZQzhpbG9PU3dKVWp5aHJfNVhnSFQzU0pIbERRR1JNVk03bXExazZtRExnNGNFS3ZHeG9IMUdMbFhmMDlob0N5WGsxdEI1bw?oc=5",
+     "player": "TJ Bass",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T05:43+00:00",
+   "player": "Vidal",
+   "team": "LAC",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_LAC_TB",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 87.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T05:43+00:00",
+     "source": "team_sites_3",
+     "outlet": "Los Angeles Chargers",
+     "title": "5 Takeaways: Vidal Expected to Miss 'At Least 2 Weeks'; Updates on Herbert & More From Jim Harbaugh - Los Angeles Chargers",
+     "quote": "Vidal Expected to Miss 'At Least 2 Weeks'",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUlJOdkRxMHVwaTh5bDMwcXBWcTh0SEtPTHcxZjkwVmppeXFSMWZmMG42eW1hRXJEemdwQ1BOcVpVRGJNbTB4V1hKVGJwaXdDdjBYQWpOeGt4OVhCU1c1ck5BUkd4d0RpWDIwc2F6ZEhIX0tUMmdNMlNwQnFoNV8tVW1XelZlVVhZQldsVUV1a3NZNk5yTXhWTk1JNllIekNERlJ4aVp3?oc=5",
+     "player": "Vidal",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T03:23+00:00",
+   "player": "Alijah Vera-Tucker",
+   "team": "NE",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_13_BUF_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 89.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T03:23+00:00",
+     "source": "team_sites_3",
+     "outlet": "New England Patriots",
+     "title": "Patriots Activate G Alijah Vera-Tucker to the 53-Man Roster from Injured Reserve; Place WR A.J. Brown on Injured Reserve; Elevate DT Eric Gregory to the Active Roster - New England Patriots",
+     "quote": "Activate G Alijah Vera-Tucker to the 53-Man Roster from Injured Reserve",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFb1JKZGlRandhQmg5UXdFLW9JeHRnRFVIaGdfNHZvZm5lSXplX25BbDZjRk1YQThUaXBBRlFYUlhDTjJzenExSl93SDRmQnRHZmtqMWRyU0FQdHluQ0Y1allQQmNkQ0hCUkItUzRCbllVdGE2cUprejZ5QmFpOFE?oc=5",
+     "player": "Alijah Vera-Tucker",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T03:23+00:00",
+   "player": "A.J. Brown",
+   "team": "NE",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_13_BUF_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 89.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T03:23+00:00",
+     "source": "team_sites_3",
+     "outlet": "New England Patriots",
+     "title": "Patriots Activate G Alijah Vera-Tucker to the 53-Man Roster from Injured Reserve; Place WR A.J. Brown on Injured Reserve; Elevate DT Eric Gregory to the Active Roster - New England Patriots",
+     "quote": "Place WR A.J. Brown on Injured Reserve",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFb1JKZGlRandhQmg5UXdFLW9JeHRnRFVIaGdfNHZvZm5lSXplX25BbDZjRk1YQThUaXBBRlFYUlhDTjJzenExSl93SDRmQnRHZmtqMWRyU0FQdHluQ0Y1allQQmNkQ0hCUkItUzRCbllVdGE2cUprejZ5QmFpOFE?oc=5",
+     "player": "A.J. Brown",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T03:23+00:00",
+   "player": "Eric Gregory",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_BUF_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 89.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T03:23+00:00",
+     "source": "team_sites_3",
+     "outlet": "New England Patriots",
+     "title": "Patriots Activate G Alijah Vera-Tucker to the 53-Man Roster from Injured Reserve; Place WR A.J. Brown on Injured Reserve; Elevate DT Eric Gregory to the Active Roster - New England Patriots",
+     "quote": "Elevate DT Eric Gregory to the Active Roster",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFb1JKZGlRandhQmg5UXdFLW9JeHRnRFVIaGdfNHZvZm5lSXplX25BbDZjRk1YQThUaXBBRlFYUlhDTjJzenExSl93SDRmQnRHZmtqMWRyU0FQdHluQ0Y1allQQmNkQ0hCUkItUzRCbllVdGE2cUprejZ5QmFpOFE?oc=5",
+     "player": "Eric Gregory",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T00:42+00:00",
+   "player": "Kimani Vidal",
+   "team": "LAC",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_LAC_TB",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 92.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T00:42+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Chargers RB Kimani Vidal will miss a couple weeks with sprained knee",
+     "quote": "Chargers running back Kimani Vidal will miss multiple weeks with a knee injury",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-rb-kimani-vidal-will-miss-a-couple-weeks-with-sprained-knee",
+     "player": "Kimani Vidal",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-01T00:42+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Chargers RB Kimani Vidal will miss a couple weeks with sprained knee",
+     "quote": "Chargers running back Kimani Vidal will miss multiple weeks with a knee injury",
+     "link": "https://sports.yahoo.com/nfl/articles/chargers-rb-kimani-vidal-miss-002459752.html",
+     "player": "Kimani Vidal",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T00:23+00:00",
+   "player": "Jonathon Brooks",
+   "team": "CAR",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_12_CAR_TB",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -51.4,
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": "Questionable",
+   "report_agrees": true,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Monday Night Football: Panthers RB Jonathon Brooks is active; Bucs LB SirVocea Dennis is inactive",
+     "quote": "Panthers RB Jonathon Brooks is active",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-rb-jonathon-brooks-is-active-bucs-lb-sirvocea-dennis-is-inactive",
+     "player": "Jonathon Brooks",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-01T00:42+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Monday Night Football: Panthers RB Jonathon Brooks is active; Bucs LB SirVocea Dennis is inactive",
+     "quote": "Panthers RB Jonathon Brooks is active",
+     "link": "https://sports.yahoo.com/nfl/articles/monday-night-football-panthers-rb-001621675.html",
+     "player": "Jonathon Brooks",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T00:23+00:00",
+   "player": "SirVocea Dennis",
+   "team": "TB",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_12_CAR_TB",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -51.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Monday Night Football: Panthers RB Jonathon Brooks is active; Bucs LB SirVocea Dennis is inactive",
+     "quote": "Bucs LB SirVocea Dennis is inactive",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-rb-jonathon-brooks-is-active-bucs-lb-sirvocea-dennis-is-inactive",
+     "player": "SirVocea Dennis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Buccaneers vs. Panthers: Week 12 inactives",
+     "quote": "linebacker SirVocea Dennis",
+     "link": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-panthers-week-12-235520584.html",
+     "player": "SirVocea Dennis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "google_injury",
+     "outlet": "Tampa Bay Buccaneers",
+     "title": "Bucs-Panthers Inactives | SirVocea Dennis Ruled Out on Monday Night - Tampa Bay Buccaneers",
+     "quote": "SirVocea Dennis Ruled Out on Monday Night",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGNqYVRZdFd1NFdLYkN4OU50MGFNcGZrOVBGSmhIUEpYdWpZdXhSWF9ILThsUDUxWEMyMlRGRlJmUDVsckl0VkhBQVZuRTRXZFdrZnAyMXZCaHRGcTNyblpLRXN5RGo4My1CVXpuck4wdzAtMktGTFFIYmJaVjVyMl90RC16MmFMMm5YcHFwc21KcE9ZdF82UTB3?oc=5",
+     "player": "SirVocea Dennis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-01T00:42+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Monday Night Football: Panthers RB Jonathon Brooks is active; Bucs LB SirVocea Dennis is inactive",
+     "quote": "Bucs LB SirVocea Dennis is inactive",
+     "link": "https://sports.yahoo.com/nfl/articles/monday-night-football-panthers-rb-001621675.html",
+     "player": "SirVocea Dennis",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T00:23+00:00",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_13_SF_NYG",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 92.6,
+   "line_move": {
+    "after": -0.0,
+    "before": 0.5
+   },
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Kyle Shanahan provides encouraging update on Brock Purdy; 49ers wait other stars",
+     "quote": "Kyle Shanahan isn't ruling out Brock Purdy",
+     "link": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-provides-encouraging-brock-235856971.html",
+     "player": "Brock Purdy",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-01T12:41+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Illustrated",
+     "title": "Positive Brock Purdy Injury Update Shifts 49ers vs. Giants Odds for NFL Week 13 - Sports Illustrated",
+     "quote": "Positive Brock Purdy Injury Update",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcEJsaUF4OF9ZR2xpWEVmRXpnYlQ0NW0xaUpkdkZ0NlU2bEhiMEtoUmdpcW0xaUdUakhpN3VyOWFJRUVlRVFJaV9hczQzSWJUSkFsSW4tMER1UEJMbF9ySUg0eUtDQnNOemNhdUpCclZoOE5ZbDBxdWstRFZmX0NRb01lVEJSam5RZEJFSVdiT2tsMmhocTlPRHRtUGZSOUpramlyajNaVXhrY1dvUmo0?oc=5",
+     "player": "Brock Purdy",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T00:23+00:00",
+   "player": "Deebo Samuel",
+   "team": "SF",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_SF_NYG",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 92.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Kyle Shanahan provides encouraging update on Brock Purdy; 49ers wait other stars",
+     "quote": "isn't ruling out Brock Purdy, Deebo Samuel",
+     "link": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-provides-encouraging-brock-235856971.html",
+     "player": "Deebo Samuel",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-01T04:53+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "49ers\u2019 Deebo Samuel gets inspiring injury update after taking hard hit vs. Seahawks - Yahoo Sports",
+     "quote": "gets inspiring injury update after taking hard hit",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOG1mUE1fMXNLckpXSHI1bTF5aVVfTG9Sc2dfeWhaRXY5dUJIMkk2X0w2NzYtdWdmbHV4ZkhabVRGbV9mZzdyY0w3S0RXR2toakEtOHJOTzg5SEtiUVd5NG8zU0IxVk1la2J3VmxKOHdyZUVwUGxxR3JWTWJtWjMyWnYzOVJTbmJMNUszQ1VuZw?oc=5",
+     "player": "Deebo Samuel",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-01T00:23+00:00",
+   "player": "Dominic Puni",
+   "team": "SF",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_SF_NYG",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 92.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Kyle Shanahan provides encouraging update on Brock Purdy; 49ers wait other stars",
+     "quote": "isn't ruling out...Dominic Puni from playing this Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/kyle-shanahan-provides-encouraging-brock-235856971.html",
+     "player": "Dominic Puni",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T23:40+00:00",
+   "player": "Kedon Slovis",
+   "team": "ARI",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_13_PHI_ARI",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 93.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T23:40+00:00",
+     "source": "google_qb",
+     "outlet": "ESPN",
+     "title": "Cardinals to start Kedon Slovis at QB if Carson Beck is out - ESPN",
+     "quote": "Cardinals to start Kedon Slovis at QB if Carson Beck is out",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3ZCSjJrNkthSUloNEJOekdFNG94M1diUmJJUDV2MGpWUXJ2eEJRd09icHFRZzd1RGJQRjhVSTkxdkFtcmRiY28wa2gySmgyMmVHRjRDVm94OE8xR01RQjc0ZGJZYzVZV0FodEI3b3hOSkJzdDEwTnVyMGFZVUhaMVZGZzUyVGhlMHNMamlEeTFSbTVJOTJF?oc=5",
+     "player": "Kedon Slovis",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T23:23+00:00",
+   "player": "Sam Darnold",
+   "team": "SEA",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_13_DAL_SEA",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 117.6,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T23:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Seahawks will stick with Sam Darnold as starting QB, Mike Macdonald says",
+     "quote": "Seahawks will stick with Sam Darnold as starting QB",
+     "link": "https://sports.yahoo.com/nfl/article/seahawks-will-stick-with-sam-darnold-as-starting-qb-mike-macdonald-says-231300231.html",
+     "player": "Sam Darnold",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T23:40+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "Seahawks to keep Sam Darnold as starting quarterback vs. Cowboys - NFL.com",
+     "quote": "Seahawks to keep Sam Darnold as starting quarterback vs. Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPckE0T0pXZTk2QzlZSlZjYUZOUGhISjlLVjFTdnZ6RE1SYWhoTjI0RmFJZEJQOU51OUNLc01FTHlRSjFMZEVybG1JMWJBWklndFdILUkwZEFlMFF6cm0wV0plNE9YMlY3dE02YWh6dEsweE9yeTQ1bmlwU1hNUGJfTnVIYUpBY3ZCY0NPWVVGQVFoa3VCUlBXSGZteGEyY0hXUUFxRQ?oc=5",
+     "player": "Sam Darnold",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Seahawks' Mike Macdonald makes decision on starting QB; pushes back on idea of firing OC Brian Fleury",
+     "quote": "said he needed to talk to quarterback Sam Darnold before deciding on any type of QB switch",
+     "link": "https://www.cbssports.com/nfl/news/seahawks-mike-macdonald-makes-decision-starting-qb/",
+     "player": "Sam Darnold",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-01T00:42+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Sam Darnold to start for Seahawks in NFL Week 13 vs Dallas Cowboys - Yahoo Sports",
+     "quote": "Sam Darnold to start for Seahawks in NFL Week 13 vs Dallas Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQS1ZkQklsRXItNFd0eUNsR1lySm84WFRUdWFsS0UwZ2JaSHlZM2dYcU1zSm15aEdqc1k3NVFUdUdKcGJ5cXVwNXUwS2xRaHFaQ1lrelltby1IQThQVGJRVVI2X1ZLNDJEMm5DSEwzRVk2MEpjMkhYU0pqRmtwTlpHUHFXUUcwN3VDbGRz?oc=5",
+     "player": "Sam Darnold",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-01T01:23+00:00",
+     "source": "google_qb",
+     "outlet": "ESPN",
+     "title": "Seahawks decide to stick with QB Darnold next week vs. Cowboys - ESPN",
+     "quote": "decide to stick with QB Darnold next week vs. Cowboys",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdmJOd1l4X09iT0h5dHgwRW13blFfc21uX0Zoa2c5M1RpTkR5WHhzdVk4NW1WTHpNbWdXQ2hQODRjazhISmJ0NG9rakdTTklJYWdheXV5TkVIUkJneGtHanlhN3Y5dXlSaXpvMUFHSC13WWZ2XzQ3UUxBaEoxT01CYW1LRHBsWDJLZy1BSG5Hd2RfV09mUUhCZGpB?oc=5",
+     "player": "Darnold",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-11-30T23:23+00:00",
+   "player": "Isas Waxter",
+   "team": "LAC",
+   "signal": "suspended",
+   "qb": false,
+   "game_id": "2026_13_LAC_TB",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 93.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-11-30T23:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Chargers claim RB Jaleel McLaughlin off waivers, suspend CB Isas Waxter",
+     "quote": "suspend CB Isas Waxter",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-jaleel-mclaughlin-off-waivers-suspend-cb-isas-waxter",
+     "player": "Isas Waxter",
+     "signal": "suspended"
+    }
+   ]
+  },
   {
    "seen_at": "2026-11-30T22:53+00:00",
    "player": "Will Anderson",
@@ -136,7 +635,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 95.3,
-   "line_move": null,
+   "line_move": {
+    "after": 0.0,
+    "before": -1.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -289,6 +791,16 @@
      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPX2poUE1aekdpVnF5ZGZ6cmh3Z3VuN2ZmRU5CZzdITERTYUQ0OGN2OW9IRUd1THd6djJ0b0dqWFpIVE9VYmZwallBM3FIX0t1dXJqOEtBVlN2UjhMMU5LRlEyT2VZWGppQ29KM1A1ay1kdTZZdk1Wd3JFUjJVT0xxV2E1VnhxMmpwd3ZYU3g3OGVpMm9TSFJ3SW8zdVIzMmx4Uk5tWk9rU0xFenZVM1YyUjlxam84MDBDT0VBZFVZcmpxNmo3aV9lNEcxQjlnSGxjNU54TlJENXgxTjZ2bTBXY0ZaWllrTkpUbFNfUFdyN05QV1RUMFFJVWJKcXd3WEZyNXlDS3lyVE1TQQ?oc=5",
      "player": "Jack Campbell",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T23:23+00:00",
+     "source": "google_injury",
+     "outlet": "LancasterOnline",
+     "title": "Lions All-Pro linebacker Jack Campbell is improving from a neck injury, coach Dan Campbell says - LancasterOnline",
+     "quote": "Lions All-Pro linebacker Jack Campbell is improving from a neck injury",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQWmpQZDFnRVFWc2MxUWp4WEwxbVRlRTNnS0lCdWxxMGJjZVlvdE9NMmZZOHVCeURMdTNZOFJYUndoU2tRalZTaWl1M0NkeEFvR1JXZVphM0twUUdjM1laNG8xRDE0Qk54SG11TGJiSlNrRGg3ajItVDlvcC1FYmIxMTZVSzFZaDU1NS1OSU9Nc3BsOUtobXJtXzNITFVrZnRybC04dFRkOFJnM1JuclNQa1BFTzBtV29kX2o5QmJPY0JMMW1JS0dKTU1qVXVncWVYTzdRUXZrVGF3RXRKZFU5b2JHdFZzVlVvQ2wtNTBRRjJENnk1UTc1ZU41aW01dFY5UGhFaE1Xa0s0ZEluX2tmN1FZQWdKUQ?oc=5",
+     "player": "Jack Campbell",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -302,7 +814,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -48.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -337,7 +852,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -48.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -437,7 +955,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 97.4,
-   "line_move": null,
+   "line_move": {
+    "after": -0.0,
+    "before": 0.5
+   },
    "verdict": "pending",
    "in_rule_population": false,
    "evidence": [
@@ -563,7 +1084,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 97.6,
-   "line_move": null,
+   "line_move": {
+    "after": 0.0,
+    "before": 1.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -636,6 +1160,16 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3lmNG40MzBqT3V3MmxheC1IdEZKR3BwR2RYQmJpMGdZdG41QlZKdlBuVHJEMms1NzhQRnJOdzZGUUp5ckVJQnRTVDNsNjE4czVmQjBBTXdzSGlTbzZ5SWh2S3Z5T2pRbXZlaWxITFQ0cFNqMDhGWmxhWFQ1UFhyN0l2VE9vM21EQmRjUlhVM2ptTUZ1TUY0SHVGVGo?oc=5",
      "player": "Shedeur Sanders",
      "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-11-30T23:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Browns name Shedeur Sanders starter after Deshaun Watson injury - Yahoo Sports",
+     "quote": "Browns name Shedeur Sanders starter after Deshaun Watson injury",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMnRrRDFoSzdadkN2UU80UTFkMG8yemFQNjRoN3lGR285dHVWNUl4djk5a1hlTWpUT0tFRzg1SGw0Nl9Id3Z6WmVMUlZCeVVfTV9WQkJUcUZWb0pSZ0FPZFJFQzdxZldBODQ4ZjlqZWNua1UxNUJIaW5sSkZ3bXhFZUpQNmh4X2dQcTE3Q1pTTWNjdw?oc=5",
+     "player": "Shedeur Sanders",
+     "signal": "will_start"
     }
    ]
   },
@@ -649,7 +1183,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 98.3,
-   "line_move": null,
+   "line_move": {
+    "after": -1.0,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -695,6 +1232,16 @@
      "title": "Commanders suffer concerning injury to breakout player Antonio Williams - The Big Lead",
      "quote": "Commanders suffer concerning injury to breakout player Antonio Williams",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOTFNQjNjTmNNNEpaeTB4RmZTY2tXLTF6WHBsMjdxY2xxZm9DVDQ1eVVyVWNNYmk2MjBmR29IbENtUUM5NDB1MGF6NFVmSWtQTXU5d2xpVDg2TldQdkFVN2h0UHVlR0hvR1ZTYzlCRGVOcFNzUG9ZWlBPdndvNVg2TklOa2ZzX1U?oc=5",
+     "player": "Antonio Williams",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-11-30T23:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Commanders won't speed up Brandon Aiyuk's timeline due to Antonio Williams injury",
+     "quote": "due to Antonio Williams injury",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-wont-speed-up-brandon-aiyuks-timeline-due-to-antonio-williams-injury",
      "player": "Antonio Williams",
      "signal": "injured_reserve"
     }
@@ -860,7 +1407,10 @@
    "roster": "team_mismatch",
    "certainty": 0.75,
    "lead_vs_report_h": 99.7,
-   "line_move": null,
+   "line_move": {
+    "after": 1.5,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -881,6 +1431,36 @@
      "title": "Shedeur Sanders expected to start at QB in Bengals-Browns Week 13 game - Yahoo Sports",
      "quote": "expected to start at QB in Bengals-Browns Week 13 game",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQellTYkxEUTNPU2hGVUlDbmxlYWVrajJqU3QwUHRCZUdKekJDZnllSktQWmxieTg0dE9DaGpEYmVDUWNYX0xuMUFidHhPcXpSMHlSN1ZHRVEtVGJLRHRDckNCVDNWUm9Td19sbldCcXR2eW9wdFZOQURFTk5tWUFVczloRkd2eThKbUxMN290SQ?oc=5",
+     "player": "Shedeur Sanders",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-11-30T23:40+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Shedeur Sanders expected to start at QB in Bengals-Browns Week 13 game - Yahoo Sports",
+     "quote": "Shedeur Sanders expected to start at QB in Bengals-Browns Week 13 game",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd211Yk1RMGtpVDhDc1NVUnh6YS1paU0yTDFyaVlFS1pjQU1PMGdpYmROOWg2UVlrc0hWdGM2VUNZbkh3c2VWTFZ6NERHUFk4UlFWalI1Q0NEdkJDaGIwSXhvdjlLdFZoLVJEMTlFdGNidll5WEljUjVub3BDSWxxRXZrLWNQZFkwNVNMTDloQQ?oc=5",
+     "player": "Shedeur Sanders",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-01T03:23+00:00",
+     "source": "google_qb",
+     "outlet": "Sacramento Bee",
+     "title": "Shedeur Sanders expected to start at QB in Bengals-Browns Week 13 game - Sacramento Bee",
+     "quote": "expected to start at QB in Bengals-Browns Week 13 game",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42YUxNNDY5Y0RFa0JIQXFHcGhzd3lDNExOTGhCVjRNaE1jb2o2SlVuVHVILUpvN0VYa19ZVnhJMlpxRjl1T2dCQ05GVWNZNXFxTG5FcHczMUdYLTNjRFN0Vw?oc=5",
+     "player": "Shedeur Sanders",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-01T03:41+00:00",
+     "source": "google_qb",
+     "outlet": "Tacoma News Tribune",
+     "title": "Shedeur Sanders expected to start at QB in Bengals-Browns Week 13 game - Tacoma News Tribune",
+     "quote": "expected to start at QB in Bengals-Browns Week 13 game",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRWjl4NF93QWw4RF84amtxUXJaZGRXV0N1RjNJMktBRE56WmNSbEVDV053RVB2SFRwOWUyOFJKOWpZLVJUSU9FX1RyVDRSLWh3TFZZa2ZxQmNrS29RUzVadHJJQmYxZGZqQnM4?oc=5",
      "player": "Shedeur Sanders",
      "signal": "expected_to_play"
     }
@@ -997,6 +1577,16 @@
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-announce-walker-little-and-jarrian-jones-suffered-season-ending-knee-injuries",
      "player": "Walker Little",
      "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-01T05:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jaguars fear Walker Little is done for year with knee injury - Yahoo Sports",
+     "quote": "fear Walker Little is done for year with knee injury",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGw5UFV6RTd2S2swVHh0c3c2ckI3UnJZbk4ySDRiOFNwZUxQYTVOVXV2RjVuVHVlOW9tNnRnUDFkRy1JM0VMYnVwUFBOdjY3REZEczNNYksyTG9xOWZaWkg5MHhiNy1YYnFsbHptUUR1eFBzYThlelprWVlyWS1VSUFwQ0l6TVVPYVFrSQ?oc=5",
+     "player": "Walker Little",
+     "signal": "injured_reserve"
     }
    ]
   },
@@ -1050,6 +1640,16 @@
      "title": "Sources: Jaguars fear starting LT Walker Little will miss rest of season - ESPN",
      "quote": "Jaguars fear starting LT Walker Little will miss rest of season",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaC1USzhZLXZYWTZRd21od2VZTHlkbkxmUHk3cFl3V284bkhtQ0VWZV9SMk45cFkwM2dKUXhsWi02eGJfVWwzNVNHWnEtSk5GSnlENXl4ZHc4UllLT2NUOUpoVzJPbFpLY0RKalpILVFaWERuU3VmTmhfclEwcFJsbEhDMUs4OVM4Q1NrcTR2aUV5ZGdnZE1kZ1NvX3o0dw?oc=5",
+     "player": "Walker Little",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-01T02:48+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Sources: Jaguars fear starting LT Walker Little will miss rest of season - ESPN",
+     "quote": "Jaguars fear starting LT Walker Little will miss rest of season",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYnRIdW5zVTc2V21qMld4SWx4MVpKbnQxQlJ4Nkl5LVBERE1sM3pUbEo5a3RLY3JwRm1naWlfZnRyYlVBaVhIdHUwRmptdDNiMnUyNW9RbVVMaDdaeVh1VldpcFdQUlZyNHRONGNkanNsZ1B6cEhxMVJZdHp3UzUyT29tT1ZPS1A4RkZ3Und0c0hoTHE5WTliNkFIemlfdw?oc=5",
      "player": "Walker Little",
      "signal": "out"
     }
@@ -1411,6 +2011,16 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVlYWWJnZWNNV2pFMTlJbm5zc0Jid19NeHFjbExXQ280NC1BWEczNEpGWHE0aVJhWTdSTzFjZjNhM0ZkcHctSlJRVGhfeFdOeWwzeXZUMlg1NXJWMk55NTFxQl9zSC1aSEdjZnlBdkpjLUlaeEF6TzAwTlNSRXVTYXhBLVRPTFl3WGRHSnpiZlJ2VVV1NUU4dzVPX0dxMmY1?oc=5",
      "player": "Johnson",
      "signal": "benched"
+    },
+    {
+     "seen_at": "2026-12-01T02:34+00:00",
+     "source": "google_qb",
+     "outlet": "ESPN Singapore",
+     "title": "Cardinals QB situation 'week-to-week' after Johnson benched, Slovis comes in - ESPN Singapore",
+     "quote": "Johnson benched, Slovis comes in",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFQ5WlRrN3BlY0ZmZDBLelFKMEVMcjgyZmxKaGs0OW9tRXM3QUtkZzVlWjN2VUlBdXpZVy1XVFRIUzlHSE1aaU1oc2M5SmVCLWlZeWhEQzdORzVBR2hDaEtrc184cjRvMnFHc3Z6WUllbWZEZ3ZPZkROQUtwRDFCTTdHcC1XaVNoaWJuWGE0T1dwb0k1Qm9Jak01XzZwanIyUzFSLQ?oc=5",
+     "player": "Johnson",
+     "signal": "benched"
     }
    ]
   },
@@ -1448,6 +2058,16 @@
      "title": "Cardinals QB situation 'week-to-week' after Johnson benched, Slovis comes in - ESPN",
      "quote": "Slovis comes in",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORVlYWWJnZWNNV2pFMTlJbm5zc0Jid19NeHFjbExXQ280NC1BWEczNEpGWHE0aVJhWTdSTzFjZjNhM0ZkcHctSlJRVGhfeFdOeWwzeXZUMlg1NXJWMk55NTFxQl9zSC1aSEdjZnlBdkpjLUlaeEF6TzAwTlNSRXVTYXhBLVRPTFl3WGRHSnpiZlJ2VVV1NUU4dzVPX0dxMmY1?oc=5",
+     "player": "Slovis",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-01T02:34+00:00",
+     "source": "google_qb",
+     "outlet": "ESPN Singapore",
+     "title": "Cardinals QB situation 'week-to-week' after Johnson benched, Slovis comes in - ESPN Singapore",
+     "quote": "Slovis comes in",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNFQ5WlRrN3BlY0ZmZDBLelFKMEVMcjgyZmxKaGs0OW9tRXM3QUtkZzVlWjN2VUlBdXpZVy1XVFRIUzlHSE1aaU1oc2M5SmVCLWlZeWhEQzdORzVBR2hDaEtrc184cjRvMnFHc3Z6WUllbWZEZ3ZPZkROQUtwRDFCTTdHcC1XaVNoaWJuWGE0T1dwb0k1Qm9Jak01XzZwanIyUzFSLQ?oc=5",
      "player": "Slovis",
      "signal": "will_start"
     }
@@ -3033,7 +3653,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -18.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3043,6 +3666,16 @@
      "title": "Buccaneers-Panthers Injury Report Nov.28: Winfield Jr., Morrison and Hayes Ruled Out - Tampa Bay Buccaneers",
      "quote": "Winfield Jr., Morrison and Hayes Ruled Out",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcTJoTFFsSnZqTWliS2Rad0ZMUzNIMmpIWXF3dlduZzRzVkk2LWZpWXhpSzNVaEoyWXBfSU9JMFl5MzBuaURpQWVYWXV5SDIzbFVUZTFOZldCRk9BTC02aEZyNkk4WXI2ZkNtdzg5aUdOai12RlU4TVBCbDZCb2lfeXY3QXNKSzg?oc=5",
+     "player": "Antoine Winfield Jr.",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-01T00:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Buccaneers vs. Panthers: Week 12 inactives",
+     "quote": "Safety Antoine Winfield Jr. will miss his second consecutive game with an ankle injury",
+     "link": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-panthers-week-12-235520584.html",
      "player": "Antoine Winfield Jr.",
      "signal": "out"
     }
@@ -3425,7 +4058,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -2.8,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3926,7 +4562,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 1.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4105,7 +4744,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 3.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4170,7 +4812,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 3.2,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4205,7 +4850,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 3.2,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6488,6 +7136,16 @@
      "title": "Jalen Hurts Injury Update: Eagles QB Out vs. Cowboys on Thanksgiving, Expected to Miss Rest of Season With Blood Clots in His Lungs - Pro Football Network",
      "quote": "Eagles QB Out vs. Cowboys on Thanksgiving",
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS2o1Nm5HOUI0OTNiQVNLYUpqU245ZjFFVEhtQ0ZqQ2F6TmtGYS1feWdXZlFPNzdoRFdxT0tTTlhwbzEzRGFNVUFpQUpSYkRpMHpydU1MRTJGbHNRUVRsWGYyQVZOalZUd1otdGtzOE1TTjIyT3BMZVY0TXNTMllpa2F4RE9mUnRNTWZVcUxxQ3hYdnFIR1EwNFNMR0dMQmtMYnU4dA?oc=5",
+     "player": "Jalen Hurts",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-01T07:23+00:00",
+     "source": "google_injury",
+     "outlet": "\u61c2\u7403\u5e1d",
+     "title": "Jalen Hurts diagnosed with blood clots in both lungs; Eagles expect full recovery - \u61c2\u7403\u5e1d",
+     "quote": "diagnosed with blood clots in both lungs",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1KeXR2ejR1T1lXNmd5X3Y3SEFUeVFrOWNzRzJXRGl6MlRsV3JsUDQtZlZ2NmFSckpWRnhjdElCc0pCbnJoTTFIMUNudlhiM3c?oc=5",
      "player": "Jalen Hurts",
      "signal": "out"
     }
@@ -9604,7 +10262,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 95.2,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9629,7 +10290,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 95.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10746,7 +11410,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 121.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12455,7 +13122,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -107450,9 +108120,9 @@
   "reasons": [
    "precision 72% (needs >= 95%)"
   ],
-  "n": 216,
-  "correct": 156,
-  "precision": 0.7222,
+  "n": 217,
+  "correct": 157,
+  "precision": 0.7235,
   "rules_version": 1,
   "min_n": 25,
   "min_precision": 0.95
