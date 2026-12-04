@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-04T00:28+00:00",
- "signals": 22142,
- "units": 5089,
+ "generated_at": "2026-12-04T14:47+00:00",
+ "signals": 22269,
+ "units": 5119,
  "skipped": {
-  "team_unclear": 497,
+  "team_unclear": 500,
   "no_game": 566,
-  "not_game_week": 1527
+  "not_game_week": 1554
  },
  "roster_check": {
-  "match": 20849,
-  "team_mismatch": 761,
-  "not_found": 529,
+  "match": 20970,
+  "team_mismatch": 764,
+  "not_found": 532,
   "ambiguous": 3
  },
- "graded": 2388,
- "pending": 150,
+ "graded": 2420,
+ "pending": 131,
  "overall": {
-  "n": 2388,
-  "correct": 1962,
-  "pct": 82.2
+  "n": 2420,
+  "correct": 1991,
+  "pct": 82.3
  },
  "by_signal": {
   "benched": {
@@ -32,24 +32,24 @@
    "pct": 88.1
   },
   "expected_to_play": {
-   "n": 637,
-   "correct": 497,
-   "pct": 78.0
+   "n": 645,
+   "correct": 504,
+   "pct": 78.1
   },
   "injured_reserve": {
-   "n": 293,
-   "correct": 244,
-   "pct": 83.3
+   "n": 298,
+   "correct": 248,
+   "pct": 83.2
   },
   "out": {
-   "n": 838,
-   "correct": 758,
+   "n": 852,
+   "correct": 771,
    "pct": 90.5
   },
   "returning": {
-   "n": 375,
-   "correct": 276,
-   "pct": 73.6
+   "n": 378,
+   "correct": 279,
+   "pct": 73.8
   },
   "suspended": {
    "n": 9,
@@ -57,40 +57,604 @@
    "pct": 55.6
   },
   "will_start": {
-   "n": 180,
-   "correct": 137,
-   "pct": 76.1
+   "n": 182,
+   "correct": 139,
+   "pct": 76.4
   }
  },
  "qb": {
   "n": 269,
   "correct": 177,
   "pct": 65.8,
-  "pending": 27
+  "pending": 30
  },
  "rule_population": {
   "n": 217,
   "correct": 157,
   "pct": 72.4,
-  "pending": 22
+  "pending": 24
  },
  "official_report_agreement": {
-  "n": 2067,
-  "agree": 1520,
-  "pct": 73.5
+  "n": 2094,
+  "agree": 1535,
+  "pct": 73.3
  },
  "lead_vs_report_hours": {
-  "n": 2538,
+  "n": 2551,
   "median": 23.6,
-  "share_before_report": 64.5
+  "share_before_report": 64.6
  },
  "qb_line_move_6h": {
-  "n": 457,
+  "n": 460,
   "avg_abs_after": 0.55,
   "avg_abs_before": 0.38,
   "avg_after_negative_signals": -0.3
  },
  "rows": [
+  {
+   "seen_at": "2026-12-04T13:43+00:00",
+   "player": "Drew Lock",
+   "team": "SEA",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_13_DAL_SEA",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 31.3,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T13:43+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Illustrated",
+     "title": "Seahawks QB Drew Lock Likely to Miss Rest of 2026 NFL Season - Sports Illustrated",
+     "quote": "Likely to Miss Rest of 2026 NFL Season",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcXJRN0JFYnY5S1NBWG4yYkJNUXcxaTdKb2lGUVloa2MzMDhUaVVmNjVsb3B3SERxNVNFLXpLQ3U2aGZ2elJiWUFhajBzTXdDMWJUQ25SWGw0ZlJEWGxwSnhZanhTRUkyWmJseWJxZFJ1VjJBem5BSmxwbHJ5dUU4REpXazc1cDRvQ0o4VjcyZlJrcWFhMHpUYld3Z0xmdw?oc=5",
+     "player": "Drew Lock",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-04T14:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Pre-Snap Reads: With Lock out, who\u2019s the Seahawks\u2019 QB2?",
+     "quote": "Drew Lock's Likely Season-Ending Injury",
+     "link": "https://sports.yahoo.com/nfl/articles/pre-snap-reads-lock-seahawks-140000424.html",
+     "player": "Drew Lock",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-04T14:23+00:00",
+     "source": "google_injury",
+     "outlet": "Athlon Sports",
+     "title": "Drew Lock\u2019s Likely Season-Ending Injury Leaves Sam Darnold With No Safety Net in Seattle - Athlon Sports",
+     "quote": "Drew Lock's Likely Season-Ending Injury Leaves Sam Darnold With No Safety Net in Seattle",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZkJfSy1iLWFSbmdueEdwMG8xOUxJQmNTR3JDQWFkNVV0NmcwcUZGdlhoRWxMX19iRFMzLV9PVjBIakZnejBKU2dVSjQtY3ZGaW4wREFod1h3YWc2cVNWNTRtRkFCVTM2MUJuQ1Y3RWtPb3NVNUJzcW84NFZxV0VqV1hubTFORzg?oc=5",
+     "player": "Drew Lock",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T12:58+00:00",
+   "player": "Carlton Davis",
+   "team": "NE",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_13_BUF_NE",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 8.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T12:58+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Patriots get \u2018infectious\u2019 Carlton Davis back just in time",
+     "quote": "Patriots get 'infectious' Carlton Davis back just in time",
+     "link": "https://sports.yahoo.com/nfl/articles/patriots-infectious-carlton-davis-back-103000444.html",
+     "player": "Carlton Davis",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T12:58+00:00",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_13_PHI_ARI",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 8.0,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T12:58+00:00",
+     "source": "google_qb",
+     "outlet": "Wisevoter",
+     "title": "Eagles to Start Joe Milton Against Cardinals - Wisevoter",
+     "quote": "to Start Joe Milton Against Cardinals",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOElaS2NvYmhPWHd2WEZFOHc0R3AzalNCVThfdFFmUDZQUlM1TDlzYUtMUmF6QmRwcXltUUlxV1MzMS1nWGpQYUx1aXhrNU43djBER2Z1VjRZLXNULVV4dE5JcEJwSkFERUVXek1kMUU5SU1BeERQT2ZySzBOb1FvVG05TUtzTXV6UU5GS1VwR05icVNEZTJLckkwZ1FraFl1?oc=5",
+     "player": "Joe Milton",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T09:48+00:00",
+   "player": "Justin Tucker",
+   "team": "KC",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_KC_CIN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 179.2,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T09:48+00:00",
+     "source": "google_context",
+     "outlet": "Sky Sports",
+     "title": "Justin Tucker: Kansas City Chiefs kicker makes NFL return after serving 10-game suspension last year following sexual misconduct allegations - Sky Sports",
+     "quote": "makes NFL return after serving 10-game suspension",
+     "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPeHh1MUNzWlBYQ05LMFhIbV9wVjNQeS1nSG9JOWlTbU9oS29naHhKVU50OS1wVVlYcDVzTldpQVU1V1B0RThzZkZldUIwN0NqQzJWbkxpZ2FHQnNMdEduTWlEM2NjRldsM3FuVXdZTWtteWVYLW14c2NPdmtaeFVVblBfSEpTVDZBQm1Da1pidjF1UE4xZm5qZ1JlTDk5UmJJZExpUFYzUWFENldKaHZydGluakh4RmRmcjdNTHpIWnlMVVBiSGVldWFyZ2lKcDJsU04yZjhPa1hJRllpR0ZncmxKSWl1OWtHX1ljdUFVZ1pWRXJrTjBKSmNVSkJCaFM2NGNmYjJSM1FtWkVWcXdrcw?oc=5",
+     "player": "Justin Tucker",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T07:18+00:00",
+   "player": "Matthew Stafford",
+   "team": "LA",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 0.5,
+   "lead_vs_report_h": 181.7,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T07:18+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Matthew Stafford\u2019s shoulder injury raises alarm bells for already battered Rams",
+     "quote": "Matthew Stafford injured his right shoulder against the Chiefs on Thursday Night Football",
+     "link": "https://sports.yahoo.com/nfl/articles/matthew-stafford-shoulder-injury-raises-065107342.html",
+     "player": "Matthew Stafford",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T04:58+00:00",
+   "player": "Myles Garrett",
+   "team": "LA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 184.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T04:58+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:nateatkins.bsky.social (LA)",
+     "title": "Rams star Myles Garrett said he tweaked both hamstrings at different points in the game. But he also said he doesn\u2019t think there\u2019s any risk ",
+     "quote": "he doesn't think there's any risk of not playing next week against the 49ers",
+     "link": "https://bsky.app/profile/nateatkins.bsky.social/post/3n3sypmj7722b",
+     "player": "Myles Garrett",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-04T04:58+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:adamgrosbard.bsky.social (LA)",
+     "title": "Rams DE Myles Garrett says he hurt both hamstrings at different points in the game, but he said he does not expect it to impact his availabi",
+     "quote": "he said he does not expect it to impact his availability vs 49ers in 10 days",
+     "link": "https://bsky.app/profile/adamgrosbard.bsky.social/post/3n3syop4jn22l",
+     "player": "Myles Garrett",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-04T06:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Myles Garrett says he doesn't expect to miss more time after leaving Rams-Chiefs with hamstring injury - Yahoo Sports",
+     "quote": "Myles Garrett says he doesn't expect to miss more time after leaving Rams-Chiefs with hamstring injury",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOckNrUVZjQ2RDY2dlOWF0QW5hc0hfV3Zha1ZMSlZvcUVoTHZZSHg4c0RFUklVSHZhWU82cnFBTURfMjNZbEtndDFHanJpeVZleFkxM3VUMVpVQk9nTnlTOWpJdzlzZmw5QW9qdVBRY1lDNVdDY285ZllDVmdKenV4M3Zwak9zTzBpSC1NSnVPLVpSTURhQnRieVBhN0RPM3NPRjY0d2hHNzNySnk3WDdJc002LUR2bEpzVFh0dXkwT0FScTNVa05Pb1pDUGhLVGNaMk9lc3VCc20za1lzNkRaVXRaemE5R2JKSndCdFJyT09PbmU2M2xzTzA0dw?oc=5",
+     "player": "Myles Garrett",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-04T09:46+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Myles Garrett: I'll be on the field when it matters next week vs. 49ers",
+     "quote": "I'll be on the field when it matters next week vs. 49ers",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-ill-be-on-the-field-when-it-matters-next-week-vs-49ers",
+     "player": "Myles Garrett",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T04:23+00:00",
+   "player": "Myles Garrett",
+   "team": "LA",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 184.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T04:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Myles Garrett exits Rams&#39; loss with hamstring injury in latest blow to playoff hopes",
+     "quote": "exits Rams' loss with hamstring injury",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/myles-garrett-exits-rams-loss-with-hamstring-injury-in-latest-blow-to-playoff-hopes-041601788.html",
+     "player": "Myles Garrett",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-04T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "Myles Garrett dealing with hamstring injury after getting banged up during Rams-Chiefs game - ClutchPoints",
+     "quote": "dealing with hamstring injury after getting banged up",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUxVcjltQlBfUlNaZGNsenVjR0RxbmMzTDdDU3l6ZXpaQUp6blpkc3F4UGtKQXhFT3V1NU82SWdFcElyLXhMVVBVNmtsV0NEaVRvakZyRmFGeFhBb1hCVkM5OVJfR19NbWlfMGY2cjVfdzRlRUlCbFBPR19ORDhjb0FxZUQ0a0hOR2JzbkF1X3ZUYlZNSFZaNVJmbElUbmdvN00yaVpqQkc?oc=5",
+     "player": "Myles Garrett",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-04T04:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:adamgrosbard.bsky.social (LA)",
+     "title": "Rams lose 17-10. But the bigger concern is the state of Myles Garrett's hamstring",
+     "quote": "bigger concern is the state of Myles Garrett's hamstring",
+     "link": "https://bsky.app/profile/adamgrosbard.bsky.social/post/3n3sw33dhok22",
+     "player": "Myles Garrett",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-04T04:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "What happened to Myles Garrett? Rams star hampered by injury vs. Chiefs",
+     "quote": "appearing to suffer a hamstring injury",
+     "link": "https://sports.yahoo.com/nfl/articles/happened-myles-garrett-rams-star-040150300.html",
+     "player": "Myles Garrett",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T02:00+00:00",
+   "player": "Patrick Mekari",
+   "team": "JAX",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_13_JAX_CHI",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 19.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T02:00+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Illustrated",
+     "title": "Jaguars-Bears Injury Report: Why Patrick Mekari's Return Is More Imminent By the Day - Sports Illustrated",
+     "quote": "Return Is More Imminent By the Day",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR0pqRFFwRVlGNGhHOU9fcm1ULUpOY1R1eVdoOU90ZzE0bjNfRmdLMEM4dGRidG1aeWZfUHQwOGZNSHRtcGUzVTF1MkFtZnYxcV9hdEpGZTE3bGdqbVNTZkVXampFT041ZWlfbmRka2l0bmRPbWhvN0F3a3ZiZnRJTEUzV29Dd3FxV3ZOcm43QnNVTENQT0x3eXIzT1RjNTFpM3hDb2Y3OG4yV01yUDFQZEs1X0x0bjZBWXJGeHVuOA?oc=5",
+     "player": "Patrick Mekari",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-04T03:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jaguars-Bears Injury Report: Why Patrick Mekari's Return Is More Imminent By the Day - Yahoo Sports",
+     "quote": "Patrick Mekari's Return Is More Imminent By the Day",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjFCaGJVTXduMW1qZnUyT283dndCSmZ3TlBPc00weTVzUHBiU19DSWFKMVdGcGxET0RpVUhLWmJZWU9NczF0Y2JqQVVlRnhGVnVKeFFJMTZ6RnhINzk2ZVQtNzdLendkV2ZQd2Y5TGZxVlRnQnpCNXZSSkQyVEN1N3B0M0tKVmNZbksxLQ?oc=5",
+     "player": "Patrick Mekari",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T01:24+00:00",
+   "player": "Kenneth Walker",
+   "team": "KC",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_KC_CIN",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 187.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T01:24+00:00",
+     "source": "google_injury",
+     "outlet": "KRQE",
+     "title": "Chiefs RB Kenneth Walker back from 3-game injury absence to face Rams - KRQE",
+     "quote": "back from 3-game injury absence to face Rams",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRHZfMGtmUGVwY2E1WVJRb2tDNjVWZjlFOW81cXdkNWhObGg2QnI0ck1WdmhGT0VmTDZuUXlFckFjeFB0RzcwT3Q5LU5BMTRVMDl1SEhKNFQxMEpaMU1WT2EyWmRjT1pYekp3cXlUakhERXNpNzN3b0xsUUdSUUNqTEdtNU1leFlqeUEteFZEX2NhNzRaTkN1eEljTkc0NTZDRTVZ0gGoAUFVX3lxTFB1NUtKRVVEV1luRFFrZDZ5eUY4aUtjNGJxNnd3SzVaSnBfNXBRV2dtQ204S2tuX1VRZjBWMUhjdEZpX212NlA3MjA2UmRILVdhWGlvSVF5c1lCYUQxRUloekhmbnNXcWRDelQtVEQ0OW12MXRpVW1XWU9palhvV1o0aEppQy1zVW1XdjNXZGdXbU91bnBTekhhQ3lYUjVQcmpkd09ERmNnUA?oc=5",
+     "player": "Kenneth Walker",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-04T01:45+00:00",
+     "source": "google_injury",
+     "outlet": "Bozeman Daily Chronicle",
+     "title": "Chiefs RB Kenneth Walker back from 3-game injury absence to face Rams - Bozeman Daily Chronicle",
+     "quote": "back from 3-game injury absence to face Rams",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcmZiQ05wYW1maDVXWVJqZ1JJWDJmeDNGQTlTelZwRXNCbVhFV2hveXRRQy12V2d0OGJ1MTRlRjR3U1E0MWphYnp5UzlNSWNkeHpDSk5wNlFmdTdSX1VvcV91dzVkZk8wT0N3bnhjbm5CRWtrWkFtRENmeTdZYkh5ZjZHWW9iWGJWejVZQzJoRXV0OHpUWnFJQkdOM3Q0WWZMRzFkbnptM014dGl5dXVTT3FIVWpQYzFUMXFzLXRzVDRGUXFYQ3RzbWhuWS1vQlJ1WlZMMTRZMk0zcVRLMjVoOHQ5SUFXRFhWeF9LMlpkdUQxSGNHVUFyWnZsNnA5Zw?oc=5",
+     "player": "Kenneth Walker",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-04T01:45+00:00",
+     "source": "google_injury",
+     "outlet": "LancasterOnline",
+     "title": "Chiefs RB Kenneth Walker back from 3-game injury absence to face Rams - LancasterOnline",
+     "quote": "back from 3-game injury absence to face Rams",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY0daTm92cGFUYWNtYXltWDEtNDl2ajMxeHFuQkVkSkRPbnBmdm1uTjZjNXlPcUxxZE1sNEZ5c0tYSlhmS3lkTFlGUnJITzQzaXdOR1d4TXpFVGF1TnQxYUpZSE5YT2FvU2tDcUQyVEozVVF5QjBQalp5RlFGMHN3UmllUGJKcXlTRUhucmNGQWo3M2M5aklBRDJoQ2xyY3EwSl83M21BVVhnTUQ0akFBTkJaV1V4bXBYSTdkd25nQXluV092TS05eEo0bE04X3BpMUN1WURiWGFLSlRKbUVEdHZ2Mm4tZEZCb05wcm5HYw?oc=5",
+     "player": "Kenneth Walker",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-04T02:23+00:00",
+     "source": "google_injury",
+     "outlet": "FOX Sports",
+     "title": "Chiefs RB Kenneth Walker back from 3-game injury absence to face Rams - FOX Sports",
+     "quote": "back from 3-game injury absence to face Rams",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPajRpLUVVSnhJN0VabWxuVDRBVm4zclBpekt1Ny04WUZQZjJocXhZLWtfQnVCZlhiSndpSm54ZTBHZ0xfQjJuMzFJeVM3QXJDbGp6eHJ6aVk3UjI1YUZKaDg2eHA0cTlTTUVsc0ZxdTZZVjgwVG9EaTFEXzlUR2RrMDExZTRtak9Yb2ZfUTNiUkFBbXQ0T1VHOXNxV1UyV3BCbFQxOEduNGFxZTQ?oc=5",
+     "player": "Kenneth Walker",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-04T03:23+00:00",
+     "source": "google_injury",
+     "outlet": "CBS Sports",
+     "title": "Week 13 Fantasy football injury update: Kenneth Walker returns, Josh Jacobs and Saquon Barkley in limbo - CBS Sports",
+     "quote": "Kenneth Walker returns",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmRycG9HRW5MYmRrUEZhSEJGV1oyUVBwbk1fQWVPd19Tby13QzYxZk14M3plMXJfWEZGZ3l5dllyd0h6TUZvX0doc0UyWVI2c0ZXYjhHdlhzSmo5R0pVNkxrM0NXWHdZZExFV2NDV0lYS0VmSzE4TnhyYlNPZHEySDg5MC1KSWoyMEl4eGdWMjlUWEQ1UkNkeVBlbnRPanpiZWc4RUpNV3NDT21qVGFR?oc=5",
+     "player": "Kenneth Walker",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-04T12:58+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Chiefs RB Kenneth Walker back from 3-game injury absence to face Rams - Yahoo Sports",
+     "quote": "back from 3-game injury absence to face Rams",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUEFmNmlQbW4wbHAxR2dZQXNvRUFpOEFwUEV2aWtKM2dUVndWc3VLY3cwN3pjSWhMWFFrTm4yOHNMRGVuNlZXWUpZNDBLcmdvaGFPY3BJdFI0Q1dzd2Rhb0JBRGRzTGtPSl9jVHI3VVlqemY5WlBFT1ZJN1laQzRqVUhoSk42Y2RaZEE?oc=5",
+     "player": "Kenneth Walker",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T01:24+00:00",
+   "player": "Justin Tucker",
+   "team": "KC",
+   "signal": "will_start",
+   "qb": false,
+   "game_id": "2026_14_KC_CIN",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 187.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T01:24+00:00",
+     "source": "google_context",
+     "outlet": "AP News",
+     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - AP News",
+     "quote": "turn to controversial kicker Justin Tucker",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNMbGgzVnZRQzVqaHkzRGh5Q284NFdXZVdQZ25LSTBMeUg5WG11WnEwVnJLNGM1VFl3cXNXWmxaVWhCYTE1d1RXUF90UnJHeXNRZlE2bi1yTTNmcmdGdGlScHlvT2pTOVlUSWgzamRzMkxCbjYxNmJYMUtOcWZPdVJUbk1VdHpaQnVWN1Y0aUNtZTJFbjVZR1U2RVE?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-04T01:24+00:00",
+     "source": "google_context",
+     "outlet": "The Herald Journal",
+     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - The Herald Journal",
+     "quote": "turn to controversial kicker Justin Tucker",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSGplT0JCNGtNQzRKVTZRV1pJd2lnblVZeFVTVF92cE5nMEs3QmNRTVA5bm4zZlFnRURKWTBEVWZHOXRiZjFoS0ZTQzUxTXhLd0Z0YzRVZkRONEpldTVZOXUwd2sxSFdvdHFNSjZjQ2JabUd5V1B2SWlnbzJ4bjRMZDlhdEYwY0NubFVrd2k5RmM5Qk9UTWpKT01hNGpXeV9SNG1hekpQQWZoUlQtTWJRYXI3QW9CU3g0WTNGcGdOTTVGZzk0YlF0ai1DNk5oSW5CXzhoVkxmY0xRSnVXdVc5Mzg5REVLejE1RkRtMlFUTURIQVlqVFF1cHFXOXF3OVBialhPSXVxb0ljNS1Nczd3THJn?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-04T01:45+00:00",
+     "source": "google_context",
+     "outlet": "The Cumberland Times-News",
+     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - The Cumberland Times-News",
+     "quote": "turn to controversial kicker Justin Tucker against the Rams",
+     "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQeTR0cmZRSkpRWUl5OFpIZUhOXzdJaTBNdUdSLS1jUk1RbzhuVlAzRnM2UWV3VWJZV21aSGRHZXdUZVd4YVJZa0JGS05fMTNqbHBJVUJsSFBSTUpMLVpHYTRQdThFZVpkaG5FWEdKOVg3SkNnTVFYcTBOc3I5NkdyeGtYZUNBc1NRcXhnVnRTVUkxRC1faTZHZFRwTm94YzZyYS0zbElwUm12ODAxbzJmR0NLaHpqa0dzLUdVYlZJZzNOQjVNVlMwbl9ERDBJaERCeWlLWmd3eHQxOVM2NkZMMkdYZVI4N25LaUFnaHRKM1FvQjJaMlpsMHdCbWdHcVdibGRzeHhsRkxncC1qT1E?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-04T06:23+00:00",
+     "source": "google_context",
+     "outlet": "WOODTV.com",
+     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - WOODTV.com",
+     "quote": "Chiefs turn to controversial kicker Justin Tucker against the Rams",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObk1GamxGTGU1TGR6UDBFOHRwclV4eHUyWmFReDVtTUVlbFM3Wkw5QU9PandDdW0wQWtudWktYmgzejRiM05DVHJmMDBVWTQ4UzBrbzV4WE9NZEIyRlRkMXZMWXJaWURRempVM0dQeE5kSURfX2hjdWQzN056S25XcjJDTTRmYkVHOHVXMXU3WjQweGFxNHJ4ZHpMaGFINDVkQ3F1ZW53TkZOMEI4Y1QtZVhFbFJYSDViZDNMck9NVVJSaVVmelM4MFhDUkhNS3A5QTU4ZVczMGliN0FSUGfSAd4BQVVfeXFMTm5NRmpsRkxlNUxkelAwRTh0cHJVeHh1MlphUXg1bU1FZWxTN1pMOUFPT2p3Q3VtMEFrbnVpLWJoM3o0YjNOQ1RyZjAwVVk0OFMwa281eFhPTWRCMkZUZDF2TFlyWllEUXpqVTNHUHhOZElEX19oY3VkMzdOektuV3IyQ000ZmJFRzh1VzF1N1o0MHhhcTRyeGR6TGhhSDQ1ZENxdWVud05GTjBCOGNULWVYRWxSWEg1YmQzTHJPTVVSUmlVZnpTODBYQ1JITUtwOUE1OGVXMzBpYjdBUlBn?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-04T07:18+00:00",
+     "source": "google_context",
+     "outlet": "Jacksonville Journal-Courier",
+     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - Jacksonville Journal-Courier",
+     "quote": "Chiefs turn to controversial kicker Justin Tucker",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWUhfUVNEb1h1TkdZeWE1MWVWY2NLMnY0d1lLcGk1c3JxNlJaYkNKZnQxSzJyZE1RUV94RlEtX0JkWkp5TW5zX0g4TnpUNk1vbDB5bkFnd1VLODIzazNjVmExSzBUck5VRmdtT2JCQm12MW0zXzUtUUFMdXJaaDNSbThhWDFsTjRGZGNLRjlkZVlSVGdjT1JZcmJuWEh6RFZZQWZTTlZVOHY2a1VramlF?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-04T07:23+00:00",
+     "source": "google_context",
+     "outlet": "ClickOnDetroit | WDIV Local 4",
+     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - ClickOnDetroit | WDIV Local 4",
+     "quote": "turn to controversial kicker Justin Tucker against the Rams",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQR0gtOGdmSkwyM2pxU29BVFFXTVF4OTFVS25XWGVVaHBkT2Z2cF9BWC1ZVUhhd3g3NDNOWUZDZndNdTNhbTl4RVQxMVc2TWNxWUh5bm52dmsyajNocDhIWDVWOEEwTjJveDVsVVhqaHZYWUd3b2U4NGdvMWlPblVyOF9jOWt6RG5lMDUwUDFoMVJkT3gwdmFGc2FKR09fOHF1STJfSjFxdVYtLTRXSWZVUFNRT3k5SXdaUG53QVNDVkFGZGdiZFhQWjhlMncyTHhKMWlvckk3YzAwTkxuNG5CZw?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-04T08:45+00:00",
+     "source": "google_context",
+     "outlet": "New Haven Register",
+     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - New Haven Register",
+     "quote": "turn to controversial kicker Justin Tucker",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVkFXOHZSdks4WmRTajhrRV8wZXQ2Z3g4aUVyUEU5ZEhWWGVSeUJRVVF4WHhZdTdFYVNOWXV6dWhYNHlCVldPbnJRcHZMaEJDMkU1Z3JhTEFyekJnMGpHTWJEOVI1NlhBb3YwZHBXU1JxNDhRaVYtdXcycmhUcUZaeW5PR0g1OEFzMVZCemVzdFRCUkZvVHhvNnZ3aWF5VEFSSnNJQ2pVNA?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-04T09:00+00:00",
+     "source": "google_context",
+     "outlet": "KSAT",
+     "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - KSAT",
+     "quote": "Chiefs turn to controversial kicker Justin Tucker against the Rams",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOV25kcXAxbnQzamx1anVsUGdIcy14bE5iZEpqRXNMS3NKcU45SDk4V0ZsRUh6eUtxa2ZWZUJVTG9TMEZVa0hxZ3p4dW1WejJnNkpDNm5GcDFBXzB6VnA1eWFzc1JSY0pZOUtFaHNuMEp5UFU5TXBFTUQ2MUpsSEhUVVRxT2gtdDlrYnlYOF9GRFJfaTd0eTFEX1EwZG1lX3pUeG9wb1B0UGdkcG1vN0lnbWkwc0IxOXJiOUZrSHNrdzZjejlIeDBIYlZGdUtzRjY5YnE0?oc=5",
+     "player": "Justin Tucker",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T00:57+00:00",
+   "player": "Austin Ekeler",
+   "team": "WAS",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_WAS_TEN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 20.1,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T00:57+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Commanders vs. Titans Thursday injury report: Austin Ekeler sits out - Yahoo Sports",
+     "quote": "Commanders vs. Titans Thursday injury report: Austin Ekeler sits out",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV01GbEp6TV9tU2o3RnB1OWFIamdzcVM3eUx1T1lZZl93OEd4ajFTRFlZSnRicWdVZmZtbVM4Z0VEeU5HUTlxVFNpUGppY1N1OVBwQk80OE42b1hGQ2RmeUs4b1ZhTWYzQjk2V0FVM0c0NmdIbU9EX3NfQ1hHLWgzamRoTlRNS3c4aURTMUlXMzJpSFk?oc=5",
+     "player": "Austin Ekeler",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T00:31+00:00",
+   "player": "Josh Ezeudu",
+   "team": "KC",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_KC_LA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.5,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T00:31+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Thursday Night Football: DT Peter Woods, OT Josh Ezeudu inactive for Chiefs vs. Rams",
+     "quote": "won't have offensive tackle Josh Ezeudu",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-dt-peter-woods-ot-josh-ezeudu-inactive-for-chiefs-vs-rams",
+     "player": "Josh Ezeudu",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-04T00:31+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Thursday Night Football: DT Peter Woods, OT Josh Ezeudu inactive for Chiefs vs. Rams",
+     "quote": "won't have offensive tackle Josh Ezeudu",
+     "link": "https://sports.yahoo.com/nfl/articles/thursday-night-football-dt-peter-000943752.html",
+     "player": "Josh Ezeudu",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-04T00:31+00:00",
+   "player": "Peter Woods",
+   "team": "KC",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_13_KC_LA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.5,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-04T00:31+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Thursday Night Football: DT Peter Woods, OT Josh Ezeudu inactive for Chiefs vs. Rams",
+     "quote": "won't have defensive tackle Peter Woods",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-dt-peter-woods-ot-josh-ezeudu-inactive-for-chiefs-vs-rams",
+     "player": "Peter Woods",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-04T00:31+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Thursday Night Football: DT Peter Woods, OT Josh Ezeudu inactive for Chiefs vs. Rams",
+     "quote": "won't have defensive tackle Peter Woods",
+     "link": "https://sports.yahoo.com/nfl/articles/thursday-night-football-dt-peter-000943752.html",
+     "player": "Peter Woods",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-04T00:01+00:00",
    "player": "Ty Simpson",
@@ -101,7 +665,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -27.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -136,7 +703,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -27.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -171,7 +741,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -27.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -206,7 +779,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -27.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -671,7 +1247,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -2.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1030,7 +1609,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 2.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1100,6 +1682,16 @@
      "title": "NFL Week 13 injury update: Chiefs' Kenneth Walker III returns vs. Rams; 49ers' Brock Purdy practices",
      "quote": "Chiefs' Kenneth Walker III returns vs. Rams",
      "link": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-updates-chiefs-kenneth-walker-iii-returns/",
+     "player": "Kenneth Walker III",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-04T00:57+00:00",
+     "source": "google_injury",
+     "outlet": "Greenwich Time",
+     "title": "Chiefs RB Kenneth Walker back from 3-game injury absence to face Rams - Greenwich Time",
+     "quote": "Chiefs RB Kenneth Walker back from 3-game injury absence to face Rams",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNlRUaHR3WHhNZ2o2ZkhCUlBXcXlUVngtbnVGMUZpSWUta0tjRmZpZ0ZvQlZsNVdnTmJzdkV4RzFMRFNmSHY5dmxuSTU2ZXVpTmx1bFlLcXhPeVo5MFMwUjhZUU9WWnV3azYxOE9ySFRtSFFRT1MyVEpsWjNRNFpvNjVNREZmSUdvUFFYVHM3SGpvc2FRb0RNV2pEbWw0U1ZWR0kxaktuOTdxZw?oc=5",
      "player": "Kenneth Walker III",
      "signal": "returning"
     }
@@ -1398,7 +1990,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 19.1,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1636,7 +2231,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 23.3,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1646,6 +2244,16 @@
      "title": "Week 13 Fantasy Football Kicker Rankings: Justin Tucker Steps In For Harrison Butker - Sports Illustrated",
      "quote": "Steps In For Harrison Butker",
      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeVV6dHM2eWNieGR1RHdGbmxjZE9LWF9MV2s2eEFkaUh6R3FEOEt3NC1yZTJTR3hWaDhISks4dEdZeEtOQ1BOd3FBbVJwcE1Ddk1veldPbVp0MDUyT2RmMF9Xc01SZmxIa3oyVms3aDlKVzhaUFpyQnBJM3lqeHhQRnBldUhrSEFielhqOV9lNjNxTFNfWEtFR0dfM190UVNiQ3lVQkF3NnNGSmNCMjRVb05jSmd1S085Wkd0WkdMbVY5QQ?oc=5",
+     "player": "Harrison Butker",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-04T00:31+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Chiefs-Rams Inactives: Harrison Butker officially scratched",
+     "quote": "Harrison Butker officially scratched",
+     "link": "https://sports.yahoo.com/nfl/articles/chiefs-rams-inactives-harrison-butker-000000892.html",
      "player": "Harrison Butker",
      "signal": "out"
     }
@@ -1706,7 +2314,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 24.2,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1751,7 +2362,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 25.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1796,7 +2410,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 25.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1831,7 +2448,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 25.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2254,7 +2874,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 32.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3844,7 +4467,10 @@
    "roster": "match",
    "certainty": 0.65,
    "lead_vs_report_h": 53.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5358,7 +5984,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 74.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5496,7 +6125,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 75.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6611,7 +7243,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 94.1,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6636,7 +7271,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 94.1,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6995,7 +7633,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 95.9,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7020,7 +7661,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 96.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7073,7 +7717,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 97.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7511,7 +8158,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 100.2,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7546,7 +8196,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 100.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8497,7 +9150,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 120.3,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9156,7 +9812,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 123.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11102,7 +11761,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 161.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11127,7 +11789,10 @@
    "roster": "match",
    "certainty": 0.5,
    "lead_vs_report_h": 161.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11202,7 +11867,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 161.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11319,7 +11987,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 163.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11344,7 +12015,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 164.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
