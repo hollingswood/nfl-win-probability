@@ -317,7 +317,7 @@
      "pin_sharp_home_prob_shin": 0.1955,
      "pinnacle_home_prob_shin": 0.1981,
      "best_exchange_home_ml": {
-      "price": 458,
+      "price": 428,
       "book": "BetOpenly"
      },
      "best_exchange_away_ml": {
@@ -326,14 +326,14 @@
      },
      "consensus_home_margin": -9.0,
      "best_home_ml": {
-      "price": 370,
-      "book": "FanDuel",
-      "key": "fanduel"
-     },
-     "best_away_ml": {
-      "price": -475,
+      "price": 373,
       "book": "DraftKings",
       "key": "draftkings"
+     },
+     "best_away_ml": {
+      "price": -480,
+      "book": "FanDuel",
+      "key": "fanduel"
      },
      "spreads_by_book": [
       {
@@ -361,8 +361,8 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        367,
-        -475
+        373,
+        -484
        ],
        "sp": [
         8.5,
@@ -533,8 +533,8 @@
       },
       "courtside": {
        "ml": [
-        378,
-        -459
+        384,
+        -467
        ],
        "sp": [
         8.5,
@@ -581,8 +581,8 @@
       },
       "betmgm": {
        "ml": [
-        375,
-        -475
+        360,
+        -450
        ],
        "sp": [
         8.5,
@@ -742,8 +742,8 @@
      },
      "commence_time": "2026-12-06T21:25:00Z",
      "blend_home_prob": 0.1568,
-     "home_ev_at_best": -0.2629,
-     "away_ev_at_best": 0.0207
+     "home_ev_at_best": -0.2582,
+     "away_ev_at_best": 0.0188
     }
    },
    "top_factors": [
@@ -772,9 +772,9 @@
    "grade_v2": {
     "side": "home",
     "team": "NE",
-    "price": 370,
-    "book": "FanDuel",
-    "predicted_clv": -0.0069,
+    "price": 373,
+    "book": "DraftKings",
+    "predicted_clv": -0.005,
     "grade": "C",
     "grading_version": 2
    },
@@ -782,18 +782,9 @@
     "home": {
      "side": "home",
      "team": "NE",
-     "price": 370,
-     "book": "FanDuel",
-     "predicted_clv": -0.0069,
-     "grade": "C",
-     "grading_version": 2
-    },
-    "away": {
-     "side": "away",
-     "team": "BUF",
-     "price": -475,
+     "price": 373,
      "book": "DraftKings",
-     "predicted_clv": -0.0391,
+     "predicted_clv": -0.005,
      "grade": "C",
      "grading_version": 2
     }
@@ -807,7 +798,7 @@
     "predicted_clv": -0.0197,
     "grade": "B",
     "grading_version": 2,
-    "hours_before": 20.3,
+    "hours_before": 19.9,
     "consensus_total": 44.37,
     "sharp_total": 44.51
    },
@@ -954,43 +945,47 @@
     "line moved against this side since first seen"
    ],
    "ml_v2_check": [
-    "best price only -2.6% vs sharp books (need 2%)"
+    "best price only -2.8% vs sharp books (need 2%)",
+    "model disagrees"
    ],
    "ml_v2": {
     "side": "away",
     "team": "BUF",
-    "price": -475,
-    "book": "DraftKings",
+    "price": -480,
+    "book": "FanDuel",
     "p_sharp": 0.8045,
     "p_model": 0.8268,
     "p_market": 0.7949,
-    "p_needed": 0.8261,
-    "ev_sharp": -0.0261,
-    "ev_model": 0.0009,
-    "gap": 0.031186956521739195,
+    "p_needed": 0.8276,
+    "ev_sharp": -0.0279,
+    "ev_model": -0.001,
+    "gap": 0.032686206896551884,
     "verdict": "pass",
     "reasons": [
-     "best price only -2.6% vs sharp books (need 2%)"
+     "best price only -2.8% vs sharp books (need 2%)",
+     "model disagrees"
     ]
    },
    "ml_v3_check": [
-    "best price only -2.6% vs sharp books (need 2%)"
+    "best price only -2.8% vs sharp books (need 2%)",
+    "model disagrees"
    ],
    "ml_v3": {
     "side": "away",
     "team": "BUF",
-    "price": -475,
-    "book": "DraftKings",
+    "price": -480,
+    "book": "FanDuel",
     "p_sharp": 0.8045,
     "p_model": 0.8268,
     "p_market": 0.7949,
-    "p_needed": 0.8261,
-    "ev_sharp": -0.0261,
-    "ev_model": 0.0009,
-    "gap": 0.031186956521739195,
+    "p_needed": 0.8276,
+    "ev_sharp": -0.0279,
+    "ev_model": -0.001,
+    "gap": 0.032686206896551884,
     "verdict": "pass",
     "reasons": [
-     "best price only -2.6% vs sharp books (need 2%)"
+     "best price only -2.8% vs sharp books (need 2%)",
+     "model disagrees"
     ]
    },
    "ml_v4_check": [
@@ -1000,13 +995,13 @@
    "ml_v4": {
     "side": "home",
     "team": "NE",
-    "price": 370,
-    "book": "FanDuel",
+    "price": 373,
+    "book": "DraftKings",
     "p_spread": 0.2281,
     "p_sharp_ml": 0.2072,
-    "p_needed": 0.2128,
-    "ev_spread": 0.0721,
-    "ev_ml": -0.0262,
+    "p_needed": 0.2114,
+    "ev_spread": 0.0789,
+    "ev_ml": -0.0199,
     "verdict": "bet",
     "reasons": []
    },
@@ -1041,7 +1036,7 @@
     "ev_sharp": -0.0172,
     "sharp_total": 44.51,
     "consensus_total": 44.37,
-    "hours_before": 20.3,
+    "hours_before": 19.9,
     "verdict": "pass",
     "reasons": [
      "best under only -1.7% vs the sharp fair total (need +0%)",
@@ -1123,7 +1118,7 @@
     "current_grade": "B"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 80.0,
@@ -1159,9 +1154,9 @@
       "point": null,
       "price": -418,
       "ev": -0.0064,
-      "best_book": "draftkings",
-      "best_book_price": -475,
-      "best_book_ev": -0.0293
+      "best_book": "fanduel",
+      "best_book_price": -480,
+      "best_book_ev": -0.031
      },
      "h2h:home": {
       "label": "ProphetX",
@@ -1169,9 +1164,9 @@
       "point": null,
       "price": 392,
       "ev": -0.0255,
-      "best_book": "fanduel",
-      "best_book_price": 370,
-      "best_book_ev": -0.0689
+      "best_book": "draftkings",
+      "best_book_price": 373,
+      "best_book_ev": -0.063
      },
      "totals:over": {
       "label": "ProphetX",
@@ -1468,7 +1463,7 @@
         "ProphetX",
         44.5,
         -104,
-        103
+        102
        ],
        [
         "betopenly",
@@ -1512,12 +1507,12 @@
       "book": "ProphetX"
      },
      "best_exchange_away_ml": {
-      "price": 315,
+      "price": 296,
       "book": "BetOpenly"
      },
      "consensus_home_margin": 7.0,
      "best_home_ml": {
-      "price": -329,
+      "price": -327,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -1552,8 +1547,8 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        -329,
-        266
+        -327,
+        265
        ],
        "sp": [
         -7.0,
@@ -1660,8 +1655,8 @@
       },
       "betwhale": {
        "ml": [
-        -357,
-        250
+        -345,
+        245
        ],
        "sp": [
         -7.0,
@@ -1724,8 +1719,8 @@
       },
       "courtside": {
        "ml": [
-        -320,
-        273
+        -318,
+        272
        ],
        "sp": [
         -7.0,
@@ -1773,7 +1768,7 @@
       "betmgm": {
        "ml": [
         -325,
-        270
+        260
        ],
        "sp": [
         -7.0,
@@ -1933,7 +1928,7 @@
      },
      "commence_time": "2026-12-06T21:25:00Z",
      "blend_home_prob": 0.7408,
-     "home_ev_at_best": -0.0341,
+     "home_ev_at_best": -0.0327,
      "away_ev_at_best": -0.0149
     }
    },
@@ -1989,7 +1984,7 @@
     "predicted_clv": -0.0291,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 20.3,
+    "hours_before": 19.9,
     "consensus_total": 45.01,
     "sharp_total": 45.01
    },
@@ -2209,7 +2204,7 @@
     "ev_sharp": -0.0235,
     "sharp_total": 45.01,
     "consensus_total": 45.01,
-    "hours_before": 20.3,
+    "hours_before": 19.9,
     "verdict": "bet",
     "reasons": []
    },
@@ -2285,7 +2280,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 27.0,
@@ -2332,8 +2327,8 @@
       "price": -286,
       "ev": 0.0018,
       "best_book": "draftkings",
-      "best_book_price": -329,
-      "best_book_ev": -0.0323
+      "best_book_price": -327,
+      "best_book_ev": -0.031
      },
      "spreads:away": {
       "label": "ProphetX",
@@ -2369,8 +2364,8 @@
       "label": "ProphetX",
       "side": "under",
       "point": 44.5,
-      "price": 101,
-      "ev": 0.0094,
+      "price": -100,
+      "ev": 0.0045,
       "best_book": "espnbet",
       "best_book_price": -105,
       "best_book_ev": -0.0193
@@ -2440,7 +2435,7 @@
     "live_odds": {
      "event_id": "b447fab53534af892f98a74eae26c1c6",
      "totals": {
-      "consensus_total": 40.46,
+      "consensus_total": 40.42,
       "sharp_total": 39.99,
       "median_point": 40.5,
       "totals_by_book": [
@@ -2455,8 +2450,8 @@
         "book": "FanDuel",
         "key": "fanduel",
         "point": 40.5,
-        "over_price": -115,
-        "under_price": -105
+        "over_price": -105,
+        "under_price": -115
        },
        {
         "book": "theScore Bet",
@@ -2485,15 +2480,15 @@
         "fanduel",
         "FanDuel",
         40.5,
-        -115,
-        -105
+        -105,
+        -115
        ],
        [
         "rebet",
         "ReBet",
-        40.5,
-        -109,
-        -120
+        40.0,
+        -110,
+        -110
        ],
        [
         "lowvig",
@@ -2562,15 +2557,15 @@
         "fliff",
         "Fliff",
         40.5,
-        -115,
+        -110,
         -110
        ],
        [
         "betmgm",
         "BetMGM",
-        40.5,
-        -105,
-        -112
+        40.0,
+        -110,
+        -108
        ],
        [
         "hardrockbet",
@@ -2639,7 +2634,7 @@
         "novig",
         "Novig",
         40.5,
-        106,
+        104,
         -108
        ],
        [
@@ -2653,8 +2648,8 @@
         "prophetx",
         "ProphetX",
         40.5,
-        103,
-        -107
+        104,
+        -108
        ],
        [
         "pinnacle",
@@ -2666,14 +2661,14 @@
        [
         "betopenly",
         "BetOpenly",
-        40.5,
-        100,
-        -103
+        40.0,
+        -102,
+        102
        ]
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.2525,
+     "consensus_home_prob": 0.2503,
      "sharp_home_prob": 0.2498,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.25,
@@ -2694,38 +2689,38 @@
      "pin_sharp_home_prob_shin": 0.2398,
      "pinnacle_home_prob_shin": 0.2409,
      "best_exchange_home_ml": {
-      "price": 300,
-      "book": "Kalshi"
+      "price": 327,
+      "book": "BetOpenly"
      },
      "best_exchange_away_ml": {
-      "price": -305,
-      "book": "ProphetX"
+      "price": -308,
+      "book": "Novig"
      },
      "consensus_home_margin": -7.0,
      "best_home_ml": {
       "price": 290,
-      "book": "FanDuel",
-      "key": "fanduel"
-     },
-     "best_away_ml": {
-      "price": -329,
       "book": "DraftKings",
       "key": "draftkings"
+     },
+     "best_away_ml": {
+      "price": -350,
+      "book": "FanDuel",
+      "key": "fanduel"
      },
      "spreads_by_book": [
       {
        "book": "DraftKings",
        "home_point": 7.0,
-       "home_price": -109,
+       "home_price": -105,
        "away_point": -7.0,
-       "away_price": -110
+       "away_price": -115
       },
       {
        "book": "FanDuel",
        "home_point": 7.0,
-       "home_price": -106,
+       "home_price": -110,
        "away_point": -7.0,
-       "away_price": -114
+       "away_price": -110
       },
       {
        "book": "theScore Bet",
@@ -2738,13 +2733,13 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        266,
-        -329
+        290,
+        -364
        ],
        "sp": [
         7.0,
-        -109,
-        -110
+        -105,
+        -115
        ],
        "tot": [
         40.5,
@@ -2770,30 +2765,30 @@
       },
       "fanduel": {
        "ml": [
-        290,
-        -360
+        280,
+        -350
        ],
        "sp": [
         7.0,
-        -106,
-        -114
+        -110,
+        -110
        ],
        "tot": [
         40.5,
-        -115,
-        -105
+        -105,
+        -115
        ]
       },
       "rebet": {
        "ml": [
-        280,
+        285,
         -350
        ],
        "sp": null,
        "tot": [
-        40.5,
-        -109,
-        -120
+        40.0,
+        -110,
+        -110
        ]
       },
       "lowvig": {
@@ -2846,13 +2841,13 @@
       },
       "betwhale": {
        "ml": [
-        250,
-        -357
+        275,
+        -385
        ],
        "sp": [
         7.0,
-        -112,
-        -115
+        -109,
+        -119
        ],
        "tot": [
         40.5,
@@ -2910,13 +2905,13 @@
       },
       "courtside": {
        "ml": [
-        273,
-        -320
+        298,
+        -353
        ],
        "sp": [
         7.0,
-        -107,
-        -108
+        -103,
+        -113
        ],
        "tot": [
         40.5,
@@ -2927,7 +2922,7 @@
       "mybookieag": {
        "ml": [
         270,
-        -350
+        -360
        ],
        "sp": [
         7.0,
@@ -2942,8 +2937,8 @@
       },
       "fliff": {
        "ml": [
-        280,
-        -400
+        285,
+        -405
        ],
        "sp": [
         7.5,
@@ -2952,7 +2947,7 @@
        ],
        "tot": [
         40.5,
-        -115,
+        -110,
         -110
        ]
       },
@@ -2967,9 +2962,9 @@
         -115
        ],
        "tot": [
-        40.5,
-        -105,
-        -112
+        40.0,
+        -110,
+        -108
        ]
       },
       "hardrockbet": {
@@ -3118,9 +3113,9 @@
       }
      },
      "commence_time": "2026-12-06T18:00:00Z",
-     "blend_home_prob": 0.2261,
-     "home_ev_at_best": -0.1181,
-     "away_ev_at_best": 0.0091
+     "blend_home_prob": 0.225,
+     "home_ev_at_best": -0.1227,
+     "away_ev_at_best": -0.0035
     }
    },
    "top_factors": [
@@ -3150,7 +3145,7 @@
     "side": "home",
     "team": "CLE",
     "price": 290,
-    "book": "FanDuel",
+    "book": "DraftKings",
     "predicted_clv": -0.0202,
     "grade": "C",
     "grading_version": 2
@@ -3160,7 +3155,7 @@
      "side": "home",
      "team": "CLE",
      "price": 290,
-     "book": "FanDuel",
+     "book": "DraftKings",
      "predicted_clv": -0.0202,
      "grade": "C",
      "grading_version": 2
@@ -3169,14 +3164,14 @@
    "totals_grade": {
     "side": "under",
     "point": 40.5,
-    "price": -105,
-    "book": "FanDuel",
-    "book_key": "fanduel",
-    "predicted_clv": 0.0005,
-    "grade": "A+",
+    "price": -114,
+    "book": "DraftKings",
+    "book_key": "draftkings",
+    "predicted_clv": -0.0217,
+    "grade": "C",
     "grading_version": 2,
-    "hours_before": 16.9,
-    "consensus_total": 40.49,
+    "hours_before": 16.5,
+    "consensus_total": 40.46,
     "sharp_total": 39.98
    },
    "totals_grade_sides": {
@@ -3184,20 +3179,20 @@
      "side": "over",
      "point": 40.5,
      "price": -105,
-     "book": "theScore Bet",
-     "book_key": "espnbet",
-     "predicted_clv": -0.0638,
+     "book": "FanDuel",
+     "book_key": "fanduel",
+     "predicted_clv": -0.0619,
      "grade": "C",
      "grading_version": 2
     },
     "under": {
      "side": "under",
      "point": 40.5,
-     "price": -105,
-     "book": "FanDuel",
-     "book_key": "fanduel",
-     "predicted_clv": 0.0005,
-     "grade": "A+",
+     "price": -114,
+     "book": "DraftKings",
+     "book_key": "draftkings",
+     "predicted_clv": -0.0217,
+     "grade": "C",
      "grading_version": 2
     }
    },
@@ -3207,42 +3202,42 @@
      "draftkings",
      40.5,
      -106,
-     -0.067
+     -0.0648
     ],
     [
      "under",
      "draftkings",
      40.5,
      -114,
-     -0.0215
+     -0.0217
     ],
     [
      "over",
      "fanduel",
      40.5,
-     -115,
-     -0.0925
+     -105,
+     -0.0619
     ],
     [
      "under",
      "fanduel",
      40.5,
-     -105,
-     0.0005
+     -115,
+     -0.0251
     ],
     [
      "over",
      "espnbet",
      40.5,
      -105,
-     -0.0638
+     -0.0619
     ],
     [
      "under",
      "espnbet",
      40.5,
      -115,
-     -0.0249
+     -0.0251
     ]
    ],
    "bet_check": [
@@ -3322,49 +3317,49 @@
     "starting QB not confirmed"
    ],
    "ml_v2_check": [
-    "best price only -0.9% vs sharp books (need 2%)",
+    "best price only -2.3% vs sharp books (need 2%)",
     "model disagrees",
     "starting QB not confirmed"
    ],
    "ml_v2": {
     "side": "away",
     "team": "CIN",
-    "price": -329,
-    "book": "DraftKings",
+    "price": -350,
+    "book": "FanDuel",
     "p_sharp": 0.7602,
     "p_model": 0.7331,
-    "p_market": 0.7475,
-    "p_needed": 0.7669,
-    "ev_sharp": -0.0087,
-    "ev_model": -0.0441,
-    "gap": 0.019399766899766857,
+    "p_market": 0.7497,
+    "p_needed": 0.7778,
+    "ev_sharp": -0.0226,
+    "ev_model": -0.0574,
+    "gap": 0.028077777777777868,
     "verdict": "pass",
     "reasons": [
-     "best price only -0.9% vs sharp books (need 2%)",
+     "best price only -2.3% vs sharp books (need 2%)",
      "model disagrees",
      "starting QB not confirmed"
     ]
    },
    "ml_v3_check": [
-    "best price only -0.9% vs sharp books (need 2%)",
+    "best price only -2.3% vs sharp books (need 2%)",
     "model disagrees",
     "starting QB not confirmed"
    ],
    "ml_v3": {
     "side": "away",
     "team": "CIN",
-    "price": -329,
-    "book": "DraftKings",
+    "price": -350,
+    "book": "FanDuel",
     "p_sharp": 0.7602,
     "p_model": 0.7331,
-    "p_market": 0.7475,
-    "p_needed": 0.7669,
-    "ev_sharp": -0.0087,
-    "ev_model": -0.0441,
-    "gap": 0.019399766899766857,
+    "p_market": 0.7497,
+    "p_needed": 0.7778,
+    "ev_sharp": -0.0226,
+    "ev_model": -0.0574,
+    "gap": 0.028077777777777868,
     "verdict": "pass",
     "reasons": [
-     "best price only -0.9% vs sharp books (need 2%)",
+     "best price only -2.3% vs sharp books (need 2%)",
      "model disagrees",
      "starting QB not confirmed"
     ]
@@ -3377,7 +3372,7 @@
     "side": "home",
     "team": "CLE",
     "price": 290,
-    "book": "FanDuel",
+    "book": "DraftKings",
     "p_spread": 0.2642,
     "p_sharp_ml": 0.2498,
     "p_needed": 0.2564,
@@ -3395,31 +3390,33 @@
    ],
    "totals_view": {
     "forecast_wind_mph": 9.0,
-    "consensus_total": 40.46,
+    "consensus_total": 40.42,
     "best_under": {
-     "book": "FanDuel",
-     "book_key": "fanduel",
+     "book": "DraftKings",
+     "book_key": "draftkings",
      "point": 40.5,
-     "price": -105,
-     "ev": -0.0054
+     "price": -114,
+     "ev": -0.0437
     },
     "verdict": "bet",
     "reasons": []
    },
    "early_under_check": [
+    "best under only -1.7% vs the sharp fair total (need +0%)",
     "less than 96 h before kickoff (rule: 96 h-7 days)"
    ],
    "early_under": {
-    "book": "FanDuel",
-    "book_key": "fanduel",
+    "book": "DraftKings",
+    "book_key": "draftkings",
     "point": 40.5,
-    "price": -105,
-    "ev_sharp": 0.0226,
+    "price": -114,
+    "ev_sharp": -0.0168,
     "sharp_total": 39.98,
-    "consensus_total": 40.49,
-    "hours_before": 16.9,
-    "verdict": "lean",
+    "consensus_total": 40.46,
+    "hours_before": 16.5,
+    "verdict": "pass",
     "reasons": [
+     "best under only -1.7% vs the sharp fair total (need +0%)",
      "less than 96 h before kickoff (rule: 96 h-7 days)"
     ]
    },
@@ -3464,7 +3461,7 @@
     "team": "CIN",
     "point": -7.0,
     "price": -110,
-    "book": "DraftKings",
+    "book": "FanDuel",
     "ev": 0.0233,
     "p_cover": 0.5098,
     "p_push": 0.0501,
@@ -3495,10 +3492,10 @@
     "reasons": [],
     "placed_at": "2026-11-30T16:24+00:00",
     "ledger_team": "CIN@CLE UNDER",
-    "current_grade": "A+"
+    "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 76.0,
@@ -3532,19 +3529,19 @@
       "label": "ProphetX",
       "side": "away",
       "point": null,
-      "price": -311,
-      "ev": 0.003,
-      "best_book": "draftkings",
-      "best_book_price": -329,
-      "best_book_ev": -0.0102
+      "price": -316,
+      "ev": -0.0009,
+      "best_book": "fanduel",
+      "best_book_price": -350,
+      "best_book_ev": -0.024
      },
      "h2h:home": {
       "label": "ProphetX",
       "side": "home",
       "point": null,
-      "price": 294,
-      "ev": -0.0509,
-      "best_book": "fanduel",
+      "price": 299,
+      "ev": -0.0391,
+      "best_book": "draftkings",
       "best_book_price": 290,
       "best_book_ev": -0.0605
      },
@@ -3859,7 +3856,7 @@
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.2675,
+     "consensus_home_prob": 0.2678,
      "sharp_home_prob": 0.2648,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.2809,
@@ -3884,8 +3881,8 @@
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
-      "price": -275,
-      "book": "BetOpenly"
+      "price": -280,
+      "book": "ProphetX"
      },
      "consensus_home_margin": -6.5,
      "best_home_ml": {
@@ -3924,8 +3921,8 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        260,
-        -326
+        253,
+        -312
        ],
        "sp": [
         6.5,
@@ -4032,8 +4029,8 @@
       },
       "betwhale": {
        "ml": [
-        245,
-        -345
+        240,
+        -333
        ],
        "sp": [
         6.5,
@@ -4096,8 +4093,8 @@
       },
       "courtside": {
        "ml": [
-        267,
-        -317
+        259,
+        -304
        ],
        "sp": [
         6.5,
@@ -4197,8 +4194,8 @@
        ],
        "sp": [
         7.0,
-        -115,
-        -105
+        -110,
+        -110
        ],
        "tot": [
         54.0,
@@ -4213,8 +4210,8 @@
        ],
        "sp": [
         7.0,
-        -115,
-        -105
+        -110,
+        -110
        ],
        "tot": [
         54.0,
@@ -4229,8 +4226,8 @@
        ],
        "sp": [
         7.0,
-        -115,
-        -105
+        -110,
+        -110
        ],
        "tot": [
         54.0,
@@ -4304,9 +4301,9 @@
       }
      },
      "commence_time": "2026-12-06T18:00:00Z",
-     "blend_home_prob": 0.2461,
-     "home_ev_at_best": -0.1018,
-     "away_ev_at_best": 0.0052
+     "blend_home_prob": 0.2462,
+     "home_ev_at_best": -0.1012,
+     "away_ev_at_best": 0.005
     }
    },
    "top_factors": [
@@ -4361,7 +4358,7 @@
     "predicted_clv": -0.0221,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "consensus_total": 53.92,
     "sharp_total": 53.84
    },
@@ -4512,11 +4509,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.7446,
     "p_model": 0.7085,
-    "p_market": 0.7325,
+    "p_market": 0.7322,
     "p_needed": 0.75,
     "ev_sharp": -0.0072,
     "ev_model": -0.0553,
-    "gap": 0.01750000000000007,
+    "gap": 0.017800000000000038,
     "verdict": "pass",
     "reasons": [
      "best price only -0.7% vs sharp books (need 2%)",
@@ -4534,11 +4531,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.7446,
     "p_model": 0.7085,
-    "p_market": 0.7325,
+    "p_market": 0.7322,
     "p_needed": 0.75,
     "ev_sharp": -0.0072,
     "ev_model": -0.0553,
-    "gap": 0.01750000000000007,
+    "gap": 0.017800000000000038,
     "verdict": "pass",
     "reasons": [
      "best price only -0.7% vs sharp books (need 2%)",
@@ -4578,7 +4575,7 @@
     "ev_sharp": -0.0224,
     "sharp_total": 53.84,
     "consensus_total": 53.92,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "verdict": "pass",
     "reasons": [
      "best under only -2.2% vs the sharp fair total (need +0%)",
@@ -4655,7 +4652,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 26.0,
@@ -4985,8 +4982,8 @@
         "novig",
         "Novig",
         43.5,
-        -108,
-        104
+        -111,
+        106
        ],
        [
         "polymarket",
@@ -5000,7 +4997,7 @@
         "ProphetX",
         43.5,
         -110,
-        107
+        108
        ],
        [
         "pinnacle",
@@ -5054,7 +5051,7 @@
       "key": "fanduel"
      },
      "best_away_ml": {
-      "price": -274,
+      "price": -273,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -5084,8 +5081,8 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        225,
-        -274
+        224,
+        -273
        ],
        "sp": [
         5.5,
@@ -5192,8 +5189,8 @@
       },
       "betwhale": {
        "ml": [
-        215,
-        -294
+        210,
+        -286
        ],
        "sp": [
         5.5,
@@ -5256,8 +5253,8 @@
       },
       "courtside": {
        "ml": [
-        230,
-        -267
+        229,
+        -266
        ],
        "sp": [
         5.5,
@@ -5466,7 +5463,7 @@
      "commence_time": "2026-12-06T18:00:00Z",
      "blend_home_prob": 0.279,
      "home_ev_at_best": -0.0794,
-     "away_ev_at_best": -0.0158
+     "away_ev_at_best": -0.0148
     }
    },
    "top_factors": [
@@ -5521,7 +5518,7 @@
     "predicted_clv": -0.0269,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "consensus_total": 43.73,
     "sharp_total": 44.09
    },
@@ -5669,15 +5666,15 @@
    "ml_v2": {
     "side": "away",
     "team": "GB",
-    "price": -274,
+    "price": -273,
     "book": "DraftKings",
     "p_sharp": 0.7169,
     "p_model": 0.6691,
     "p_market": 0.7076,
-    "p_needed": 0.7326,
-    "ev_sharp": -0.0215,
-    "ev_model": -0.0867,
-    "gap": 0.025020320855615008,
+    "p_needed": 0.7319,
+    "ev_sharp": -0.0205,
+    "ev_model": -0.0858,
+    "gap": 0.024303485254691615,
     "verdict": "pass",
     "reasons": [
      "best price only -2.1% vs sharp books (need 2%)",
@@ -5691,15 +5688,15 @@
    "ml_v3": {
     "side": "away",
     "team": "GB",
-    "price": -274,
+    "price": -273,
     "book": "DraftKings",
     "p_sharp": 0.7169,
     "p_model": 0.6691,
     "p_market": 0.7076,
-    "p_needed": 0.7326,
-    "ev_sharp": -0.0215,
-    "ev_model": -0.0867,
-    "gap": 0.025020320855615008,
+    "p_needed": 0.7319,
+    "ev_sharp": -0.0205,
+    "ev_model": -0.0858,
+    "gap": 0.024303485254691615,
     "verdict": "pass",
     "reasons": [
      "best price only -2.1% vs sharp books (need 2%)",
@@ -5742,7 +5739,7 @@
     "ev_sharp": -0.0485,
     "sharp_total": 44.09,
     "consensus_total": 43.73,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "verdict": "pass",
     "reasons": [
      "best under only -4.9% vs the sharp fair total (need +0%)",
@@ -5821,7 +5818,7 @@
     "team": "Over"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 73.0,
@@ -5858,8 +5855,8 @@
       "price": -270,
       "ev": -0.0158,
       "best_book": "draftkings",
-      "best_book_price": -274,
-      "best_book_ev": -0.0193
+      "best_book_price": -273,
+      "best_book_ev": -0.0183
      },
      "h2h:home": {
       "label": "ProphetX",
@@ -5885,8 +5882,8 @@
       "label": "ProphetX",
       "side": "under",
       "point": 43.5,
-      "price": 105,
-      "ev": 0.0029,
+      "price": 106,
+      "ev": 0.0077,
       "best_book": "fanduel",
       "best_book_price": -106,
       "best_book_ev": -0.0487
@@ -6007,9 +6004,9 @@
        [
         "rebet",
         "ReBet",
-        36.5,
-        -120,
-        -109
+        37.0,
+        -109,
+        -120
        ],
        [
         "betus",
@@ -6085,7 +6082,7 @@
         "betmgm",
         "BetMGM",
         36.5,
-        -108,
+        -110,
         -110
        ],
        [
@@ -6182,9 +6179,9 @@
        [
         "betopenly",
         "BetOpenly",
-        36.0,
-        -108,
-        108
+        36.5,
+        100,
+        100
        ]
       ]
      },
@@ -6210,7 +6207,7 @@
      "pin_sharp_home_prob_shin": 0.4534,
      "pinnacle_home_prob_shin": 0.454,
      "best_exchange_home_ml": {
-      "price": 120,
+      "price": 121,
       "book": "BetOpenly"
      },
      "best_exchange_away_ml": {
@@ -6307,9 +6304,9 @@
        ],
        "sp": null,
        "tot": [
-        36.5,
-        -120,
-        -109
+        37.0,
+        -109,
+        -120
        ]
       },
       "betus": {
@@ -6484,7 +6481,7 @@
        ],
        "tot": [
         36.5,
-        -108,
+        -110,
         -110
        ]
       },
@@ -6667,7 +6664,7 @@
     "team": "PIT",
     "price": 115,
     "book": "theScore Bet",
-    "predicted_clv": -0.0115,
+    "predicted_clv": -0.0119,
     "grade": "C",
     "grading_version": 2
    },
@@ -6677,7 +6674,7 @@
      "team": "PIT",
      "price": 115,
      "book": "theScore Bet",
-     "predicted_clv": -0.0115,
+     "predicted_clv": -0.0119,
      "grade": "C",
      "grading_version": 2
     }
@@ -6691,7 +6688,7 @@
     "predicted_clv": -0.002,
     "grade": "A",
     "grading_version": 2,
-    "hours_before": 24.3,
+    "hours_before": 23.8,
     "consensus_total": 36.63,
     "sharp_total": 36.28
    },
@@ -6939,7 +6936,7 @@
     "ev_sharp": 0.0053,
     "sharp_total": 36.28,
     "consensus_total": 36.63,
-    "hours_before": 24.3,
+    "hours_before": 23.8,
     "verdict": "bet",
     "reasons": []
    },
@@ -6947,7 +6944,6 @@
     "early_check_at": "2026-12-06T01:20+00:00",
     "checked_at": "2026-12-06T01:04+00:00",
     "bets": 0,
-    "quoted_players": 15,
     "picks": []
    },
    "preseason_prior_check": [
@@ -6970,7 +6966,7 @@
     "price": 115,
     "book": "theScore Bet",
     "grade": "C",
-    "predicted_clv": -0.0115,
+    "predicted_clv": -0.0119,
     "verdict": "pass",
     "reasons": [
      "grade C (needs A+)"
@@ -7014,7 +7010,7 @@
     "current_grade": "A"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 55.0,
@@ -7048,8 +7044,8 @@
       "label": "ProphetX",
       "side": "away",
       "point": null,
-      "price": -123,
-      "ev": -0.0119,
+      "price": -122,
+      "ev": -0.0082,
       "best_book": "fanduel",
       "best_book_price": -126,
       "best_book_ev": -0.0207
@@ -7068,8 +7064,8 @@
       "label": "ProphetX",
       "side": "away",
       "point": -2.5,
-      "price": 103,
-      "ev": -0.0237,
+      "price": 102,
+      "ev": -0.0284,
       "best_book": "fanduel",
       "best_book_price": -105,
       "best_book_ev": -0.0605
@@ -7078,8 +7074,8 @@
       "label": "ProphetX",
       "side": "home",
       "point": 2.5,
-      "price": -111,
-      "ev": -0.0147,
+      "price": -110,
+      "ev": -0.0104,
       "best_book": "fanduel",
       "best_book_price": -115,
       "best_book_ev": -0.0301
@@ -7382,7 +7378,7 @@
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.6037,
+     "consensus_home_prob": 0.6047,
      "sharp_home_prob": 0.612,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.6071,
@@ -7403,7 +7399,7 @@
      "pin_sharp_home_prob_shin": 0.6155,
      "pinnacle_home_prob_shin": 0.6103,
      "best_exchange_home_ml": {
-      "price": -154,
+      "price": -155,
       "book": "BetOpenly"
      },
      "best_exchange_away_ml": {
@@ -7417,7 +7413,7 @@
       "key": "espnbet"
      },
      "best_away_ml": {
-      "price": 140,
+      "price": 141,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -7425,9 +7421,9 @@
       {
        "book": "DraftKings",
        "home_point": -3.0,
-       "home_price": -113,
+       "home_price": -114,
        "away_point": 3.0,
-       "away_price": -107
+       "away_price": -105
       },
       {
        "book": "FanDuel",
@@ -7448,12 +7444,12 @@
       "draftkings": {
        "ml": [
         -167,
-        140
+        141
        ],
        "sp": [
         -3.0,
-        -113,
-        -107
+        -114,
+        -105
        ],
        "tot": [
         43.5,
@@ -7495,8 +7491,8 @@
       },
       "rebet": {
        "ml": [
-        -167,
-        142
+        -170,
+        143
        ],
        "sp": null,
        "tot": [
@@ -7560,7 +7556,7 @@
        ],
        "sp": [
         -3.0,
-        -116,
+        -118,
         -110
        ],
        "tot": [
@@ -7571,13 +7567,13 @@
       },
       "betparx": {
        "ml": [
-        -159,
-        130
+        -165,
+        133
        ],
        "sp": [
         -3.0,
-        -109,
-        -112
+        -113,
+        -108
        ],
        "tot": [
         43.5,
@@ -7587,13 +7583,13 @@
       },
       "ballybet": {
        "ml": [
-        -159,
-        130
+        -165,
+        133
        ],
        "sp": [
         -3.0,
-        -109,
-        -112
+        -113,
+        -108
        ],
        "tot": [
         43.5,
@@ -7603,13 +7599,13 @@
       },
       "betrivers": {
        "ml": [
-        -159,
-        130
+        -165,
+        133
        ],
        "sp": [
         -3.0,
-        -109,
-        -112
+        -113,
+        -108
        ],
        "tot": [
         43.5,
@@ -7620,12 +7616,12 @@
       "courtside": {
        "ml": [
         -163,
-        143
+        144
        ],
        "sp": [
         -3.0,
-        -111,
-        -105
+        -112,
+        -103
        ],
        "tot": [
         43.5,
@@ -7673,7 +7669,7 @@
        "sp": [
         -3.0,
         -110,
-        -110
+        -108
        ],
        "tot": [
         43.5,
@@ -7827,9 +7823,9 @@
       }
      },
      "commence_time": "2026-12-06T18:00:00Z",
-     "blend_home_prob": 0.5813,
-     "home_ev_at_best": -0.0664,
-     "away_ev_at_best": 0.0049
+     "blend_home_prob": 0.5819,
+     "home_ev_at_best": -0.0654,
+     "away_ev_at_best": 0.0076
     }
    },
    "top_factors": [
@@ -7858,9 +7854,9 @@
    "grade_v2": {
     "side": "away",
     "team": "JAX",
-    "price": 140,
+    "price": 141,
     "book": "DraftKings",
-    "predicted_clv": -0.0547,
+    "predicted_clv": -0.0458,
     "grade": "C",
     "grading_version": 2
    },
@@ -7868,9 +7864,9 @@
     "away": {
      "side": "away",
      "team": "JAX",
-     "price": 140,
+     "price": 141,
      "book": "DraftKings",
-     "predicted_clv": -0.0547,
+     "predicted_clv": -0.0458,
      "grade": "C",
      "grading_version": 2
     }
@@ -7884,7 +7880,7 @@
     "predicted_clv": -0.0235,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "consensus_total": 43.49,
     "sharp_total": 43.49
    },
@@ -8037,11 +8033,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.6155,
     "p_model": 0.5673,
-    "p_market": 0.6037,
+    "p_market": 0.6047,
     "p_needed": 0.6226,
     "ev_sharp": -0.0115,
     "ev_model": -0.0889,
-    "gap": 0.018941509433962334,
+    "gap": 0.017941509433962333,
     "verdict": "pass",
     "reasons": [
      "best price only -1.1% vs sharp books (need 2%)",
@@ -8059,11 +8055,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.6155,
     "p_model": 0.5673,
-    "p_market": 0.6037,
+    "p_market": 0.6047,
     "p_needed": 0.6226,
     "ev_sharp": -0.0115,
     "ev_model": -0.0889,
-    "gap": 0.018941509433962334,
+    "gap": 0.017941509433962333,
     "verdict": "pass",
     "reasons": [
      "best price only -1.1% vs sharp books (need 2%)",
@@ -8071,23 +8067,23 @@
     ]
    },
    "ml_v4_check": [
-    "moneyline only -2.7% vs sharp spread (need 2%)",
+    "moneyline only -2.3% vs sharp spread (need 2%)",
     "negative vs sharp moneyline",
     "only bets at the Tue/Sun 7:10am and Fri 2:40pm AZ runs"
    ],
    "ml_v4": {
     "side": "away",
     "team": "JAX",
-    "price": 140,
+    "price": 141,
     "book": "DraftKings",
     "p_spread": 0.4053,
     "p_sharp_ml": 0.388,
-    "p_needed": 0.4167,
-    "ev_spread": -0.0273,
-    "ev_ml": -0.0688,
+    "p_needed": 0.4149,
+    "ev_spread": -0.0232,
+    "ev_ml": -0.0649,
     "verdict": "pass",
     "reasons": [
-     "moneyline only -2.7% vs sharp spread (need 2%)",
+     "moneyline only -2.3% vs sharp spread (need 2%)",
      "negative vs sharp moneyline",
      "only bets at the Tue/Sun 7:10am and Fri 2:40pm AZ runs"
     ]
@@ -8123,7 +8119,7 @@
     "ev_sharp": -0.0319,
     "sharp_total": 43.49,
     "consensus_total": 43.49,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "verdict": "pass",
     "reasons": [
      "best under only -3.2% vs the sharp fair total (need +0%)",
@@ -8153,10 +8149,10 @@
    "aplus_ml": {
     "side": "away",
     "team": "JAX",
-    "price": 140,
+    "price": 141,
     "book": "DraftKings",
     "grade": "C",
-    "predicted_clv": -0.0547,
+    "predicted_clv": -0.0458,
     "verdict": "pass",
     "reasons": [
      "grade C (needs A+)"
@@ -8166,9 +8162,9 @@
     "side": "away",
     "team": "JAX",
     "point": 3.0,
-    "price": -106,
-    "book": "FanDuel",
-    "ev": 0.0171,
+    "price": -105,
+    "book": "DraftKings",
+    "ev": 0.0215,
     "p_cover": 0.4859,
     "p_push": 0.0728,
     "grade": "C+",
@@ -8200,7 +8196,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 60.9,
@@ -8247,8 +8243,8 @@
       "price": 153,
       "ev": -0.0145,
       "best_book": "draftkings",
-      "best_book_price": 140,
-      "best_book_ev": -0.0647
+      "best_book_price": 141,
+      "best_book_ev": -0.0608
      },
      "spreads:home": {
       "label": "ProphetX",
@@ -8266,9 +8262,9 @@
       "point": 3.0,
       "price": -102,
       "ev": -0.0147,
-      "best_book": "fanduel",
-      "best_book_price": -106,
-      "best_book_ev": -0.033
+      "best_book": "draftkings",
+      "best_book_price": -105,
+      "best_book_ev": -0.0285
      }
     }
    },
@@ -9072,7 +9068,7 @@
     "predicted_clv": -0.0356,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "consensus_total": 41.97,
     "sharp_total": 41.97
    },
@@ -9303,7 +9299,7 @@
     "ev_sharp": -0.0407,
     "sharp_total": 41.97,
     "consensus_total": 41.97,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "verdict": "pass",
     "reasons": [
      "best under only -4.1% vs the sharp fair total (need +0%)",
@@ -9385,7 +9381,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "best": {
      "h2h:away": {
       "label": "ProphetX",
@@ -9492,7 +9488,7 @@
     "live_odds": {
      "event_id": "9a55467e1cd6310ae2af20d8154612e1",
      "totals": {
-      "consensus_total": 36.42,
+      "consensus_total": 36.37,
       "sharp_total": 36.28,
       "median_point": 36.5,
       "totals_by_book": [
@@ -9620,9 +9616,9 @@
        [
         "betmgm",
         "BetMGM",
-        36.5,
-        -108,
-        -112
+        36.0,
+        -110,
+        -108
        ],
        [
         "espnbet",
@@ -9677,8 +9673,8 @@
         "fanatics",
         "Fanatics",
         36.5,
-        -110,
-        -110
+        -105,
+        -115
        ],
        [
         "kalshi",
@@ -9719,13 +9715,13 @@
         "betopenly",
         "BetOpenly",
         36.5,
-        100,
-        100
+        104,
+        -104
        ]
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.9119,
+     "consensus_home_prob": 0.9129,
      "sharp_home_prob": 0.9157,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.8998,
@@ -9750,7 +9746,7 @@
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
-      "price": 1200,
+      "price": 1425,
       "book": "BetOpenly"
      },
      "consensus_home_margin": 17.0,
@@ -9898,8 +9894,8 @@
       },
       "betwhale": {
        "ml": [
-        -1667,
-        740
+        -2500,
+        860
        ],
        "sp": [
         -17.5,
@@ -10011,17 +10007,17 @@
       "betmgm": {
        "ml": [
         -1600,
-        1000
+        1100
        ],
        "sp": [
         -17.0,
         -110,
-        -108
+        -110
        ],
        "tot": [
-        36.5,
-        -108,
-        -112
+        36.0,
+        -110,
+        -108
        ]
       },
       "espnbet": {
@@ -10148,8 +10144,8 @@
        ],
        "tot": [
         36.5,
-        -110,
-        -110
+        -105,
+        -115
        ]
       },
       "pinnacle": {
@@ -10170,9 +10166,9 @@
       }
      },
      "commence_time": "2026-12-06T21:05:00Z",
-     "blend_home_prob": 0.9083,
-     "home_ev_at_best": -0.0412,
-     "away_ev_at_best": 0.1005
+     "blend_home_prob": 0.9089,
+     "home_ev_at_best": -0.0406,
+     "away_ev_at_best": 0.0933
     }
    },
    "top_factors": [
@@ -10209,8 +10205,8 @@
     "predicted_clv": -0.0315,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 20.0,
-    "consensus_total": 36.38,
+    "hours_before": 19.5,
+    "consensus_total": 36.37,
     "sharp_total": 36.29
    },
    "totals_grade_sides": {
@@ -10241,7 +10237,7 @@
      "draftkings",
      36.5,
      -106,
-     -0.0556
+     -0.0568
     ],
     [
      "under",
@@ -10363,11 +10359,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.9324,
     "p_model": 0.8662,
-    "p_market": 0.9119,
+    "p_market": 0.9129,
     "p_needed": 0.9474,
     "ev_sharp": -0.0158,
     "ev_model": -0.0857,
-    "gap": 0.03546842105263148,
+    "gap": 0.03446842105263148,
     "verdict": "pass",
     "reasons": [
      "best price only -1.6% vs sharp books (need 2%)",
@@ -10387,11 +10383,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.9324,
     "p_model": 0.8662,
-    "p_market": 0.9119,
+    "p_market": 0.9129,
     "p_needed": 0.9474,
     "ev_sharp": -0.0158,
     "ev_model": -0.0857,
-    "gap": 0.03546842105263148,
+    "gap": 0.03446842105263148,
     "verdict": "pass",
     "reasons": [
      "best price only -1.6% vs sharp books (need 2%)",
@@ -10425,13 +10421,13 @@
    ],
    "totals_view": {
     "forecast_wind_mph": 3.1,
-    "consensus_total": 36.42,
+    "consensus_total": 36.37,
     "best_under": {
      "book": "DraftKings",
      "book_key": "draftkings",
      "point": 36.5,
      "price": -113,
-     "ev": -0.0464
+     "ev": -0.0411
     },
     "verdict": "pass",
     "reasons": [
@@ -10449,8 +10445,8 @@
     "price": -113,
     "ev_sharp": -0.0384,
     "sharp_total": 36.29,
-    "consensus_total": 36.38,
-    "hours_before": 20.0,
+    "consensus_total": 36.37,
+    "hours_before": 19.5,
     "verdict": "pass",
     "reasons": [
      "best under only -3.8% vs the sharp fair total (need +0%)",
@@ -10517,7 +10513,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 92.0,
@@ -10862,7 +10858,7 @@
         "ProphetX",
         38.5,
         106,
-        -109
+        -110
        ],
        [
         "pinnacle",
@@ -10881,7 +10877,7 @@
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.3521,
+     "consensus_home_prob": 0.3522,
      "sharp_home_prob": 0.3522,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.3575,
@@ -10909,14 +10905,14 @@
       "price": -186,
       "book": "Polymarket"
      },
-     "consensus_home_margin": -3.8,
+     "consensus_home_margin": -4.0,
      "best_home_ml": {
       "price": 190,
       "book": "theScore Bet",
       "key": "espnbet"
      },
      "best_away_ml": {
-      "price": -205,
+      "price": -204,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -10946,8 +10942,8 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        172,
-        -205
+        171,
+        -204
        ],
        "sp": [
         3.5,
@@ -11010,8 +11006,8 @@
       },
       "rebet": {
        "ml": [
-        172,
-        -204
+        173,
+        -206
        ],
        "sp": null,
        "tot": [
@@ -11118,8 +11114,8 @@
       },
       "courtside": {
        "ml": [
-        176,
-        -200
+        175,
+        -199
        ],
        "sp": [
         3.5,
@@ -11134,8 +11130,8 @@
       },
       "mybookieag": {
        "ml": [
-        168,
-        -210
+        170,
+        -212
        ],
        "sp": [
         4.0,
@@ -11171,8 +11167,8 @@
        ],
        "sp": [
         4.0,
-        -112,
-        -105
+        -110,
+        -108
        ],
        "tot": [
         38.0,
@@ -11327,8 +11323,8 @@
      },
      "commence_time": "2026-12-06T21:05:00Z",
      "blend_home_prob": 0.373,
-     "home_ev_at_best": 0.0817,
-     "away_ev_at_best": -0.0671
+     "home_ev_at_best": 0.0818,
+     "away_ev_at_best": -0.0657
     }
    },
    "top_factors": [
@@ -11383,7 +11379,7 @@
     "predicted_clv": -0.0323,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 20.0,
+    "hours_before": 19.5,
     "consensus_total": 38.25,
     "sharp_total": 38.25
    },
@@ -11535,11 +11531,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.3474,
     "p_model": 0.451,
-    "p_market": 0.3521,
+    "p_market": 0.3522,
     "p_needed": 0.3448,
     "ev_sharp": 0.0075,
     "ev_model": 0.3079,
-    "gap": 0.007272413793103449,
+    "gap": 0.007372413793103438,
     "verdict": "lean",
     "reasons": [
      "best price only +0.8% vs sharp books (need 2%)"
@@ -11555,11 +11551,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.3474,
     "p_model": 0.451,
-    "p_market": 0.3521,
+    "p_market": 0.3522,
     "p_needed": 0.3448,
     "ev_sharp": 0.0075,
     "ev_model": 0.3079,
-    "gap": 0.007272413793103449,
+    "gap": 0.007372413793103438,
     "verdict": "lean",
     "reasons": [
      "best price only +0.8% vs sharp books (need 2%)"
@@ -11599,7 +11595,7 @@
     "ev_sharp": -0.0368,
     "sharp_total": 38.25,
     "consensus_total": 38.25,
-    "hours_before": 20.0,
+    "hours_before": 19.5,
     "verdict": "pass",
     "reasons": [
      "best under only -3.7% vs the sharp fair total (need +0%)",
@@ -11645,20 +11641,21 @@
     "point": 3.5,
     "price": 100,
     "book": "FanDuel",
-    "ev": 0.0242,
-    "p_cover": 0.5121,
+    "ev": 0.0151,
+    "p_cover": 0.5075,
     "p_push": 0.0,
-    "grade": "C+",
-    "score": 0,
+    "grade": "C",
+    "score": -1,
     "why": [
+     "-1 line moved against us",
      "+1 right side of 3/7",
      "-1 QB change"
     ],
     "grading_version": 1,
-    "expected_home_margin": -3.91,
+    "expected_home_margin": -4.06,
     "verdict": "pass",
     "reasons": [
-     "grade C+ (needs A+)"
+     "grade C (needs A+)"
     ]
    },
    "aplus_totals": {
@@ -11678,7 +11675,7 @@
     "team": "Under"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 35.0,
@@ -11725,8 +11722,8 @@
       "price": -196,
       "ev": -0.022,
       "best_book": "draftkings",
-      "best_book_price": -205,
-      "best_book_ev": -0.0372
+      "best_book_price": -204,
+      "best_book_ev": -0.0357
      }
     }
    },
@@ -11879,23 +11876,23 @@
        [
         "ballybet",
         "Bally Bet",
-        46.5,
-        -112,
-        -109
+        47.0,
+        -110,
+        -110
        ],
        [
         "betrivers",
         "BetRivers",
-        46.5,
-        -112,
-        -109
+        47.0,
+        -110,
+        -110
        ],
        [
         "betparx",
         "betPARX",
-        46.5,
-        -112,
-        -109
+        47.0,
+        -110,
+        -110
        ],
        [
         "mybookieag",
@@ -11984,15 +11981,15 @@
        [
         "kalshi",
         "Kalshi",
-        46.5,
-        -108,
-        104
+        47.5,
+        104,
+        -108
        ],
        [
         "novig",
         "Novig",
         47.5,
-        106,
+        104,
         -111
        ],
        [
@@ -12006,7 +12003,7 @@
         "prophetx",
         "ProphetX",
         46.5,
-        -112,
+        -111,
         109
        ],
        [
@@ -12026,8 +12023,8 @@
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.2473,
-     "sharp_home_prob": 0.2473,
+     "consensus_home_prob": 0.2475,
+     "sharp_home_prob": 0.2528,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.2561,
      "sharp_spreads": [
@@ -12042,17 +12039,17 @@
        -118
       ]
      ],
-     "pin_sharp_home_prob": 0.2473,
-     "sharp_home_prob_shin": 0.2372,
-     "pin_sharp_home_prob_shin": 0.2372,
+     "pin_sharp_home_prob": 0.2528,
+     "sharp_home_prob_shin": 0.2427,
+     "pin_sharp_home_prob_shin": 0.2427,
      "pinnacle_home_prob_shin": 0.2473,
      "best_exchange_home_ml": {
-      "price": 317,
-      "book": "Kalshi"
+      "price": 328,
+      "book": "BetOpenly"
      },
      "best_exchange_away_ml": {
-      "price": -308,
-      "book": "BetOpenly"
+      "price": -317,
+      "book": "Kalshi"
      },
      "consensus_home_margin": -7.5,
      "best_home_ml": {
@@ -12061,7 +12058,7 @@
       "key": "fanduel"
      },
      "best_away_ml": {
-      "price": -366,
+      "price": -363,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -12091,8 +12088,8 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        292,
-        -366
+        290,
+        -363
        ],
        "sp": [
         7.5,
@@ -12151,8 +12148,8 @@
       },
       "lowvig": {
        "ml": [
-        289,
-        -360
+        280,
+        -350
        ],
        "sp": [
         7.0,
@@ -12167,8 +12164,8 @@
       },
       "betonlineag": {
        "ml": [
-        289,
-        -360
+        280,
+        -350
        ],
        "sp": [
         7.0,
@@ -12199,8 +12196,8 @@
       },
       "betwhale": {
        "ml": [
-        275,
-        -400
+        270,
+        -385
        ],
        "sp": [
         7.5,
@@ -12215,50 +12212,50 @@
       },
       "ballybet": {
        "ml": [
-        295,
-        -385
+        300,
+        -400
        ],
        "sp": [
         7.5,
-        -113,
-        -108
+        -110,
+        -110
        ],
        "tot": [
-        46.5,
-        -112,
-        -109
+        47.0,
+        -110,
+        -110
        ]
       },
       "betrivers": {
        "ml": [
-        295,
-        -385
+        300,
+        -400
        ],
        "sp": [
         7.5,
-        -113,
-        -108
+        -110,
+        -110
        ],
        "tot": [
-        46.5,
-        -112,
-        -109
+        47.0,
+        -110,
+        -110
        ]
       },
       "betparx": {
        "ml": [
-        295,
-        -385
+        300,
+        -400
        ],
        "sp": [
         7.5,
-        -113,
-        -108
+        -110,
+        -110
        ],
        "tot": [
-        46.5,
-        -112,
-        -109
+        47.0,
+        -110,
+        -110
        ]
       },
       "mybookieag": {
@@ -12280,7 +12277,7 @@
       "fliff": {
        "ml": [
         280,
-        -395
+        -400
        ],
        "sp": [
         7.5,
@@ -12295,7 +12292,7 @@
       },
       "betmgm": {
        "ml": [
-        300,
+        290,
         -375
        ],
        "sp": [
@@ -12311,8 +12308,8 @@
       },
       "courtside": {
        "ml": [
-        300,
-        -355
+        298,
+        -353
        ],
        "sp": [
         7.5,
@@ -12439,13 +12436,13 @@
       },
       "fanatics": {
        "ml": [
-        290,
-        -375
+        275,
+        -350
        ],
        "sp": [
         7.5,
-        -110,
-        -110
+        -115,
+        -105
        ],
        "tot": [
         47.0,
@@ -12471,9 +12468,9 @@
       }
      },
      "commence_time": "2026-12-06T18:00:00Z",
-     "blend_home_prob": 0.2131,
-     "home_ev_at_best": -0.1262,
-     "away_ev_at_best": 0.0019
+     "blend_home_prob": 0.2132,
+     "home_ev_at_best": -0.1257,
+     "away_ev_at_best": 0.0035
     }
    },
    "top_factors": [
@@ -12504,8 +12501,8 @@
     "team": "NYG",
     "price": 310,
     "book": "FanDuel",
-    "predicted_clv": 0.0019,
-    "grade": "C",
+    "predicted_clv": 0.0255,
+    "grade": "A+",
     "grading_version": 2
    },
    "grade_v2_sides": {
@@ -12514,8 +12511,8 @@
      "team": "NYG",
      "price": 310,
      "book": "FanDuel",
-     "predicted_clv": 0.0019,
-     "grade": "C",
+     "predicted_clv": 0.0255,
+     "grade": "A+",
      "grading_version": 2
     }
    },
@@ -12528,7 +12525,7 @@
     "predicted_clv": -0.0263,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "consensus_total": 47.24,
     "sharp_total": 47.06
    },
@@ -12539,7 +12536,7 @@
      "price": -115,
      "book": "FanDuel",
      "book_key": "fanduel",
-     "predicted_clv": -0.0388,
+     "predicted_clv": -0.039,
      "grade": "C",
      "grading_version": 2
     },
@@ -12574,21 +12571,21 @@
      "fanduel",
      46.5,
      -115,
-     -0.0388
+     -0.039
     ],
     [
      "under",
      "fanduel",
      46.5,
      -105,
-     -0.0525
+     -0.0524
     ],
     [
      "over",
      "espnbet",
      47.5,
      -105,
-     -0.0646
+     -0.0643
     ],
     [
      "under",
@@ -12666,43 +12663,43 @@
     "best edge +2.6% below 3%"
    ],
    "ml_v2_check": [
-    "best price only -2.8% vs sharp books (need 2%)"
+    "best price only -0.5% vs sharp books (need 2%)"
    ],
    "ml_v2": {
     "side": "home",
     "team": "NYG",
     "price": 310,
     "book": "FanDuel",
-    "p_sharp": 0.2372,
+    "p_sharp": 0.2427,
     "p_model": 0.2456,
-    "p_market": 0.2473,
+    "p_market": 0.2475,
     "p_needed": 0.2439,
-    "ev_sharp": -0.0275,
+    "ev_sharp": -0.0049,
     "ev_model": 0.007,
-    "gap": 0.003397560975609726,
+    "gap": 0.0035975609756097315,
     "verdict": "pass",
     "reasons": [
-     "best price only -2.8% vs sharp books (need 2%)"
+     "best price only -0.5% vs sharp books (need 2%)"
     ]
    },
    "ml_v3_check": [
-    "best price only -2.8% vs sharp books (need 2%)"
+    "best price only -0.5% vs sharp books (need 2%)"
    ],
    "ml_v3": {
     "side": "home",
     "team": "NYG",
     "price": 310,
     "book": "FanDuel",
-    "p_sharp": 0.2372,
+    "p_sharp": 0.2427,
     "p_model": 0.2456,
-    "p_market": 0.2473,
+    "p_market": 0.2475,
     "p_needed": 0.2439,
-    "ev_sharp": -0.0275,
+    "ev_sharp": -0.0049,
     "ev_model": 0.007,
-    "gap": 0.003397560975609726,
+    "gap": 0.0035975609756097315,
     "verdict": "pass",
     "reasons": [
-     "best price only -2.8% vs sharp books (need 2%)"
+     "best price only -0.5% vs sharp books (need 2%)"
     ]
    },
    "ml_v4_check": [
@@ -12714,10 +12711,10 @@
     "price": 310,
     "book": "FanDuel",
     "p_spread": 0.2527,
-    "p_sharp_ml": 0.2473,
+    "p_sharp_ml": 0.2528,
     "p_needed": 0.2439,
     "ev_spread": 0.0361,
-    "ev_ml": 0.0139,
+    "ev_ml": 0.0365,
     "verdict": "lean",
     "reasons": [
      "only bets at the Tue/Sun 7:10am and Fri 2:40pm AZ runs"
@@ -12754,7 +12751,7 @@
     "ev_sharp": -0.0227,
     "sharp_total": 47.06,
     "consensus_total": 47.24,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "verdict": "bet",
     "reasons": []
    },
@@ -12792,7 +12789,7 @@
     "reasons": [],
     "placed_at": "2026-12-03T16:24+00:00",
     "ledger_team": "NYG",
-    "current_grade": "C"
+    "current_grade": "A+"
    },
    "aplus_spread": {
     "side": "away",
@@ -12833,7 +12830,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 24.0,
@@ -12880,15 +12877,15 @@
       "price": -327,
       "ev": -0.0168,
       "best_book": "draftkings",
-      "best_book_price": -366,
-      "best_book_ev": -0.0416
+      "best_book_price": -363,
+      "best_book_ev": -0.0399
      },
      "spreads:home": {
       "label": "ProphetX",
       "side": "home",
       "point": 7.5,
-      "price": -109,
-      "ev": -0.0149,
+      "price": -110,
+      "ev": -0.0193,
       "best_book": "draftkings",
       "best_book_price": -115,
       "best_book_ev": -0.0387
@@ -12897,8 +12894,8 @@
       "label": "ProphetX",
       "side": "away",
       "point": -7.5,
-      "price": 101,
-      "ev": -0.0237,
+      "price": 102,
+      "ev": -0.019,
       "best_book": "draftkings",
       "best_book_price": -104,
       "best_book_ev": -0.0471
@@ -12907,8 +12904,8 @@
       "label": "ProphetX",
       "side": "over",
       "point": 46.5,
-      "price": -114,
-      "ev": -0.0169,
+      "price": -113,
+      "ev": -0.0127,
       "best_book": "fanduel",
       "best_book_price": -115,
       "best_book_ev": -0.0198
@@ -13201,7 +13198,7 @@
         "prophetx",
         "ProphetX",
         42.5,
-        101,
+        100,
         -104
        ],
        [
@@ -13257,8 +13254,8 @@
      },
      "best_away_ml": {
       "price": -198,
-      "book": "DraftKings",
-      "key": "draftkings"
+      "book": "FanDuel",
+      "key": "fanduel"
      },
      "spreads_by_book": [
       {
@@ -13287,7 +13284,7 @@
       "draftkings": {
        "ml": [
         166,
-        -198
+        -199
        ],
        "sp": [
         3.5,
@@ -13459,7 +13456,7 @@
       "courtside": {
        "ml": [
         170,
-        -194
+        -195
        ],
        "sp": [
         3.5,
@@ -13639,8 +13636,8 @@
        ],
        "sp": [
         3.5,
-        -110,
-        -110
+        -105,
+        -115
        ],
        "tot": [
         42.5,
@@ -13723,7 +13720,7 @@
     "predicted_clv": -0.0285,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "consensus_total": 42.56,
     "sharp_total": 42.56
    },
@@ -13869,7 +13866,7 @@
     "side": "away",
     "team": "WAS",
     "price": -198,
-    "book": "DraftKings",
+    "book": "FanDuel",
     "p_sharp": 0.6585,
     "p_model": 0.6092,
     "p_market": 0.6507,
@@ -13891,7 +13888,7 @@
     "side": "away",
     "team": "WAS",
     "price": -198,
-    "book": "DraftKings",
+    "book": "FanDuel",
     "p_sharp": 0.6585,
     "p_model": 0.6092,
     "p_market": 0.6507,
@@ -13952,7 +13949,7 @@
     "ev_sharp": -0.0248,
     "sharp_total": 42.56,
     "consensus_total": 42.56,
-    "hours_before": 16.9,
+    "hours_before": 16.5,
     "verdict": "bet",
     "reasons": []
    },
@@ -14029,7 +14026,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 35.0,
@@ -14075,7 +14072,7 @@
       "point": null,
       "price": -198,
       "ev": -0.008,
-      "best_book": "draftkings",
+      "best_book": "fanduel",
       "best_book_price": -198,
       "best_book_ev": -0.008
      },
@@ -14103,8 +14100,8 @@
       "label": "ProphetX",
       "side": "over",
       "point": 42.5,
-      "price": -101,
-      "ev": -0.0376,
+      "price": -102,
+      "ev": -0.0424,
       "best_book": "draftkings",
       "best_book_price": -110,
       "best_book_ev": -0.0768
@@ -14417,7 +14414,7 @@
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.7322,
+     "consensus_home_prob": 0.7325,
      "sharp_home_prob": 0.7352,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.7294,
@@ -14442,7 +14439,7 @@
       "book": "Polymarket"
      },
      "best_exchange_away_ml": {
-      "price": 298,
+      "price": 296,
       "book": "BetOpenly"
      },
      "consensus_home_margin": 7.0,
@@ -14482,8 +14479,8 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        -329,
-        266
+        -328,
+        265
        ],
        "sp": [
         -7.0,
@@ -14654,8 +14651,8 @@
       },
       "courtside": {
        "ml": [
-        -320,
-        273
+        -319,
+        272
        ],
        "sp": [
         -7.0,
@@ -14687,7 +14684,7 @@
       "betmgm": {
        "ml": [
         -325,
-        270
+        260
        ],
        "sp": [
         -7.0,
@@ -14862,9 +14859,9 @@
       }
      },
      "commence_time": "2026-12-08T01:15:00Z",
-     "blend_home_prob": 0.7059,
-     "home_ev_at_best": -0.0735,
-     "away_ev_at_best": 0.0883
+     "blend_home_prob": 0.7061,
+     "home_ev_at_best": -0.0733,
+     "away_ev_at_best": 0.0876
     }
    },
    "top_factors": [
@@ -14901,7 +14898,7 @@
     "predicted_clv": -0.0164,
     "grade": "B",
     "grading_version": 2,
-    "hours_before": 48.2,
+    "hours_before": 47.7,
     "consensus_total": 52.26,
     "sharp_total": 52.56
    },
@@ -15054,11 +15051,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.7446,
     "p_model": 0.6593,
-    "p_market": 0.7322,
+    "p_market": 0.7325,
     "p_needed": 0.7619,
     "ev_sharp": -0.0227,
     "ev_model": -0.1347,
-    "gap": 0.0297047619047619,
+    "gap": 0.029404761904761822,
     "verdict": "pass",
     "reasons": [
      "best price only -2.3% vs sharp books (need 2%)",
@@ -15078,11 +15075,11 @@
     "book": "theScore Bet",
     "p_sharp": 0.7446,
     "p_model": 0.6593,
-    "p_market": 0.7322,
+    "p_market": 0.7325,
     "p_needed": 0.7619,
     "ev_sharp": -0.0227,
     "ev_model": -0.1347,
-    "gap": 0.0297047619047619,
+    "gap": 0.029404761904761822,
     "verdict": "pass",
     "reasons": [
      "best price only -2.3% vs sharp books (need 2%)",
@@ -15154,7 +15151,7 @@
     "ev_sharp": -0.0181,
     "sharp_total": 52.56,
     "consensus_total": 52.26,
-    "hours_before": 48.2,
+    "hours_before": 47.7,
     "verdict": "pass",
     "reasons": [
      "best under only -1.8% vs the sharp fair total (need +0%)",
@@ -15236,13 +15233,13 @@
     "team": "Under"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
-      "quoted_cents": 28.0,
-      "all_in_cents": 29.42,
-      "price": 240,
-      "ev": -0.1075
+      "quoted_cents": 27.0,
+      "all_in_cents": 28.41,
+      "price": 252,
+      "ev": -0.0756
      },
      "home": {
       "quoted_cents": 74.0,
@@ -15253,10 +15250,10 @@
     },
     "robinhood": {
      "away": {
-      "quoted_cents": 28.0,
-      "all_in_cents": 30.01,
-      "price": 233,
-      "ev": -0.125
+      "quoted_cents": 27.0,
+      "all_in_cents": 29.03,
+      "price": 245,
+      "ev": -0.0953
      },
      "home": {
       "quoted_cents": 74.0,
@@ -15270,8 +15267,8 @@
       "label": "ProphetX",
       "side": "away",
       "point": null,
-      "price": 260,
-      "ev": -0.0554,
+      "price": 265,
+      "ev": -0.0425,
       "best_book": "fanduel",
       "best_book_price": 270,
       "best_book_ev": -0.0284
@@ -15290,8 +15287,8 @@
       "label": "ProphetX",
       "side": "away",
       "point": 6.5,
-      "price": 103,
-      "ev": -0.033,
+      "price": 102,
+      "ev": -0.0377,
       "best_book": "fanduel",
       "best_book_price": -104,
       "best_book_ev": -0.0651
@@ -15523,8 +15520,8 @@
         "polymarket",
         "Polymarket",
         38.5,
-        -108,
-        -108
+        -104,
+        -104
        ],
        [
         "prophetx",
@@ -15557,8 +15554,8 @@
      "pin_sharp_home_prob_shin": null,
      "pinnacle_home_prob_shin": null,
      "best_exchange_home_ml": {
-      "price": 240,
-      "book": "ProphetX"
+      "price": 245,
+      "book": "Kalshi"
      },
      "best_exchange_away_ml": {
       "price": -270,
@@ -15627,9 +15624,9 @@
       "betus": {
        "ml": null,
        "sp": [
-        5.0,
-        -110,
-        -110
+        6.5,
+        -115,
+        -105
        ],
        "tot": [
         38.0,
@@ -15846,7 +15843,7 @@
     "predicted_clv": -0.0094,
     "grade": "A",
     "grading_version": 2,
-    "hours_before": 120.2,
+    "hours_before": 119.7,
     "consensus_total": 38.72,
     "sharp_total": 38.62
    },
@@ -16033,7 +16030,7 @@
     "ev_sharp": -0.0093,
     "sharp_total": 38.62,
     "consensus_total": 38.72,
-    "hours_before": 120.2,
+    "hours_before": 119.7,
     "verdict": "pass",
     "reasons": [
      "best under only -0.9% vs the sharp fair total (need +0%)",
@@ -16050,15 +16047,15 @@
     "only weeks 2-8"
    ],
    "tuesday_move_check": [
-    "predicted move 0.01 pts (needs 0.743)",
+    "predicted move 0.04 pts (needs 0.743)",
     "starting QB uncertain or changed",
     "only bets at the Tuesday 7:10am AZ run"
    ],
    "tuesday_move": {
-    "predicted_move_pts": -0.01,
+    "predicted_move_pts": -0.04,
     "side": "home",
     "team": "NE",
-    "tuesday_point": 6.25
+    "tuesday_point": 6.5
    },
    "aplus_ml": {
     "side": "home",
@@ -16110,7 +16107,7 @@
     "team": "Under"
    },
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 73.0,
@@ -16119,9 +16116,9 @@
       "ev": null
      },
      "home": {
-      "quoted_cents": 30.0,
-      "all_in_cents": 31.5,
-      "price": 217,
+      "quoted_cents": 29.0,
+      "all_in_cents": 30.43,
+      "price": 229,
       "ev": null
      }
     },
@@ -16133,9 +16130,9 @@
       "ev": null
      },
      "home": {
-      "quoted_cents": 30.0,
-      "all_in_cents": 32.03,
-      "price": 212,
+      "quoted_cents": 29.0,
+      "all_in_cents": 30.99,
+      "price": 223,
       "ev": null
      }
     },
@@ -16204,7 +16201,7 @@
     "live_odds": {
      "event_id": "f7fba6b1804e02292ee0ce4738484258",
      "totals": {
-      "consensus_total": 40.6,
+      "consensus_total": 40.63,
       "sharp_total": 40.37,
       "median_point": 40.5,
       "totals_by_book": [
@@ -16319,7 +16316,7 @@
         "novig",
         "Novig",
         40.5,
-        -120,
+        -122,
         -127
        ]
       ]
@@ -16721,13 +16718,13 @@
    ],
    "totals_view": {
     "forecast_wind_mph": 9.9,
-    "consensus_total": 40.6,
+    "consensus_total": 40.63,
     "best_under": {
      "book": "DraftKings",
      "book_key": "draftkings",
      "point": 40.5,
      "price": -109,
-     "ev": -0.0315
+     "ev": -0.0342
     },
     "verdict": "pass",
     "reasons": [
@@ -16747,7 +16744,7 @@
     "ev_sharp": -0.0177,
     "sharp_total": 40.37,
     "consensus_total": 40.64,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "pass",
     "reasons": [
      "best under only -1.8% vs the sharp fair total (need +0%)",
@@ -16812,12 +16809,12 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
-      "quoted_cents": 49.0,
-      "all_in_cents": 50.77,
-      "price": -103,
+      "quoted_cents": 48.1,
+      "all_in_cents": 49.82,
+      "price": 101,
       "ev": null
      },
      "home": {
@@ -16829,9 +16826,9 @@
     },
     "robinhood": {
      "away": {
-      "quoted_cents": 49.0,
-      "all_in_cents": 51.02,
-      "price": -104,
+      "quoted_cents": 48.1,
+      "all_in_cents": 50.08,
+      "price": -100,
       "ev": null
      },
      "home": {
@@ -17037,7 +17034,7 @@
       ]
      },
      "books": 13,
-     "consensus_home_prob": 0.4176,
+     "consensus_home_prob": 0.4167,
      "sharp_home_prob": null,
      "sharp_books": 0,
      "pinnacle_home_prob": null,
@@ -17143,8 +17140,8 @@
       },
       "rebet": {
        "ml": [
-        122,
-        -163
+        127,
+        -156
        ],
        "sp": null,
        "tot": [
@@ -17290,9 +17287,9 @@
       }
      },
      "commence_time": "2026-12-14T01:20:00Z",
-     "blend_home_prob": 0.3326,
-     "home_ev_at_best": -0.2284,
-     "away_ev_at_best": 0.1065
+     "blend_home_prob": 0.3321,
+     "home_ev_at_best": -0.2295,
+     "away_ev_at_best": 0.1073
     }
    },
    "top_factors": [
@@ -17453,7 +17450,7 @@
     "ev_sharp": -0.0,
     "sharp_total": 46.23,
     "consensus_total": 46.64,
-    "hours_before": 192.3,
+    "hours_before": 191.8,
     "verdict": "lean",
     "reasons": [
      "best under only -0.0% vs the sharp fair total (need +0%)",
@@ -17506,32 +17503,32 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
-      "quoted_cents": 59.0,
-      "all_in_cents": 60.71,
-      "price": -155,
+      "quoted_cents": 60.0,
+      "all_in_cents": 61.68,
+      "price": -161,
       "ev": null
      },
      "home": {
-      "quoted_cents": 42.9,
-      "all_in_cents": 44.63,
-      "price": 124,
+      "quoted_cents": 42.0,
+      "all_in_cents": 43.72,
+      "price": 129,
       "ev": null
      }
     },
     "robinhood": {
      "away": {
-      "quoted_cents": 59.0,
-      "all_in_cents": 61.02,
-      "price": -157,
+      "quoted_cents": 60.0,
+      "all_in_cents": 62.0,
+      "price": -163,
       "ev": null
      },
      "home": {
-      "quoted_cents": 42.9,
-      "all_in_cents": 44.92,
-      "price": 123,
+      "quoted_cents": 42.0,
+      "all_in_cents": 44.02,
+      "price": 127,
       "ev": null
      }
     },
@@ -18148,7 +18145,7 @@
     "ev_sharp": 0.0411,
     "sharp_total": 43.52,
     "consensus_total": 44.16,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "lean",
     "reasons": [
      "only bets at the Tue 7:10am AZ run, 96 h-7 days before kickoff"
@@ -18213,7 +18210,7 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 92.0,
@@ -18452,7 +18449,7 @@
      "pin_sharp_home_prob_shin": null,
      "pinnacle_home_prob_shin": null,
      "best_exchange_home_ml": {
-      "price": 150,
+      "price": 156,
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
@@ -18848,7 +18845,7 @@
     "ev_sharp": 0.0395,
     "sharp_total": 41.89,
     "consensus_total": 42.56,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "lean",
     "reasons": [
      "only bets at the Tue 7:10am AZ run, 96 h-7 days before kickoff"
@@ -18912,7 +18909,7 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 63.0,
@@ -18921,9 +18918,9 @@
       "ev": null
      },
      "home": {
-      "quoted_cents": 40.0,
-      "all_in_cents": 41.68,
-      "price": 140,
+      "quoted_cents": 39.1,
+      "all_in_cents": 40.73,
+      "price": 146,
       "ev": null
      }
     },
@@ -18935,9 +18932,9 @@
       "ev": null
      },
      "home": {
-      "quoted_cents": 40.0,
-      "all_in_cents": 42.0,
-      "price": 138,
+      "quoted_cents": 39.1,
+      "all_in_cents": 41.06,
+      "price": 144,
       "ev": null
      }
     },
@@ -19548,7 +19545,7 @@
     "ev_sharp": -0.0222,
     "sharp_total": 46.21,
     "consensus_total": 46.24,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "pass",
     "reasons": [
      "best under only -2.2% vs the sharp fair total (need +0%)",
@@ -19610,7 +19607,7 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 55.0,
@@ -19849,7 +19846,7 @@
      "pin_sharp_home_prob_shin": null,
      "pinnacle_home_prob_shin": null,
      "best_exchange_home_ml": {
-      "price": -186,
+      "price": -178,
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
@@ -20228,7 +20225,7 @@
     "ev_sharp": -0.0243,
     "sharp_total": 42.18,
     "consensus_total": 42.56,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "pass",
     "reasons": [
      "best under only -2.4% vs the sharp fair total (need +0%)",
@@ -20283,7 +20280,7 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 38.0,
@@ -20292,9 +20289,9 @@
       "ev": null
      },
      "home": {
-      "quoted_cents": 65.0,
-      "all_in_cents": 66.63,
-      "price": -200,
+      "quoted_cents": 64.0,
+      "all_in_cents": 65.64,
+      "price": -191,
       "ev": null
      }
     },
@@ -20306,9 +20303,9 @@
       "ev": null
      },
      "home": {
-      "quoted_cents": 65.0,
-      "all_in_cents": 67.03,
-      "price": -203,
+      "quoted_cents": 64.0,
+      "all_in_cents": 66.03,
+      "price": -194,
       "ev": null
      }
     },
@@ -20456,22 +20453,22 @@
         "betrivers",
         "BetRivers",
         49.5,
-        -112,
-        -109
+        -113,
+        -108
        ],
        [
         "betparx",
         "betPARX",
         49.5,
-        -112,
-        -109
+        -113,
+        -108
        ],
        [
         "ballybet",
         "Bally Bet",
         49.5,
-        -112,
-        -109
+        -113,
+        -108
        ],
        [
         "courtside",
@@ -20497,7 +20494,7 @@
       ]
      },
      "books": 11,
-     "consensus_home_prob": 0.5052,
+     "consensus_home_prob": 0.5,
      "sharp_home_prob": null,
      "sharp_books": 0,
      "pinnacle_home_prob": null,
@@ -20518,14 +20515,14 @@
      "pin_sharp_home_prob_shin": null,
      "pinnacle_home_prob_shin": null,
      "best_exchange_home_ml": {
-      "price": 100,
+      "price": -104,
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
       "price": -108,
       "book": "Kalshi"
      },
-     "consensus_home_margin": -0.0,
+     "consensus_home_margin": -0.5,
      "best_home_ml": {
       "price": -108,
       "book": "DraftKings",
@@ -20654,50 +20651,50 @@
       },
       "betrivers": {
        "ml": [
-        -115,
-        -106
+        -110,
+        -110
        ],
        "sp": [
-        -1.0,
-        -109,
-        -112
+        1.0,
+        -117,
+        -105
        ],
        "tot": [
         49.5,
-        -112,
-        -109
+        -113,
+        -108
        ]
       },
       "betparx": {
        "ml": [
-        -115,
-        -106
+        -110,
+        -110
        ],
        "sp": [
-        -1.0,
-        -109,
-        -112
+        1.0,
+        -117,
+        -105
        ],
        "tot": [
         49.5,
-        -112,
-        -109
+        -113,
+        -108
        ]
       },
       "ballybet": {
        "ml": [
-        -115,
-        -106
+        -110,
+        -110
        ],
        "sp": [
-        -1.0,
-        -109,
-        -112
+        1.0,
+        -117,
+        -105
        ],
        "tot": [
         49.5,
-        -112,
-        -109
+        -113,
+        -108
        ]
       },
       "courtside": {
@@ -20734,9 +20731,9 @@
       }
      },
      "commence_time": "2026-12-13T18:00:00Z",
-     "blend_home_prob": 0.4946,
-     "home_ev_at_best": -0.0475,
-     "away_ev_at_best": 0.021
+     "blend_home_prob": 0.4916,
+     "home_ev_at_best": -0.0533,
+     "away_ev_at_best": 0.0271
     }
    },
    "top_factors": [
@@ -20767,8 +20764,8 @@
     "team": "KC",
     "price": 102,
     "book": "FanDuel",
-    "predicted_clv": 0.0009,
-    "grade": "C",
+    "predicted_clv": 0.0083,
+    "grade": "B",
     "grading_version": 2
    },
    "grade_v2_sides": {
@@ -20777,8 +20774,8 @@
      "team": "KC",
      "price": 102,
      "book": "FanDuel",
-     "predicted_clv": 0.0009,
-     "grade": "C",
+     "predicted_clv": 0.0083,
+     "grade": "B",
      "grading_version": 2
     }
    },
@@ -20904,7 +20901,7 @@
     "ev_sharp": 0.0017,
     "sharp_total": 48.82,
     "consensus_total": 48.98,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "lean",
     "reasons": [
      "only bets at the Tue 7:10am AZ run, 96 h-7 days before kickoff"
@@ -20920,27 +20917,27 @@
     "only weeks 2-8"
    ],
    "tuesday_move_check": [
-    "predicted move 0.29 pts (needs 0.743)",
+    "predicted move 0.42 pts (needs 0.743)",
     "starting QB uncertain or changed",
     "kickoff not 3.5-7 days away",
     "only bets at the Tuesday 7:10am AZ run"
    ],
    "tuesday_move": {
-    "predicted_move_pts": -0.29,
+    "predicted_move_pts": -0.42,
     "side": "home",
     "team": "CIN",
-    "tuesday_point": 0.0
+    "tuesday_point": 1.0
    },
    "aplus_ml": {
     "side": "away",
     "team": "KC",
     "price": 102,
     "book": "FanDuel",
-    "grade": "C",
-    "predicted_clv": 0.0009,
+    "grade": "B",
+    "predicted_clv": 0.0083,
     "verdict": "pass",
     "reasons": [
-     "grade C (needs A+)",
+     "grade B (needs A+)",
      "more than 7 days before kickoff (research window)"
     ]
    },
@@ -20950,8 +20947,8 @@
     "point": 1.5,
     "price": -110,
     "book": "FanDuel",
-    "ev": 0.0022,
-    "p_cover": 0.525,
+    "ev": 0.0237,
+    "p_cover": 0.5362,
     "p_push": 0.0,
     "grade": "B",
     "score": 1,
@@ -20959,7 +20956,7 @@
      "+1 line moved our way"
     ],
     "grading_version": 1,
-    "expected_home_margin": 0.18,
+    "expected_home_margin": -0.19,
     "verdict": "pass",
     "reasons": [
      "grade B (needs A+)",
@@ -20968,12 +20965,12 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
-      "quoted_cents": 50.0,
-      "all_in_cents": 51.75,
-      "price": -107,
+      "quoted_cents": 51.0,
+      "all_in_cents": 52.73,
+      "price": -112,
       "ev": null
      },
      "away": {
@@ -20985,9 +20982,9 @@
     },
     "robinhood": {
      "home": {
-      "quoted_cents": 50.0,
-      "all_in_cents": 52.0,
-      "price": -108,
+      "quoted_cents": 51.0,
+      "all_in_cents": 52.98,
+      "price": -113,
       "ev": null
      },
      "away": {
@@ -21069,8 +21066,8 @@
         "book": "DraftKings",
         "key": "draftkings",
         "point": 42.5,
-        "over_price": -120,
-        "under_price": 100
+        "over_price": -119,
+        "under_price": -101
        },
        {
         "book": "FanDuel",
@@ -21085,8 +21082,8 @@
         "draftkings",
         "DraftKings",
         42.5,
-        -120,
-        100
+        -119,
+        -101
        ],
        [
         "betus",
@@ -21134,8 +21131,8 @@
         "betwhale",
         "Betwhale",
         42.5,
-        -125,
-        -103
+        -123,
+        -105
        ],
        [
         "betrivers",
@@ -21162,8 +21159,8 @@
         "courtside",
         "Courtside",
         42.5,
-        -118,
-        102
+        -117,
+        101
        ],
        [
         "fliff",
@@ -21225,9 +21222,9 @@
       {
        "book": "DraftKings",
        "home_point": -3.0,
-       "home_price": -115,
+       "home_price": -120,
        "away_point": 3.0,
-       "away_price": -104
+       "away_price": 100
       },
       {
        "book": "FanDuel",
@@ -21241,17 +21238,17 @@
       "draftkings": {
        "ml": [
         -166,
-        140
+        139
        ],
        "sp": [
         -3.0,
-        -115,
-        -104
+        -120,
+        100
        ],
        "tot": [
         42.5,
-        -120,
-        100
+        -119,
+        -101
        ]
       },
       "betus": {
@@ -21270,12 +21267,12 @@
       "williamhill_us": {
        "ml": [
         -170,
-        143
+        144
        ],
        "sp": [
         -4.5,
-        -107,
-        -113
+        -103,
+        -117
        ],
        "tot": [
         43.5,
@@ -21301,8 +21298,8 @@
       },
       "rebet": {
        "ml": [
-        -175,
-        142
+        -179,
+        145
        ],
        "sp": null,
        "tot": [
@@ -21344,13 +21341,13 @@
        ],
        "sp": [
         -3.0,
-        -119,
-        -109
+        -125,
+        -103
        ],
        "tot": [
         42.5,
-        -125,
-        -103
+        -123,
+        -105
        ]
       },
       "betrivers": {
@@ -21404,17 +21401,17 @@
       "courtside": {
        "ml": [
         -163,
-        143
+        142
        ],
        "sp": [
         -3.0,
-        -113,
-        -102
+        -118,
+        102
        ],
        "tot": [
         42.5,
-        -118,
-        102
+        -117,
+        101
        ]
       },
       "fliff": {
@@ -21468,8 +21465,8 @@
     "team": "LV",
     "price": -166,
     "book": "DraftKings",
-    "predicted_clv": 0.0048,
-    "grade": "C",
+    "predicted_clv": 0.0068,
+    "grade": "B",
     "grading_version": 2
    },
    "grade_v2_sides": {
@@ -21478,8 +21475,8 @@
      "team": "LV",
      "price": -166,
      "book": "DraftKings",
-     "predicted_clv": 0.0048,
-     "grade": "C",
+     "predicted_clv": 0.0068,
+     "grade": "B",
      "grading_version": 2
     }
    },
@@ -21588,7 +21585,7 @@
     "ev_sharp": -0.1042,
     "sharp_total": 44.74,
     "consensus_total": 43.55,
-    "hours_before": 188.0,
+    "hours_before": 187.5,
     "verdict": "pass",
     "reasons": [
      "best under only -10.4% vs the sharp fair total (need +0%)",
@@ -21621,23 +21618,23 @@
     "team": "LV",
     "price": -166,
     "book": "DraftKings",
-    "grade": "C",
-    "predicted_clv": 0.0048,
+    "grade": "B",
+    "predicted_clv": 0.0068,
     "verdict": "pass",
     "reasons": [
-     "grade C (needs A+)",
+     "grade B (needs A+)",
      "more than 7 days before kickoff (research window)"
     ]
    },
    "aplus_spread": {
     "side": "away",
     "team": "LAC",
-    "point": 3.5,
-    "price": -120,
-    "book": "FanDuel",
-    "ev": -0.0308,
-    "p_cover": 0.5287,
-    "p_push": 0.0,
+    "point": 3.0,
+    "price": 100,
+    "book": "DraftKings",
+    "ev": -0.0155,
+    "p_cover": 0.4558,
+    "p_push": 0.0729,
     "grade": "C+",
     "score": 0,
     "why": [
@@ -21654,7 +21651,7 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "best": {}
    },
    "heads_up": [],
@@ -22381,7 +22378,7 @@
     "ev_sharp": -0.0413,
     "sharp_total": 45.42,
     "consensus_total": 45.18,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "pass",
     "reasons": [
      "best under only -4.1% vs the sharp fair total (need +0%)",
@@ -22435,7 +22432,7 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 73.0,
@@ -22656,7 +22653,7 @@
       ]
      },
      "books": 12,
-     "consensus_home_prob": 0.7373,
+     "consensus_home_prob": 0.7364,
      "sharp_home_prob": null,
      "sharp_books": 0,
      "pinnacle_home_prob": null,
@@ -22681,7 +22678,7 @@
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
-      "price": 285,
+      "price": 270,
       "book": "Kalshi"
      },
      "consensus_home_margin": 7.0,
@@ -22909,9 +22906,9 @@
       }
      },
      "commence_time": "2026-12-13T21:25:00Z",
-     "blend_home_prob": 0.7595,
-     "home_ev_at_best": -0.0104,
-     "away_ev_at_best": -0.1197
+     "blend_home_prob": 0.759,
+     "home_ev_at_best": -0.011,
+     "away_ev_at_best": -0.1179
     }
    },
    "top_factors": [
@@ -22942,7 +22939,7 @@
     "team": "NYG",
     "price": 266,
     "book": "DraftKings",
-    "predicted_clv": -0.017,
+    "predicted_clv": -0.0165,
     "grade": "C",
     "grading_version": 2
    },
@@ -22952,7 +22949,7 @@
      "team": "NYG",
      "price": 266,
      "book": "DraftKings",
-     "predicted_clv": -0.017,
+     "predicted_clv": -0.0165,
      "grade": "C",
      "grading_version": 2
     }
@@ -23075,7 +23072,7 @@
     "ev_sharp": 0.0331,
     "sharp_total": 40.99,
     "consensus_total": 41.86,
-    "hours_before": 188.3,
+    "hours_before": 187.9,
     "verdict": "lean",
     "reasons": [
      "only bets at the Tue 7:10am AZ run, 96 h-7 days before kickoff"
@@ -23107,7 +23104,7 @@
     "price": 266,
     "book": "DraftKings",
     "grade": "C",
-    "predicted_clv": -0.017,
+    "predicted_clv": -0.0165,
     "verdict": "pass",
     "reasons": [
      "grade C (needs A+)",
@@ -23138,12 +23135,12 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "away": {
-      "quoted_cents": 26.0,
-      "all_in_cents": 27.32,
-      "price": 266,
+      "quoted_cents": 27.0,
+      "all_in_cents": 28.41,
+      "price": 252,
       "ev": null
      },
      "home": {
@@ -23155,9 +23152,9 @@
     },
     "robinhood": {
      "away": {
-      "quoted_cents": 26.0,
-      "all_in_cents": 27.97,
-      "price": 257,
+      "quoted_cents": 27.0,
+      "all_in_cents": 29.03,
+      "price": 245,
       "ev": null
      },
      "home": {
@@ -23350,13 +23347,13 @@
         "novig",
         "Novig",
         44.5,
-        -160,
+        -163,
         -144
        ]
       ]
      },
      "books": 12,
-     "consensus_home_prob": 0.5531,
+     "consensus_home_prob": 0.5519,
      "sharp_home_prob": null,
      "sharp_books": 0,
      "pinnacle_home_prob": null,
@@ -23381,7 +23378,7 @@
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
-      "price": 122,
+      "price": 117,
       "book": "Kalshi"
      },
      "consensus_home_margin": 2.0,
@@ -23609,9 +23606,9 @@
       }
      },
      "commence_time": "2026-12-13T18:00:00Z",
-     "blend_home_prob": 0.4948,
-     "home_ev_at_best": -0.1187,
-     "away_ev_at_best": 0.1014
+     "blend_home_prob": 0.4941,
+     "home_ev_at_best": -0.1199,
+     "away_ev_at_best": 0.1029
     }
    },
    "top_factors": [
@@ -23758,7 +23755,7 @@
     "ev_sharp": -0.0513,
     "sharp_total": 44.74,
     "consensus_total": 44.37,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "pass",
     "reasons": [
      "best under only -5.1% vs the sharp fair total (need +0%)",
@@ -23812,7 +23809,7 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 57.1,
@@ -23821,9 +23818,9 @@
       "ev": null
      },
      "away": {
-      "quoted_cents": 45.0,
-      "all_in_cents": 46.78,
-      "price": 114,
+      "quoted_cents": 46.1,
+      "all_in_cents": 47.82,
+      "price": 109,
       "ev": null
      }
     },
@@ -23835,9 +23832,9 @@
       "ev": null
      },
      "away": {
-      "quoted_cents": 45.0,
-      "all_in_cents": 47.05,
-      "price": 113,
+      "quoted_cents": 46.1,
+      "all_in_cents": 48.08,
+      "price": 108,
       "ev": null
      }
     },
@@ -24432,7 +24429,7 @@
     "ev_sharp": -0.0303,
     "sharp_total": 55.77,
     "consensus_total": 55.79,
-    "hours_before": 184.9,
+    "hours_before": 184.5,
     "verdict": "pass",
     "reasons": [
      "best under only -3.0% vs the sharp fair total (need +0%)",
@@ -24496,7 +24493,7 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 86.0,
@@ -24700,9 +24697,9 @@
        [
         "novig",
         "Novig",
-        50.5,
-        -100000,
-        -99900
+        42.5,
+        -125,
+        -130
        ]
       ]
      },
@@ -24728,7 +24725,7 @@
      "pin_sharp_home_prob_shin": null,
      "pinnacle_home_prob_shin": null,
      "best_exchange_home_ml": {
-      "price": -285,
+      "price": -270,
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
@@ -25110,7 +25107,7 @@
     "ev_sharp": -0.0271,
     "sharp_total": 42.27,
     "consensus_total": 42.46,
-    "hours_before": 216.2,
+    "hours_before": 215.7,
     "verdict": "pass",
     "reasons": [
      "best under only -2.7% vs the sharp fair total (need +0%)",
@@ -25175,12 +25172,12 @@
    },
    "aplus_totals": null,
    "exchanges": {
-    "checked_at": "2026-12-06T01:04+00:00",
+    "checked_at": "2026-12-06T01:32+00:00",
     "kalshi": {
      "home": {
-      "quoted_cents": 74.0,
-      "all_in_cents": 75.37,
-      "price": -306,
+      "quoted_cents": 73.0,
+      "all_in_cents": 74.35,
+      "price": -290,
       "ev": null
      },
      "away": {
@@ -25192,9 +25189,9 @@
     },
     "robinhood": {
      "home": {
-      "quoted_cents": 74.0,
-      "all_in_cents": 76.03,
-      "price": -317,
+      "quoted_cents": 73.0,
+      "all_in_cents": 74.97,
+      "price": -300,
       "ev": null
      },
      "away": {
@@ -34399,7 +34396,7 @@
    "passed": false,
    "min_bets": 150
   },
-  "api_calls": 1
+  "api_calls": 0
  },
  "props_news_bets": {
   "track": "props_news",
@@ -38825,70 +38822,6 @@
     "player": "Deshaun Watson",
     "team": "CLE",
     "signal": "out",
-    "game_id": "2026_13_CIN_CLE",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2026-12-05T22:43+00:00"
-   },
-   {
-    "player": "Deshaun Watson",
-    "team": "CLE",
-    "signal": "out",
-    "game_id": "2026_14_ATL_CLE",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2026-12-05T22:43+00:00"
-   },
-   {
-    "player": "Tyler Shough",
-    "team": "NO",
-    "signal": "out",
-    "game_id": "2026_13_GB_NO",
-    "reason": "certainty 0.75 < 0.9",
-    "seen_at": "2026-12-05T22:43+00:00"
-   },
-   {
-    "player": "Tyler Shough",
-    "team": "NO",
-    "signal": "out",
-    "game_id": "2026_14_NO_CAR",
-    "reason": "certainty 0.75 < 0.9",
-    "seen_at": "2026-12-05T22:43+00:00"
-   },
-   {
-    "player": "Brock Purdy",
-    "team": "SF",
-    "signal": "expected_to_play",
-    "game_id": "2026_13_SF_NYG",
-    "reason": "certainty 0.8 < 0.9",
-    "seen_at": "2026-12-05T22:43+00:00"
-   },
-   {
-    "player": "Brock Purdy",
-    "team": "SF",
-    "signal": "expected_to_play",
-    "game_id": "2026_14_LA_SF",
-    "reason": "certainty 0.8 < 0.9",
-    "seen_at": "2026-12-05T22:43+00:00"
-   },
-   {
-    "player": "Kedon Slovis",
-    "team": "ARI",
-    "signal": "will_start",
-    "game_id": "2026_13_PHI_ARI",
-    "reason": "starter cleared but was not listed on the injury report",
-    "seen_at": "2026-12-05T22:43+00:00"
-   },
-   {
-    "player": "Deshaun Watson",
-    "team": "CLE",
-    "signal": "out",
-    "game_id": "2026_13_CIN_CLE",
-    "reason": "certainty 0.75 < 0.9",
-    "seen_at": "2026-12-05T22:58+00:00"
-   },
-   {
-    "player": "Deshaun Watson",
-    "team": "CLE",
-    "signal": "out",
     "game_id": "2026_14_ATL_CLE",
     "reason": "certainty 0.75 < 0.9",
     "seen_at": "2026-12-05T22:58+00:00"
@@ -39115,6 +39048,38 @@
     "signal": "expected_to_play",
     "game_id": "2026_13_LAC_TB",
     "reason": "certainty 0.85 < 0.9",
+    "seen_at": "2026-12-06T01:02+00:00"
+   },
+   {
+    "player": "Justin Herbert",
+    "team": "LAC",
+    "signal": "expected_to_play",
+    "game_id": "2026_14_LAC_LV",
+    "reason": "certainty 0.85 < 0.9",
+    "seen_at": "2026-12-06T01:02+00:00"
+   },
+   {
+    "player": "Brock Purdy",
+    "team": "SF",
+    "signal": "will_start",
+    "game_id": "2026_13_SF_NYG",
+    "reason": "starter cleared but was not listed on the injury report",
+    "seen_at": "2026-12-06T01:02+00:00"
+   },
+   {
+    "player": "Brock Purdy",
+    "team": "SF",
+    "signal": "will_start",
+    "game_id": "2026_14_LA_SF",
+    "reason": "starter cleared but was not listed on the injury report",
+    "seen_at": "2026-12-06T01:02+00:00"
+   },
+   {
+    "player": "Justin Herbert",
+    "team": "LAC",
+    "signal": "expected_to_play",
+    "game_id": "2026_13_LAC_TB",
+    "reason": "certainty 0.85 < 0.9",
     "seen_at": "2026-12-06T01:04+00:00"
    },
    {
@@ -39140,6 +39105,38 @@
     "game_id": "2026_14_LA_SF",
     "reason": "starter cleared but was not listed on the injury report",
     "seen_at": "2026-12-06T01:04+00:00"
+   },
+   {
+    "player": "Brock Purdy",
+    "team": "SF",
+    "signal": "will_start",
+    "game_id": "2026_13_SF_NYG",
+    "reason": "starter cleared but was not listed on the injury report",
+    "seen_at": "2026-12-06T01:31+00:00"
+   },
+   {
+    "player": "Brock Purdy",
+    "team": "SF",
+    "signal": "will_start",
+    "game_id": "2026_14_LA_SF",
+    "reason": "starter cleared but was not listed on the injury report",
+    "seen_at": "2026-12-06T01:31+00:00"
+   },
+   {
+    "player": "Brock Purdy",
+    "team": "SF",
+    "signal": "will_start",
+    "game_id": "2026_13_SF_NYG",
+    "reason": "source accuracy below the bar",
+    "seen_at": "2026-12-06T01:31+00:00"
+   },
+   {
+    "player": "Brock Purdy",
+    "team": "SF",
+    "signal": "will_start",
+    "game_id": "2026_14_LA_SF",
+    "reason": "source accuracy below the bar",
+    "seen_at": "2026-12-06T01:31+00:00"
    }
   ],
   "open": [
@@ -42964,7 +42961,7 @@
    "min_precision": 0.95
   }
  },
- "odds_checked_at": "2026-12-06T01:04+00:00",
+ "odds_checked_at": "2026-12-06T01:32+00:00",
  "futures_shop_bets": {
   "track": "futures_shop",
   "mode": "shadow",
@@ -43076,13 +43073,6 @@
     "book": "BetMGM",
     "ev": 0.4082
    },
-   "Arizona Cardinals": {
-    "fair": 0.0006,
-    "n_books": 7,
-    "price": 200000,
-    "book": "BetMGM",
-    "ev": 0.1901
-   },
    "New York Jets": {
     "fair": 0.0006,
     "n_books": 7,
@@ -43097,12 +43087,12 @@
     "book": "BetMGM",
     "ev": 0.1901
    },
-   "Indianapolis Colts": {
+   "Arizona Cardinals": {
     "fair": 0.0006,
     "n_books": 7,
     "price": 200000,
     "book": "BetMGM",
-    "ev": 0.1883
+    "ev": 0.1901
    },
    "Miami Dolphins": {
     "fair": 0.0006,
@@ -43112,6 +43102,13 @@
     "ev": 0.1883
    },
    "Tennessee Titans": {
+    "fair": 0.0006,
+    "n_books": 7,
+    "price": 200000,
+    "book": "BetMGM",
+    "ev": 0.1883
+   },
+   "Indianapolis Colts": {
     "fair": 0.0006,
     "n_books": 7,
     "price": 200000,
@@ -43176,7 +43173,7 @@
   "new": [],
   "active": [
    {
-    "id": "kmk:KXNFLGAME-26DEC07DALSEA-SEA:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC07DALSEA-SEA:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43192,12 +43189,12 @@
     "bid_cents": 70,
     "yes_bid": 73.0,
     "yes_ask": 74.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC07DALSEA-DAL:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC07DALSEA-DAL:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43213,12 +43210,12 @@
     "bid_cents": 23,
     "yes_bid": 26.0,
     "yes_ask": 27.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06HOUPIT-PIT:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06HOUPIT-PIT:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43234,12 +43231,12 @@
     "bid_cents": 42,
     "yes_bid": 45.0,
     "yes_ask": 46.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06HOUPIT-HOU:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06HOUPIT-HOU:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43255,12 +43252,12 @@
     "bid_cents": 51,
     "yes_bid": 54.0,
     "yes_ask": 55.00000000000001,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06BUFNE-NE:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06BUFNE-NE:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43276,12 +43273,12 @@
     "bid_cents": 16,
     "yes_bid": 20.0,
     "yes_ask": 21.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06BUFNE-BUF:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06BUFNE-BUF:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43297,12 +43294,12 @@
     "bid_cents": 77,
     "yes_bid": 79.0,
     "yes_ask": 80.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06CARMIN-MIN:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06CARMIN-MIN:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43318,12 +43315,12 @@
     "bid_cents": 71,
     "yes_bid": 73.0,
     "yes_ask": 74.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06CARMIN-CAR:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06CARMIN-CAR:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43339,12 +43336,12 @@
     "bid_cents": 22,
     "yes_bid": 26.0,
     "yes_ask": 27.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06PHIARI-PHI:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06PHIARI-PHI:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43360,12 +43357,12 @@
     "bid_cents": 61,
     "yes_bid": 65.0,
     "yes_ask": 66.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06PHIARI-ARI:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06PHIARI-ARI:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43381,12 +43378,12 @@
     "bid_cents": 32,
     "yes_bid": 34.0,
     "yes_ask": 35.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06LACTB-TB:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06LACTB-TB:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43402,12 +43399,12 @@
     "bid_cents": 68,
     "yes_bid": 71.0,
     "yes_ask": 72.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06LACTB-LAC:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06LACTB-LAC:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43423,12 +43420,12 @@
     "bid_cents": 25,
     "yes_bid": 28.000000000000004,
     "yes_ask": 28.999999999999996,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06SFNYG-SF:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06SFNYG-SF:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43444,12 +43441,12 @@
     "bid_cents": 72,
     "yes_bid": 75.0,
     "yes_ask": 76.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06SFNYG-NYG:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06SFNYG-NYG:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43465,12 +43462,12 @@
     "bid_cents": 21,
     "yes_bid": 23.0,
     "yes_ask": 24.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06CINCLE-CLE:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06CINCLE-CLE:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43486,12 +43483,12 @@
     "bid_cents": 21,
     "yes_bid": 24.0,
     "yes_ask": 25.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06CINCLE-CIN:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06CINCLE-CIN:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43507,12 +43504,12 @@
     "bid_cents": 72,
     "yes_bid": 75.0,
     "yes_ask": 76.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06DETATL-DET:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06DETATL-DET:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43528,12 +43525,12 @@
     "bid_cents": 69,
     "yes_bid": 74.0,
     "yes_ask": 75.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06DETATL-ATL:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06DETATL-ATL:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43549,12 +43546,12 @@
     "bid_cents": 24,
     "yes_bid": 25.0,
     "yes_ask": 26.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06WASTEN-WAS:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06WASTEN-WAS:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43570,12 +43567,12 @@
     "bid_cents": 62,
     "yes_bid": 65.0,
     "yes_ask": 66.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06WASTEN-TEN:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06WASTEN-TEN:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43591,12 +43588,12 @@
     "bid_cents": 31,
     "yes_bid": 34.0,
     "yes_ask": 35.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06GBNO-NO:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06GBNO-NO:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43612,12 +43609,12 @@
     "bid_cents": 25,
     "yes_bid": 27.0,
     "yes_ask": 28.000000000000004,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06GBNO-GB:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06GBNO-GB:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43633,12 +43630,12 @@
     "bid_cents": 68,
     "yes_bid": 72.0,
     "yes_ask": 73.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06JACCHI-JAC:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06JACCHI-JAC:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43654,12 +43651,12 @@
     "bid_cents": 35,
     "yes_bid": 39.0,
     "yes_ask": 40.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-26DEC06JACCHI-CHI:20261206T0130",
+    "id": "kmk:KXNFLGAME-26DEC06JACCHI-CHI:20261206T0157",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -43675,8 +43672,8 @@
     "bid_cents": 58,
     "yes_bid": 60.0,
     "yes_ask": 61.0,
-    "posted_at": "2026-12-06T01:30+00:00",
-    "expires_at": "2026-12-06T02:45+00:00",
+    "posted_at": "2026-12-06T01:57+00:00",
+    "expires_at": "2026-12-06T03:12+00:00",
     "status": "active"
    }
   ],
