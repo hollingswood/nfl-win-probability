@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-06T20:26+00:00",
- "signals": 23050,
- "units": 5327,
+ "generated_at": "2026-12-06T23:32+00:00",
+ "signals": 23150,
+ "units": 5345,
  "skipped": {
   "team_unclear": 507,
   "no_game": 566,
-  "not_game_week": 1628
+  "not_game_week": 1699
  },
  "roster_check": {
-  "match": 21697,
-  "team_mismatch": 810,
-  "not_found": 540,
+  "match": 21793,
+  "team_mismatch": 813,
+  "not_found": 541,
   "ambiguous": 3
  },
- "graded": 2420,
- "pending": 252,
+ "graded": 2476,
+ "pending": 207,
  "overall": {
-  "n": 2420,
-  "correct": 1991,
-  "pct": 82.3
+  "n": 2476,
+  "correct": 2031,
+  "pct": 82.0
  },
  "by_signal": {
   "benched": {
@@ -32,24 +32,24 @@
    "pct": 88.1
   },
   "expected_to_play": {
-   "n": 645,
-   "correct": 504,
-   "pct": 78.1
+   "n": 670,
+   "correct": 525,
+   "pct": 78.4
   },
   "injured_reserve": {
-   "n": 298,
-   "correct": 248,
-   "pct": 83.2
+   "n": 304,
+   "correct": 249,
+   "pct": 81.9
   },
   "out": {
-   "n": 852,
-   "correct": 771,
-   "pct": 90.5
+   "n": 859,
+   "correct": 774,
+   "pct": 90.1
   },
   "returning": {
-   "n": 378,
-   "correct": 279,
-   "pct": 73.8
+   "n": 386,
+   "correct": 287,
+   "pct": 74.4
   },
   "suspended": {
    "n": 9,
@@ -57,40 +57,369 @@
    "pct": 55.6
   },
   "will_start": {
-   "n": 182,
-   "correct": 139,
-   "pct": 76.4
+   "n": 192,
+   "correct": 146,
+   "pct": 76.0
   }
  },
  "qb": {
-  "n": 269,
-  "correct": 177,
-  "pct": 65.8,
-  "pending": 48
+  "n": 296,
+  "correct": 195,
+  "pct": 65.9,
+  "pending": 25
  },
  "rule_population": {
-  "n": 217,
-  "correct": 157,
-  "pct": 72.4,
-  "pending": 43
+  "n": 240,
+  "correct": 174,
+  "pct": 72.5,
+  "pending": 22
  },
  "official_report_agreement": {
-  "n": 2094,
-  "agree": 1535,
-  "pct": 73.3
+  "n": 2144,
+  "agree": 1578,
+  "pct": 73.6
  },
  "lead_vs_report_hours": {
-  "n": 2672,
-  "median": 21.6,
-  "share_before_report": 63.1
+  "n": 2683,
+  "median": 21.8,
+  "share_before_report": 63.3
  },
  "qb_line_move_6h": {
-  "n": 480,
-  "avg_abs_after": 0.54,
+  "n": 481,
+  "avg_abs_after": 0.59,
   "avg_abs_before": 0.37,
   "avg_after_negative_signals": -0.29
  },
  "rows": [
+  {
+   "seen_at": "2026-12-06T22:56+00:00",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 0.5,
+   "lead_vs_report_h": 118.1,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T22:56+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jayden Daniels leaves Commanders' loss to Titans with ankle injury - Yahoo Sports",
+     "quote": "leaves Commanders' loss to Titans with ankle injury",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZzZHY0lkZlYyOXFvTWpJeVRUM05VVGFwV0VtZzEtWUFoZ3hCMkk1R0JuNHNBU0duVkVPLTRLVDF1LXZQSWx4ZmhPQ2ozNG5yWWRqQXBKOE4zYldQc192UTBZRHhaYWlUbW41UmlxWUUwTmpYSzNyaGFDWDV3R1puM1BPMmYxZHU5eVNJemV0N3QzQUYxUUpGY3JGWk9kZkZXdE1xTG5kb1ZMRnhMTTRWbWxBVFVBWTFhX09CaXduOWJVYU9sbDZFUnFvYw?oc=5",
+     "player": "Jayden Daniels",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T22:56+00:00",
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 118.1,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T22:56+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "Falcons QB Michael Penix Jr. exits after suffering left shoulder injury vs. Lions - NFL.com",
+     "quote": "exits after suffering left shoulder injury vs. Lions",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUt1NDVxUnUwZmJxR21IRGJzbWt6eVkyN3JwcnlRUUxqUTZLWWxEZE9NNEJoYVJqQ2IyY19GV2RSN1A1QXl3MGJGZlNjNHlPUzd3OUk3cUhVd1U5Mmcwc2l1aXlKbm9vYzVKN0lxUWZ4amdVN2tiVjR4SmRNQXVXMVR3TjVFYWFGYTQ1d3hLZzBDSV94Y1p5Tg?oc=5",
+     "player": "Michael Penix Jr.",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T22:56+00:00",
+   "player": "Drake London",
+   "team": "ATL",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 0.5,
+   "lead_vs_report_h": 118.1,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T22:56+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Drake London Injury: Latest Update on Falcons WR After Exiting Lions Game - Yahoo Sports",
+     "quote": "Exiting Lions Game",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNjBaN1h3SmsyRWkwbUkxeDBheUNpZ3VramZ5WGExeU1icUk2REtId0dJNEc4NkNWMVktVnQ4M012ZmJONXJSVGxiZEhxVlhELXJ3cnNaeHFpYS1nREZsX2ltd1VNNW14V3l1akwwU1pfTlZGeVh6cjVUS0hod210QUozV0ZRTzBLSFpjWjVvTEI?oc=5",
+     "player": "Drake London",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T22:23+00:00",
+   "player": "Jeremiah Trotter Jr.",
+   "team": "PHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_IND_PHI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 118.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Jeremiah Trotter Jr. ruled out of Eagles-Cardinals due to concussion",
+     "quote": "ruled out of Eagles-Cardinals due to concussion",
+     "link": "https://sports.yahoo.com/nfl/articles/jeremiah-trotter-jr-ruled-eagles-220154706.html",
+     "player": "Jeremiah Trotter Jr.",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T21:45+00:00",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_TEN_DET",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 119.2,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T21:45+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Bay Area",
+     "title": "Detroit Lions running back Jahmyr Gibbs carted off field with injury - NBC Bay Area",
+     "quote": "carted off field with injury",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDRWblZOTW1ZZ0I1a2hLX3NnRGVha1dtcGZITVVEd1JETVppakFrcnI2V3pPSDQ1SW1ITFB5LUpqSzE1WktPWFB4Vk9aQmJtMUVadWxwVDV6TnhpbDNLMnB0c01pU2FRMTdxWE9zMHd0VkNmOUR3dl9idEpFUks0X2JYTlpHaHVYN0R4RFIxak1yX3FWbW80eNIBoAFBVV95cUxQb3VlS2RJSjc4cE1GejRWaHg4NVdzVkdoVHZsMk9iZnA0Z3lwTDU2U0QzQjRHUTdrbVIzczRYUk9aWU4wT1lla3o1WHNFRzlKemI0WjFaQkh4Y2Z1YkNObDNOU0Q0ZVdMdjZwaDluUEFuNDFLbUV1dEdWVlJHdXdCQ1ZQVWE0Y1BMMEdHcVl6MXpvQkthdko2RjN0ZGh4UEt0?oc=5",
+     "player": "Jahmyr Gibbs",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-06T22:56+00:00",
+     "source": "google_injury",
+     "outlet": "NBC 6 South Florida",
+     "title": "Detroit Lions running back Jahmyr Gibbs carted off field with injury - NBC 6 South Florida",
+     "quote": "carted off field with injury",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVHcwaFp3dGlQSEVEby1qeDRTNWppWGtWeVA0V1J4cHp3a1VHOVVoTHM2WTItMGMta2ZZcjJRc0FRQjRZbFc5LXVzY3RXOVNNYmlmY2dzMk5NWHVjbmZaUkJsV0FLRnlMakZScXFaWVpYNzNJREl3c29sUzF1SnFUb2Vsb2ZzR2dmb2FISGJYa2RxRnlJZGfSAZ4BQVVfeXFMTmNaYV9VSkx3VF91cVBTYWJ5VzlKUHpZZVBZdW9iTXhVNHlIWm9GeE9TcnZ0MzhIWWJTRzZJMTF1SkVWWFg1cWFYcDVrZGRTaVZiWFNjSTI3S0tiNTVJbWlYMDFQcDJ5Mm92X200T3FKam9oZGdBUHRpSDJXdTI4MU1aQVhoM0pEZlZRNEZ2TzdTYThHZFZjRHhockNTWWc?oc=5",
+     "player": "Jahmyr Gibbs",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T21:45+00:00",
+   "player": "Brock Purdy",
+   "team": "SF",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 119.2,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T21:45+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "49ers QB Brock Purdy will start against Giants after flying to New Jersey - Yahoo Sports",
+     "quote": "49ers QB Brock Purdy will start against Giants",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY1F1ekhxVkZOSU9fT2V3UDYwRVlpcVFPWmRxUkRFeGc2U3ZqTlZlUE1Va1RVa3dSRm5jeGJmYURXWmd2TU05QWFCYmNZQjdxMGVXTkV2eWR2RXVOaGdNeTFLN3dJUVI1Zmo1TTg5Skt2NlIzMnFmYnVuMkRlbVBORFhVb1VJZw?oc=5",
+     "player": "Brock Purdy",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T21:45+00:00",
+   "player": "Justin Herbert",
+   "team": "LAC",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_14_LAC_LV",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 119.2,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T21:45+00:00",
+     "source": "google_qb",
+     "outlet": "AOL.com",
+     "title": "\u2018Take the Day Off,\u2019 \u2018Shut Him Down for the Season\u2019 \u2014 NFL Fans React As Chargers QB Justin Herbert Clears Concussion Protocol for Week 13 - AOL.com",
+     "quote": "Chargers QB Justin Herbert Clears Concussion Protocol for Week 13",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hWlpGZFNEOUpmTDNDd3FvVFZRYUlNSy1fR19ZRFA4Z2N6Uy11anFyYmVQOU5jVlM2VjlWWUxoN3dQR05CNU4zenp0X2Z0ZTRtT1BjVUNvNDBQdGd1cEcyTTd5OGQxdGx2QU9nWE9oaWZnQmM?oc=5",
+     "player": "Justin Herbert",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-06T22:00+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Justin Herbert is Cleared, Additional Roster Shakeup Ahead of Chargers vs. Bucs - Yahoo Sports",
+     "quote": "Justin Herbert is Cleared",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1Y2ZWVGY0ZvMkJHN3JBc0ZoZlRWUnBxM0hSbVV5TUJMSnowVExRbmpiclpub1haenduSmh0VmlCSHBxM1BCbmhFMGp3eDBDRUFOcHZLSGp4SVl4LXRNb2xyZ3FjZkd0U0lWV1Q4ZVYyNWpKUUd3d0VSdTh2NXFUclcwdFg3bVhtbURudVJHVzNtc3BZSEVsbw?oc=5",
+     "player": "Justin Herbert",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-06T22:56+00:00",
+     "source": "team_sites_3",
+     "outlet": "Los Angeles Chargers",
+     "title": "Chargers-Buccaneers Week 13 Inactives: Justin Herbert Active Against Tampa Bay - Los Angeles Chargers",
+     "quote": "Justin Herbert Active Against Tampa Bay",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU2I4aDdWSlVsT0ZBRFBuQnUyY0xRNXVOLUFGSjdUV1lsM2Y2NlZJanotVlluTmNnZVJ6MzdhVDNENUZXMlZ2eUtLSThjVE9CUE5rZnJSandTN2xpNVYtVGFGWnFkQzlHalY4RU1FR25fOVhBQk5hcGN6d0Joc3B2a1J6Mi0?oc=5",
+     "player": "Justin Herbert",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T21:23+00:00",
+   "player": "Carson Schwesinger",
+   "team": "CLE",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 119.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T21:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Carson Schwesinger transported to local hospital via ambulance with leg injury",
+     "quote": "transported to a local hospital via ambulance with leg injury",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-schwesinger-transported-to-local-hospital-via-ambulance-with-leg-injury",
+     "player": "Carson Schwesinger",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-06T21:45+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:spencito.bsky.social (CLE)",
+     "title": "Browns HC Todd Monken: Carson Schwesinger had a tibia and fibula fracture and will have surgery tonight.",
+     "quote": "had a tibia and fibula fracture and will have surgery tonight",
+     "link": "https://bsky.app/profile/spencito.bsky.social/post/3n3zs6zv77c2m",
+     "player": "Carson Schwesinger",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T20:48+00:00",
+   "player": "Matt Pryor",
+   "team": "NE",
+   "signal": "will_start",
+   "qb": false,
+   "game_id": "2026_13_BUF_NE",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": -47.8,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T20:48+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:andrewcallahan.bsky.social (NE)",
+     "title": "Matt Pryor is at RG with the #Patriots starters during warmups. Mike Vrabel sounded like he was leaning toward Pryor over Ben Brown on Frida",
+     "quote": "Matt Pryor is at RG with the #Patriots starters during warmups. Mike Vrabel sounded like he was leaning toward Pryor over Ben Brown",
+     "link": "https://bsky.app/profile/andrewcallahan.bsky.social/post/3n3zozsgyte2e",
+     "player": "Matt Pryor",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T20:48+00:00",
+   "player": "CJ West",
+   "team": "SF",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 120.2,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T20:48+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mattmaiocco.bsky.social (SF)",
+     "title": "49ers injury update: DT CJ West has already been ruled out for the game. You could tell by his reaction this was a bad one.",
+     "quote": "DT CJ West has already been ruled out for the game",
+     "link": "https://bsky.app/profile/mattmaiocco.bsky.social/post/3n3zosfzruc2x",
+     "player": "CJ West",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-06T20:48+00:00",
+   "player": "Carson Schwesinger",
+   "team": "CLE",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 120.2,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-06T20:48+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:spencito.bsky.social (CLE)",
+     "title": "Browns LB Carson Schwesinger has already been ruled out with an ankle injury.",
+     "quote": "ruled out with an ankle injury",
+     "link": "https://bsky.app/profile/spencito.bsky.social/post/3n3zoanr3pc2e",
+     "player": "Carson Schwesinger",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-06T22:56+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Carson Schwesinger injury: Browns star linebacker suffers season-ending injury in win over Bengals",
+     "quote": "season-ending injury",
+     "link": "https://www.cbssports.com/nfl/news/carson-schwesinger-injury-browns-season-ending-injury-win-bengals/",
+     "player": "Carson Schwesinger",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-06T20:03+00:00",
    "player": "Jordan Addison",
@@ -111,6 +440,26 @@
      "title": "Jordan Addison and Christian Darrisaw are both active for the Vikings today. They\u2019ll both return from injury; Myles Price is out with his gr",
      "quote": "Jordan Addison and Christian Darrisaw are both active for the Vikings today. They'll both return from injury",
      "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n3zlyeejzu2v",
+     "player": "Jordan Addison",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-06T20:29+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Vikings WR Jordan Addison, LT Christian Darrisaw are active",
+     "quote": "The Vikings will see the return of wide receiver Jordan Addison",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-wr-jordan-addison-lt-christian-darrisaw-are-active",
+     "player": "Jordan Addison",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-06T20:29+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Vikings WR Jordan Addison, LT Christian Darrisaw are active",
+     "quote": "The Vikings will see the return of wide receiver Jordan Addison",
+     "link": "https://sports.yahoo.com/nfl/articles/vikings-wr-jordan-addison-lt-200835930.html",
      "player": "Jordan Addison",
      "signal": "returning"
     }
@@ -136,6 +485,26 @@
      "title": "Jordan Addison and Christian Darrisaw are both active for the Vikings today. They\u2019ll both return from injury; Myles Price is out with his gr",
      "quote": "Jordan Addison and Christian Darrisaw are both active for the Vikings today. They'll both return from injury",
      "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n3zlyeejzu2v",
+     "player": "Christian Darrisaw",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-06T20:29+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Vikings WR Jordan Addison, LT Christian Darrisaw are active",
+     "quote": "The Vikings will see the return of wide receiver Jordan Addison and left tackle Christian Darrisaw",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-wr-jordan-addison-lt-christian-darrisaw-are-active",
+     "player": "Christian Darrisaw",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-06T20:29+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Vikings WR Jordan Addison, LT Christian Darrisaw are active",
+     "quote": "The Vikings will see the return of wide receiver Jordan Addison and left tackle Christian Darrisaw",
+     "link": "https://sports.yahoo.com/nfl/articles/vikings-wr-jordan-addison-lt-200835930.html",
      "player": "Christian Darrisaw",
      "signal": "returning"
     }
@@ -453,7 +822,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -45.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -478,7 +850,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -45.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -503,7 +878,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -44.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -578,7 +956,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -44.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -603,7 +984,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -44.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -628,7 +1012,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -663,7 +1050,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -698,7 +1088,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -733,7 +1126,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -768,7 +1164,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -793,7 +1192,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -818,7 +1220,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -873,7 +1278,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -908,7 +1316,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -933,7 +1344,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -43.7,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -958,7 +1372,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.7,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1028,7 +1445,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": -43.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1073,8 +1493,14 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -43.4,
-   "line_move": null,
-   "verdict": "pending",
+   "line_move": {
+    "after": -23.5,
+    "before": -0.0
+   },
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -1099,7 +1525,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": -43.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1178,7 +1607,10 @@
     "after": -7.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1247,7 +1679,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -1282,7 +1717,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -37.8,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1497,7 +1935,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": -27.8,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1642,7 +2083,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -24.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1677,7 +2121,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -24.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Doubtful",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1722,7 +2169,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -24.8,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1892,7 +2342,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -24.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1917,7 +2370,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -24.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1942,7 +2398,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -24.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2002,7 +2461,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -21.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2047,7 +2509,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -21.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2086,7 +2551,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -2181,7 +2649,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -21.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2361,7 +2832,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": -11.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2465,7 +2939,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -2490,7 +2967,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -7.1,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2515,7 +2995,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": -6.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2540,7 +3023,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -6.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2565,7 +3051,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -6.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2590,7 +3079,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -5.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2615,7 +3107,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -5.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2640,7 +3135,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -5.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2690,7 +3188,10 @@
    "roster": "match",
    "certainty": 0.65,
    "lead_vs_report_h": -4.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2780,7 +3281,10 @@
    "roster": "match",
    "certainty": 0.5,
    "lead_vs_report_h": -4.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3074,7 +3578,10 @@
    "roster": "team_mismatch",
    "certainty": 0.9,
    "lead_vs_report_h": -1.1,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3099,7 +3606,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3194,7 +3704,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3259,7 +3772,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3304,7 +3820,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3329,7 +3848,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -0.4,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Doubtful",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3358,7 +3880,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -3407,7 +3932,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -3502,7 +4030,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3682,7 +4213,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 1.1,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3707,7 +4241,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 1.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3732,7 +4269,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 1.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3757,7 +4297,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 1.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3856,7 +4399,10 @@
     "after": -1.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -3881,7 +4427,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 2.2,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3906,7 +4455,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 2.2,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4046,7 +4598,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 3.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4190,7 +4745,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 3.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4219,7 +4777,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -4314,7 +4875,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 4.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4399,7 +4963,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 4.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4758,7 +5325,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 19.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4973,7 +5543,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 20.1,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5276,7 +5849,10 @@
    "roster": "match",
    "certainty": 0.65,
    "lead_vs_report_h": 23.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5536,7 +6112,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 25.1,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5561,7 +6140,10 @@
    "roster": "team_mismatch",
    "certainty": 0.75,
    "lead_vs_report_h": 25.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5651,7 +6233,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 26.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5701,7 +6286,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 43.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5884,7 +6472,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 45.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -5909,7 +6500,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 47.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6109,7 +6703,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 48.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6138,7 +6735,10 @@
     "after": -0.0,
     "before": 0.5
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6471,7 +7071,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 52.1,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6496,7 +7099,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 52.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6525,7 +7131,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": true,
    "evidence": [
     {
@@ -6554,7 +7163,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -6579,7 +7191,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 65.1,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6604,7 +7219,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 66.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6671,7 +7289,10 @@
     "after": 0.0,
     "before": 0.5
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": "Out",
+   "report_agrees": false,
    "in_rule_population": true,
    "evidence": [
     {
@@ -6845,7 +7466,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 71.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7129,7 +7753,10 @@
     "after": 0.5,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -7228,7 +7855,10 @@
     "after": 0.5,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -7418,7 +8048,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 74.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7443,7 +8076,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 74.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7586,7 +8222,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 87.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7696,7 +8335,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 92.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7841,7 +8483,10 @@
     "after": -0.0,
     "before": 0.5
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -7936,7 +8581,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 92.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7981,7 +8629,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 92.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8130,7 +8781,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 93.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8299,7 +8953,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 95.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8364,7 +9021,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 95.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8475,7 +9135,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 96.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8500,7 +9163,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 96.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8525,7 +9191,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 96.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8564,7 +9233,10 @@
     "after": -0.0,
     "before": 0.5
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8703,7 +9375,10 @@
     "after": 0.0,
     "before": 1.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -8802,7 +9477,10 @@
     "after": -1.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -8857,7 +9535,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 98.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8892,7 +9573,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 98.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8967,7 +9651,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 99.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Doubtful",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9096,7 +9783,10 @@
     "after": 1.5,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -9278,7 +9968,10 @@
     "after": 1.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9303,7 +9996,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 102.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9358,7 +10054,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 104.2,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9462,7 +10161,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 111.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": true,
    "evidence": [
     {
@@ -9507,7 +10209,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 111.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9553,7 +10258,10 @@
    "certainty": 0.85,
    "lead_vs_report_h": 112.0,
    "line_move": null,
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": true,
    "evidence": [
     {
@@ -9649,7 +10357,10 @@
    "certainty": 0.8,
    "lead_vs_report_h": 112.0,
    "line_move": null,
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": true,
    "evidence": [
     {
@@ -9911,7 +10622,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 115.1,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9936,7 +10650,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 115.1,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9961,7 +10678,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 115.1,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9986,7 +10706,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 115.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10046,7 +10769,10 @@
    "roster": "match",
    "certainty": 0.5,
    "lead_vs_report_h": 116.2,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10212,7 +10938,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 117.9,
+   "truth": null,
    "verdict": "pending",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10238,7 +10967,10 @@
    "certainty": 0.9,
    "lead_vs_report_h": 118.2,
    "line_move": null,
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "wrong",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": true,
    "evidence": [
     {
@@ -10324,7 +11056,10 @@
    "certainty": 0.75,
    "lead_vs_report_h": 119.0,
    "line_move": null,
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -10420,7 +11155,10 @@
    "certainty": 0.95,
    "lead_vs_report_h": 119.6,
    "line_move": null,
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -10455,7 +11193,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 120.2,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10480,7 +11221,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 120.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10505,7 +11249,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 120.3,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10839,7 +11586,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 122.6,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11032,7 +11782,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 123.0,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12638,7 +13391,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 145.9,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -15183,7 +15939,10 @@
    "certainty": 0.7,
    "lead_vs_report_h": 185.8,
    "line_move": null,
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -15268,7 +16027,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 185.8,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -15970,7 +16732,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 193.0,
+   "truth": null,
    "verdict": "pending",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -16131,7 +16896,10 @@
    "roster": "team_mismatch",
    "certainty": 0.95,
    "lead_vs_report_h": 194.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -116296,9 +117064,9 @@
   "reasons": [
    "precision 72% (needs >= 95%)"
   ],
-  "n": 217,
-  "correct": 157,
-  "precision": 0.7235,
+  "n": 240,
+  "correct": 174,
+  "precision": 0.725,
   "rules_version": 1,
   "min_n": 25,
   "min_precision": 0.95
