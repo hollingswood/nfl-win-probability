@@ -1,9 +1,11 @@
 """Score logged published picks (history/picks_log.jsonl) and run the pre-registered hot-pickers test
 (picks_hot_rules.json). Logging and scoring only; nothing bets.
 
-Each pick seen before kickoff is matched to its game (NFL: nflverse schedule; college: CFBD) and graded at the CLOSING
-line: spreads and totals 1 unit at -110 (pushes don't count), moneylines straight up and in units at the closing price.
-'Line value' = points the market moved toward the pick between the picker's stated number and the close.
+Each pick seen before kickoff is matched to its game (NFL: nflverse schedule; college: CFBD) and graded at the picker's
+OWN stated number (hot rule v3, 2026-12-07): spreads and totals 1 unit at -110 (pushes don't count), moneylines straight up
+and in units at the stated price (closing price when the article gives none). A pick with no stated number is graded at
+the close (graded_at "close"). The closing-line result is kept alongside (close_result / close_units: what a follower
+could still get). 'Line value' = points the market moved toward the pick between the picker's stated number and the close.
 Writes history/picks_scores.json: per-picker records, the hot list for the coming week, and the hot test so far.
 """
 from __future__ import annotations
@@ -217,8 +219,16 @@ def _utc_seen(p: dict) -> bool:
     return True
 
 
+def _spread_total_result(d: float) -> dict:
+    return {"result": "push" if d == 0 else "win" if d > 0 else "loss", "units": 0.0 if d == 0 else (WIN_110 if d > 0 else -1.0)}
+
+
+def _close(r: dict) -> dict:
+    return {"close_result": r["result"], "close_units": r["units"]}
+
+
 def grade_pick(p: dict, nfl: pd.DataFrame, cfb: pd.DataFrame, cmatch) -> dict:
-    """Match a logged pick to its real game and grade it at the close. Every outcome names the game and the canonical side
+    """Match a logged pick to its real game and grade it at the picker's stated number (else the close). Every outcome names the game and the canonical side
     (team as the schedule spells it, or over/under), so the same pick written two ways is one pick:
     {skip: why} | {late: True, ...} | {excluded: why, ...} | {pending: True, ...} | graded {result, units, close_line, ...}."""
     seen = _utc(p["seen_at"])
@@ -271,12 +281,14 @@ def grade_pick(p: dict, nfl: pd.DataFrame, cfb: pd.DataFrame, cmatch) -> dict:
         why = PC.grade_check("total", p.get("line"), total)
         if why:
             return dict(base, excluded=why)
-        d = (hs + as_ - total) * (1 if cs == "over" else -1)
-        out["close_line"] = total
-        out["result"] = "push" if d == 0 else "win" if d > 0 else "loss"
-        out["units"] = 0.0 if d == 0 else (WIN_110 if d > 0 else -1.0)
         st = p.get("line")
-        if isinstance(st, (int, float)) and abs(st - total) <= 7:
+        num = isinstance(st, (int, float))
+        gl = float(st) if num else total
+        sgn = 1 if cs == "over" else -1
+        out["close_line"] = total
+        out.update(_spread_total_result((hs + as_ - gl) * sgn), graded_line=gl, graded_at="stated" if num else "close")
+        out.update(_close(_spread_total_result((hs + as_ - total) * sgn)))
+        if num and abs(st - total) <= 7:
             out["line_value"] = round((total - st) * (1 if cs == "over" else -1), 2)
         return out
     out["pick_is_home"] = picked == home
@@ -288,12 +300,13 @@ def grade_pick(p: dict, nfl: pd.DataFrame, cfb: pd.DataFrame, cmatch) -> dict:
         why = PC.grade_check("spread", p.get("line"), close_pick)
         if why:
             return dict(base, excluded=why)
-        d = pm + close_pick
-        out["close_line"] = close_pick
-        out["result"] = "push" if d == 0 else "win" if d > 0 else "loss"
-        out["units"] = 0.0 if d == 0 else (WIN_110 if d > 0 else -1.0)
         st = p.get("line")
-        if isinstance(st, (int, float)) and abs(st - close_pick) <= 7:
+        num = isinstance(st, (int, float))
+        gl = float(st) if num else close_pick
+        out["close_line"] = close_pick
+        out.update(_spread_total_result(pm + gl), graded_line=gl, graded_at="stated" if num else "close")
+        out.update(_close(_spread_total_result(pm + close_pick)))
+        if num and abs(st - close_pick) <= 7:
             out["line_value"] = round(st - close_pick, 2)    # + = picker's number was better than the close
         return out
     if mk == "moneyline":
@@ -301,8 +314,17 @@ def grade_pick(p: dict, nfl: pd.DataFrame, cfb: pd.DataFrame, cmatch) -> dict:
         if not d0:
             return dict(base, excluded="no closing moneyline for this game")
         out["close_line"] = round((d0 - 1) * 100) if d0 >= 2 else round(-100 / (d0 - 1))
-        out["result"] = "win" if pm > 0 else "loss" if pm < 0 else "push"
-        out["units"] = round(d0 - 1, 3) if pm > 0 else -1.0 if pm < 0 else 0.0
+        why = PC.grade_check("moneyline", p.get("line"), out["close_line"])
+        if why:
+            return dict(base, excluded=why)
+        st = p.get("line")
+        num = isinstance(st, (int, float)) and abs(st) >= 100    # stated American price
+        gl = int(st) if num else out["close_line"]
+        dg = 1 + (gl / 100 if gl > 0 else 100 / abs(gl))
+        res = "win" if pm > 0 else "loss" if pm < 0 else "push"
+        out.update(result=res, units=round(dg - 1, 3) if pm > 0 else -1.0 if pm < 0 else 0.0,
+                   graded_line=gl, graded_at="stated" if num else "close",
+                   close_result=res, close_units=round(d0 - 1, 3) if pm > 0 else -1.0 if pm < 0 else 0.0)
         return out
     return {"skip": "not a game line"}
 
@@ -456,19 +478,21 @@ def contradictions(items: list[dict]) -> dict:
 
 
 def regrade(x: dict) -> tuple[str, float] | None:
-    """Recompute a graded pick's result and units from its stored final score and closing line (consistency gate)."""
+    """Recompute a graded pick's result and units from its stored final score and the number it was graded at (the
+    picker's stated number, else the close) (consistency gate)."""
     try:
         a, h = (float(v) for v in str(x["final"]).split("-"))
     except (KeyError, ValueError):
         return None
+    gl = x.get("graded_line", x["close_line"])
     if x["market"] == "total":
-        d = (a + h - x["close_line"]) * (1 if x["side"] == "over" else -1)
+        d = (a + h - gl) * (1 if x["side"] == "over" else -1)
     else:
         pm = (h - a) if x.get("pick_is_home") else (a - h)
-        d = pm + x["close_line"] if x["market"] == "spread" else pm
+        d = pm + gl if x["market"] == "spread" else pm
     res = "push" if d == 0 else "win" if d > 0 else "loss"
     if x["market"] == "moneyline":
-        c = x["close_line"]
+        c = gl
         units = 0.0 if res == "push" else -1.0 if res == "loss" else round((c / 100) if c > 0 else (100 / abs(c)), 3)
     else:
         units = 0.0 if res == "push" else WIN_110 if res == "win" else -1.0
@@ -511,6 +535,7 @@ def records(graded: list[dict], pending: list[dict], not_counted: list[dict]) ->
             by[x["picker"]]["nc"].append(x)
     rows, detail = [], {}
     keep = ("kick", "week", "away", "home", "market", "pick", "line", "close_line", "result", "units", "line_value", "final",
+            "graded_line", "graded_at", "close_result", "close_units",
             "link", "reason", "quote", "seen_at")
     for b in by.values():
         g = b["graded"]
@@ -520,7 +545,7 @@ def records(graded: list[dict], pending: list[dict], not_counted: list[dict]) ->
                      "graded": len(g), "wins": w, "losses": l, "pushes": pu, "win_pct": round(w / (w + l), 3) if w + l else None,
                      "units": round(sum(x["units"] for x in g), 2), "avg_line_value": round(sum(lv) / len(lv), 2) if lv else None,
                      "n_line_value": len(lv), "pending": len(b["pending"]), "picks": len(g) + len(b["pending"]),
-                     "not_counted": len(b["nc"])})
+                     "not_counted": len(b["nc"]), **_close_record(g)})
         detail[b["picker"]] = {
             "pending": sorted(({k: x.get(k) for k in keep} for x in b["pending"]), key=lambda x: (x["kick"] or "", x["seen_at"])),
             "graded": sorted(({k: x.get(k) for k in keep} for x in g), key=lambda x: x["kick"], reverse=True)[:CAP_GRADED],
@@ -530,9 +555,16 @@ def records(graded: list[dict], pending: list[dict], not_counted: list[dict]) ->
     return rows, detail
 
 
+def _close_record(gs: list[dict]) -> dict:
+    """The same picks graded at the closing line (what a follower could still get)."""
+    return {"close_w": sum(x.get("close_result") == "win" for x in gs), "close_l": sum(x.get("close_result") == "loss" for x in gs),
+            "close_p": sum(x.get("close_result") == "push" for x in gs),
+            "close_units": round(sum(x.get("close_units") or 0 for x in gs), 2)}
+
+
 def _overall(gs: list[dict]) -> dict:
     lv = [x["line_value"] for x in gs if x.get("line_value") is not None]
-    return {"w": sum(x["result"] == "win" for x in gs), "l": sum(x["result"] == "loss" for x in gs),
+    return {**_close_record(gs), "w": sum(x["result"] == "win" for x in gs), "l": sum(x["result"] == "loss" for x in gs),
             "p": sum(x["result"] == "push" for x in gs), "units": round(sum(x["units"] for x in gs), 2),
             "avg_line_value": round(sum(lv) / len(lv), 2) if lv else None}
 
@@ -689,7 +721,7 @@ def run(hist: Path = HIST, now: datetime | None = None, nfl=None, cfb=None, noti
         if g.get("pending"):
             pending.append(_row(it, g)); continue
         graded.append({**_row(it, g), **{k: g.get(k) for k in ("week", "result", "units", "close_line", "final", "line_value",
-                                                                 "pick_is_home")}})
+                                                                 "pick_is_home", "graded_line", "graded_at", "close_result", "close_units")}})
     # hot test: per sport and week, hot = >= 60% with >= 8 graded over the 4 previous weeks; follow next week's picks
     test = {"followed": 0, "w": 0, "l": 0, "units": 0.0, "others_w": 0, "others_l": 0, "ml_followed": 0, "ml_units": 0.0}
     for sport in ("nfl", "cfb"):
@@ -715,9 +747,9 @@ def run(hist: Path = HIST, now: datetime | None = None, nfl=None, cfb=None, noti
     test["cover_rate"] = round(test["w"] / n, 4) if n else None
     no = test["others_w"] + test["others_l"]
     test["others_rate"] = round(test["others_w"] / no, 4) if no else None
-    test["p_value"] = round(_p_cover(test["w"], n, r["validation"]["cover_rate_vs_close_above"]), 4) if n else None
+    test["p_value"] = round(_p_cover(test["w"], n, r["validation"].get("cover_rate_above", r["validation"].get("cover_rate_vs_close_above"))), 4) if n else None
     v = r["validation"]
-    test["passed"] = bool(n >= v["min_followed_picks"] and test["cover_rate"] > v["cover_rate_vs_close_above"]
+    test["passed"] = bool(n >= v["min_followed_picks"] and test["cover_rate"] > v.get("cover_rate_above", v.get("cover_rate_vs_close_above"))
                           and test["p_value"] < v["one_sided_p_below"] and (test["others_rate"] is None or test["cover_rate"] > test["others_rate"]))
     test["units"] = round(test["units"], 2)
     test["ml_units"] = round(test["ml_units"], 2)

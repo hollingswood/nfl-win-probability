@@ -207,7 +207,8 @@ def scan(now: datetime | None = None, api_key: str | None = None, fetcher=N.fetc
         for it in items:
             k = hashlib.sha1((it.get("link") or it.get("title", "")).encode()).hexdigest()[:16]
             if (k in seen and not reread_due(k)) or k in {c["key"] for c in cands} or not PICKY.search(it.get("title", "")) \
-                    or "news.google.com" in (it.get("link") or "") or any(b in (it.get("link") or "") for b in BLOCKED):
+                    or "news.google.com" in (it.get("link") or "") or any(b in (it.get("link") or "") for b in BLOCKED) \
+                    or PC.OTHER_SPORT.search(it.get("link") or ""):     # 2026-12-07: VSiN basketball/MLB/NBA pages were read
                 continue
             cands.append(dict(it, source=name, key=k))
     # order: articles never read, then (picks_check layer 4) articles with picks read before the current checks (newest
@@ -229,7 +230,7 @@ def scan(now: datetime | None = None, api_key: str | None = None, fetcher=N.fetc
                           "published": r.get("published")})
     cands, ks = [], set()
     for c in new_c + ver_c + due_c:
-        if c["key"] not in ks:
+        if c["key"] not in ks and not PC.OTHER_SPORT.search(c.get("link") or ""):
             ks.add(c["key"]); cands.append(c)
     rows, rej_rows = [], []
     why_p = HIST / "picks_reasons.json"

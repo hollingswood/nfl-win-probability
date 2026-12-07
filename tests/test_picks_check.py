@@ -284,3 +284,35 @@ def test_articles_without_picks_get_one_reread_only(tmp_path, monkeypatch):
     PL.scan(now=datetime(2026, 10, 31, 0, tzinfo=timezone.utc), api_key="k", fetcher=lambda u: [],
             texter=lambda u: (read.append(u), "no picks here")[1], llm=lambda t, k: [])
     assert sorted(read) == ["L", "L3"]          # zero-pick article read twice already is skipped
+
+
+def test_picks_graded_at_the_pickers_own_number(tmp_path):
+    """Hot rule v3 (2026-12-07): SportsLine's Vanderbilt +13.5 lost by 14 at +13.5; at the +14 close it was a push.
+    The record uses the picker's number; the close result is kept alongside. A pick with no number is graded at the close;
+    a basketball article or a price far from the game's moneyline is left out."""
+    from datetime import datetime, timezone
+    from nflpred import picks_score as S
+    b = dict(sport="cfb", source="cbs_cfb", seen_at="2026-10-15T21:26")
+    # Alabama 20 @ Tennessee 24 (44 pts); close: Tennessee +6.5, total 51.5, Tennessee ML +210
+    rows = [
+        dict(b, analyst="Push Pat", away_team="Alabama", home_team="Tennessee", market="total", pick="under", line=44, link="A"),
+        dict(b, analyst="Half Hank", away_team="Alabama", home_team="Tennessee", market="spread", pick="Tennessee", line=3.5, link="A"),
+        dict(b, analyst="No Number Ned", away_team="Alabama", home_team="Tennessee", market="spread", pick="Tennessee", link="A"),
+        dict(b, analyst="Price Paul", away_team="Alabama", home_team="Tennessee", market="moneyline", pick="Tennessee", line=250, link="A"),
+        dict(b, analyst="Hoops Hal", away_team="Alabama", home_team="Tennessee", market="moneyline", pick="Tennessee", line=950,
+             link="https://vsin.com/college-basketball/x/"),
+        dict(b, analyst="Far Fred", away_team="Ohio State", home_team="Indiana", market="moneyline", pick="Indiana", line=900, link="A"),
+    ]
+    nfl, cfb = _fixture(tmp_path, rows)
+    out = S.run(tmp_path, now=datetime(2026, 10, 20, tzinfo=timezone.utc), nfl=nfl, cfb=cfb, notify=False)
+    assert out["audit"]["ok"], json.loads((tmp_path / "picks_audit.json").read_text())
+    c = out["by_sport"]["cfb"]
+    g = {k: v["graded"][0] for k, v in c["picks_by_picker"].items() if v["graded"]}
+    assert g["Push Pat"]["result"] == "push" and g["Push Pat"]["close_result"] == "win"      # under 44: push; under 51.5: win
+    assert g["Push Pat"]["graded_line"] == 44 and g["Push Pat"]["graded_at"] == "stated"
+    assert g["Half Hank"]["result"] == "win" and g["Half Hank"]["graded_line"] == 3.5
+    assert g["No Number Ned"]["graded_at"] == "close" and g["No Number Ned"]["result"] == "win"
+    assert g["Price Paul"]["units"] == 2.5 and g["Price Paul"]["close_units"] == 2.1               # +250 stated, +210 close
+    assert "Hoops Hal" not in g and "Far Fred" not in g
+    rec = {r["picker"]: r for r in c["pickers"]}
+    assert rec["Push Pat"]["pushes"] == 1 and rec["Push Pat"]["close_w"] == 1 and rec["Push Pat"]["close_p"] == 0

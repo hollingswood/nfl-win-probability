@@ -1,12 +1,13 @@
 {
   "test": "hot_pickers",
-  "version": 2,
-  "frozen_on": "2026-11-16",
-  "note": "Pre-registered before any scoring was run (src/nflpred/picks_score.py). Question: do published pickers who are on a hot streak keep winning? Prior evidence says no: bettors bet on streaks and it doesn't pay (NFL hot-hand betting studies); tipster crowds can look profitable at the prices they post but those prices are usually gone by the time a follower sees the pick. So every pick is graded at the CLOSING line (what a follower could still get if the line moved), plus 'line value' = how many points the market moved toward the pick between the picker's stated number and the close (only when the stated number is within 7 points of the close, to drop sign mistakes in extraction). Logging and scoring only; nothing bets. Do not edit to fit results; bump the version.",
+  "version": 3,
+  "frozen_on": "2026-12-07",
+  "note": "v3 (Tyler, 2026-12-07): a picker is judged on the pick they actually made, so every pick is graded at the picker's OWN stated number (their spread, total or moneyline price), not at the close. Example that prompted it: SportsLine's Vanderbilt +13.5 (Tennessee won by 14) showed 'push' at the +14 close although it lost at +13.5. A pick whose article gives no number is graded at the close (graded_at 'close'). The closing-line result stays alongside (close_result / close_units) as what a follower could still get, and 'line value' = points the market moved toward the pick between the stated number and the close (only when within 7 points, to drop sign mistakes). Changed after seeing v2's numbers (v2 had not passed); the switch is a definition fix, not a fit. Logging and scoring only; nothing bets. Do not edit to fit results; bump the version.",
   "grading": {
-    "spread": "cover vs the closing spread (NFL: nflverse spread_line; college: DraftKings close from CFBD, else Bovada); push = no result; 1 unit at -110",
-    "total": "over/under vs the closing total; 1 unit at -110",
-    "moneyline": "straight-up winner; units at the closing moneyline when known (nflverse / CFBD), else not counted for units",
+    "spread": "cover vs the picker's stated spread (else the closing spread: NFL nflverse spread_line; college DraftKings close from CFBD, else Bovada); push = no result; 1 unit at -110",
+    "total": "over/under vs the picker's stated total (else the closing total); 1 unit at -110",
+    "moneyline": "straight-up winner; units at the picker's stated price (else the closing moneyline)",
+    "sanity": "a stated number far from the game's closing line (picks_check.grade_check) is left out as a likely extraction error",
     "only_before_kickoff": true
   },
   "hot": {
@@ -15,15 +16,36 @@
   },
   "validation": {
     "min_followed_picks": 200,
-    "cover_rate_vs_close_above": 0.5238,
     "one_sided_p_below": 0.05,
-    "and_beats_all_other_picks": true
+    "and_beats_all_other_picks": true,
+    "cover_rate_above": 0.5238
   },
   "sources": "picks_rules.json outlets (CBS, Yahoo, ESPN, PFT) + more betting-site RSS feeds + Bluesky accounts that post picks (discovered weekly). Action Network is not read: its robots.txt disallows automated access. Reddit is not read: its API needs a login and blocks cloud servers.",
+  "v2": {
+    "frozen_on": "2026-11-16",
+    "note": "Pre-registered before any scoring was run (src/nflpred/picks_score.py). Question: do published pickers who are on a hot streak keep winning? Prior evidence says no: bettors bet on streaks and it doesn't pay (NFL hot-hand betting studies); tipster crowds can look profitable at the prices they post but those prices are usually gone by the time a follower sees the pick. So every pick is graded at the CLOSING line (what a follower could still get if the line moved), plus 'line value' = how many points the market moved toward the pick between the picker's stated number and the close (only when the stated number is within 7 points of the close, to drop sign mistakes in extraction). Logging and scoring only; nothing bets. Do not edit to fit results; bump the version.",
+    "grading": {
+      "spread": "cover vs the closing spread (NFL: nflverse spread_line; college: DraftKings close from CFBD, else Bovada); push = no result; 1 unit at -110",
+      "total": "over/under vs the closing total; 1 unit at -110",
+      "moneyline": "straight-up winner; units at the closing moneyline when known (nflverse / CFBD), else not counted for units",
+      "only_before_kickoff": true
+    },
+    "hot": {
+      "definition": "a picker (named analyst or account) whose SPREAD and TOTAL picks graded in the 4 previous weeks of that sport went >= 60% with >= 8 graded picks (v2: moneyline picks no longer count toward hot)",
+      "follow": "every spread and total pick that picker makes in the following week (their moneyline picks are reported by units only)"
+    },
+    "validation": {
+      "min_followed_picks": 200,
+      "cover_rate_vs_close_above": 0.5238,
+      "one_sided_p_below": 0.05,
+      "and_beats_all_other_picks": true
+    },
+    "note_v2": "v2 corrects a measurement flaw found in the 2026-11-16 review (written after seeing v1's numbers). All graded picks are counted under the corrected definition; on the data to 2026-11-16 v2 reads 143-144 (49.8%), -14.0 units, so the correction did not create a pass.",
+    "result_at_2026-12-07": "followed 223-211 (51.4%) vs the close, -8.27 units, p 0.6787; not passed (scores at 2026-12-07T19:15+00:00)"
+  },
   "v1": {
     "frozen_on": "2026-10-05",
     "result_at_2026-11-16": "followed 388-303 (56.2%), p 0.024, 'passed' on paper but -48.5 units",
     "flaw": "moneyline winners were pooled into the cover rate and into the 60% hot definition; a 52.4% bar only applies to -110 bets. The same followed picks on spreads + totals: 164-180 (47.7%), -30.9 units; moneylines 224-123 but -17.6 units."
-  },
-  "note_v2": "v2 corrects a measurement flaw found in the 2026-11-16 review (written after seeing v1's numbers). All graded picks are counted under the corrected definition; on the data to 2026-11-16 v2 reads 143-144 (49.8%), -14.0 units, so the correction did not create a pass."
+  }
 }

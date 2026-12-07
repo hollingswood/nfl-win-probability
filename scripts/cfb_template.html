@@ -417,7 +417,7 @@ renderGames();
 
 // published pickers: shared code in scripts/pickers.js (inlined by build_dashboard.py)
 __PICKERS_JS__
-renderPickers(C.picks, 'cfb', C.picks_audit, {who:'college pickers', label:'college picks', lead:`College picks published by CBS, Yahoo, ESPN, Fox, SI, team sites, betting sites and Bluesky cappers, read by AI with the time we first saw them.`, intro:`Closing line = DraftKings close from CollegeFootballData. Spreads and totals count 1 unit at −110; moneylines at the closing price. The pre-registered <b>hot-picker test</b> (NFL and college pooled) follows anyone who went 60%+ on 8+ picks over the previous 4 weeks; it needs 200 followed picks covering over 52.4% (p < 0.05) and beating everyone else. Logging only; nothing bets.`});
+renderPickers(C.picks, 'cfb', C.picks_audit, {who:'college pickers', label:'college picks', lead:`College picks published by CBS, Yahoo, ESPN, Fox, SI, team sites, betting sites and Bluesky cappers, read by AI with the time we first saw them.`, intro:`Each pick is graded at the number the picker gave (closing line = DraftKings close from CollegeFootballData when they gave none). Spreads and totals count 1 unit at −110; moneylines at the stated price, else the closing price. The pre-registered <b>hot-picker test</b> (NFL and college pooled) follows anyone who went 60%+ on 8+ picks over the previous 4 weeks; it needs 200 followed picks covering over 52.4% (p < 0.05) and beating everyone else. Logging only; nothing bets.`});
 
 // promo & boost calculator (college): fair win chance from Pinnacle via the graded offers
 (function(){

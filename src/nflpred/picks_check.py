@@ -270,7 +270,9 @@ def offline_reasons(picks: list[dict], norm=None) -> list[str | None]:
         mk, teams = p.get("market"), [p.get("away_team") or "", p.get("home_team") or ""]
         same = teams[0] and teams[1] and (_norm(teams[0]) == _norm(teams[1]) or
                                           (norm(teams[0]) is not None and norm(teams[0]) == norm(teams[1])))
-        if same:
+        if OTHER_SPORT.search(str(p.get("link") or "")):
+            out.append("article is about another sport")
+        elif same:
             out.append("the two teams are the same")
         elif mk in ("spread", "moneyline") and not any(same_team(p.get("pick") or "", t) for t in teams if t):
             out.append("picked side is not one of the two teams")
@@ -287,6 +289,13 @@ def offline_reasons(picks: list[dict], norm=None) -> list[str | None]:
 
 # ---------------------------------------------------------------- layer 3: grading-time check against the closing line
 TOTAL_GAP, SPREAD_GAP = 10.0, 10.0
+ML_GAP = 0.15   # stated moneyline price vs the close, in implied probability (2026-12-07: a college BASKETBALL tournament
+                # price, Tennessee +950, was matched to Tennessee @ Vanderbilt football at -550)
+OTHER_SPORT = re.compile(r"basketball|/nba/|/ncaab|/ncaam|/cbb/|/mlb/|baseball|/nhl/|hockey|/soccer/", re.I)
+
+
+def _implied(a: float) -> float:
+    return 100 / (a + 100) if a > 0 else -a / (-a + 100)
 
 
 def grade_check(market: str, stated, close_for_side) -> str | None:
@@ -297,6 +306,9 @@ def grade_check(market: str, stated, close_for_side) -> str | None:
         return "stated total is far from the game total (team total or prop)"
     if market == "spread" and abs(stated - close_for_side) > SPREAD_GAP:
         return "stated spread doesn't match this game's line"
+    if market == "moneyline" and abs(stated) >= 100 and abs(close_for_side) >= 100 and \
+            abs(_implied(stated) - _implied(close_for_side)) > ML_GAP:
+        return "stated price doesn't match this game's moneyline"
     if market == "spread" and abs(stated) >= 3 and abs(close_for_side) >= 3 and (stated > 0) != (close_for_side > 0):
         return "stated spread is the other team's (side likely swapped)"
     return None

@@ -1145,7 +1145,7 @@ if(ANY_LIVE) document.getElementById('betkey').textContent='BET';
 
 // published pickers: shared code in scripts/pickers.js (inlined by build_dashboard.py)
 __PICKERS_JS__
-renderPickers(D.picks, 'nfl', D.picks_audit, {who:'NFL pickers', label:'all graded NFL picks', lead:`Picks published by CBS, Yahoo, VSiN, USA Today, Fox, SI, other betting sites and Bluesky cappers, read by AI with the time we first saw them.`, intro:`Spreads and totals count 1 unit at −110; moneylines at the closing price (the price a follower could still get). The pre-registered <b>hot-picker test</b> follows anyone who went 60%+ on 8+ picks over the previous 4 weeks; it needs 200 followed picks covering over 52.4% (p < 0.05) and beating everyone else before it means anything. Studies so far say streaks don't predict the next week. Logging only; nothing bets.`});
+renderPickers(D.picks, 'nfl', D.picks_audit, {who:'NFL pickers', label:'all graded NFL picks', lead:`Picks published by CBS, Yahoo, VSiN, USA Today, Fox, SI, other betting sites and Bluesky cappers, read by AI with the time we first saw them.`, intro:`Each pick is graded at the number the picker gave (the close when they gave none). Spreads and totals count 1 unit at −110; moneylines at the stated price, else the closing price. The pre-registered <b>hot-picker test</b> follows anyone who went 60%+ on 8+ picks over the previous 4 weeks; it needs 200 followed picks covering over 52.4% (p < 0.05) and beating everyone else before it means anything. Studies so far say streaks don't predict the next week. Logging only; nothing bets.`});
 
 // vs Vegas
 (function(){
