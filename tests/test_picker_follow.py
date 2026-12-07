@@ -53,3 +53,12 @@ def test_texas_never_matches_texas_am():
     x = {**PICK, "market": "moneyline", "side": "Texas", "home": "Texas A&M", "away": "Texas"}
     o = PF.best_offer(ev, x, ["fanduel"])
     assert o["team"] == "Texas Longhorns" and o["price"] == -500
+
+
+def test_matcher_places_liberty_and_sam_houston():
+    from nflpred.picks_score import cfb_matcher
+    m = cfb_matcher(["Liberty", "Jacksonville State", "Sam Houston", "Mississippi State", "Ole Miss", "Texas", "Texas A&M"])
+    assert m("Liberty Flames") == "Liberty" and m("Jacksonville State Gamecocks") == "Jacksonville State"
+    assert m("Sam Houston State Bearkats") == "Sam Houston"
+    assert m("Mississippi State Bulldogs") == "Mississippi State" and m("Ole Miss Rebels") == "Ole Miss"
+    assert m("Texas A&M Aggies") == "Texas A&M" and m("Texas Longhorns") == "Texas"

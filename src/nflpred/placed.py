@@ -201,11 +201,17 @@ def _paper_decimal(b: dict) -> float | None:
 
 def _result_at_point(b: dict, point: float) -> str | None:
     """Re-grade a spread/total at a different number from the final score ('away-home')."""
-    try:
-        a, h = (float(x) for x in b["final"].split("-"))
-    except (KeyError, ValueError):
-        return None
     side = b.get("side")
+    fin = str(b.get("final") or "")
+    try:
+        if fin.endswith(" pts"):          # totals ledgers store the combined score ("23 pts")
+            a, h = float(fin.split()[0]), 0.0
+        else:
+            a, h = (float(x) for x in fin.split("-"))
+    except ValueError:
+        return None
+    if fin.endswith(" pts") and side not in ("over", "under"):
+        return None
     if side == "over":
         d = a + h - point
     elif side == "under":

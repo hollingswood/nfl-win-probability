@@ -76,6 +76,25 @@ OTHER_SCHOOL = ("state", "st", "tech", "am", "international", "atlantic", "chris
                 "lafayette", "monroe", "dakota", "methodist", "baptist", "intl")
 
 
+_SCHOOLS: dict = {}
+
+
+def _cfb_schools(norm) -> set:
+    """Every college school name in the cached CFBD schedules (normalized), loaded once; empty if none cached."""
+    if "s" not in _SCHOOLS:
+        import gzip
+        names = set()
+        raw = ROOT / "data" / "cfb" / "raw"
+        for p in sorted(raw.glob("games_20[0-9][0-9]_regular.json.gz"))[-4:] + sorted(raw.glob("games_20[0-9][0-9]_postseason.json.gz"))[-4:]:
+            try:
+                for g in json.load(gzip.open(p)):
+                    names.update(x for x in (g.get("homeTeam"), g.get("awayTeam")) if x)
+            except (OSError, ValueError):
+                continue
+        _SCHOOLS["s"] = {norm(x) for x in names} | {norm(v) for v in CFB_ALIAS.values()}
+    return _SCHOOLS["s"]
+
+
 def cfb_matcher(teams: list[str]):
     """Strict college matcher for picks. The odds-feed matcher (cfbpred.pipeline.team_matcher) takes the first schedule
     name that prefixes the input, which turned 'Michigan St.' into Michigan, 'Ohio St.' into Ohio and 'Southern Cal' into
@@ -89,19 +108,31 @@ def cfb_matcher(teams: list[str]):
         return re.sub(r"[^a-z0-9]", "", s.replace("&", "a"))
     keys = sorted(((norm(t), t) for t in teams), key=lambda x: -len(x[0]))
     exact = {k: t for k, t in keys}
+    schools = _cfb_schools(norm)
+
+    def other_school(n: str, k: str) -> bool:
+        """True if the rest of `n` after school `k` makes it a different school. With the CFBD school list: another
+        known school name is a longer prefix of n (2026-12-07: the old token list read 'Liberty Flames' as Liberty +
+        'fl'(orida) and 'Sam Houston State' as Sam Houston + 'state', so both were never matched)."""
+        if not schools:
+            return n[len(k):].startswith(OTHER_SCHOOL)
+        if any(len(o) > len(k) and o.startswith(k) and n.startswith(o) for o in schools):
+            return True
+        # words that make a different school CFBD spells another way (Texas Christian = TCU, Southern Methodist = SMU);
+        # 'state'/'st'/'fl'/'oh'/'am' are left to the school list ('Flames', 'Sam Houston State' are not other schools)
+        return n[len(k):].startswith(tuple(w for w in OTHER_SCHOOL if w not in ("state", "st", "fl", "oh", "am", "intl")))
     def match(name: str) -> str | None:
         n = norm(name)
         if not n or n in ("unknown", "tbd", "none"):
             return None
         for a in sorted(CFB_ALIAS, key=len, reverse=True):
-            if n == a or (n.startswith(a) and len(n) > len(a) and not n[len(a):].startswith(OTHER_SCHOOL)
-                          and a not in exact):
+            if n == a or (n.startswith(a) and len(n) > len(a) and not other_school(n, a) and a not in exact):
                 n = CFB_ALIAS[a] + n[len(a):]
                 break
         if n in exact:
             return exact[n]
         for k, t in keys:
-            if n.startswith(k) and not n[len(k):].startswith(OTHER_SCHOOL):
+            if n.startswith(k) and not other_school(n, k):
                 return t
         return None
     return match

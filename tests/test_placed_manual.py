@@ -32,3 +32,10 @@ def test_expired_paper_twin_falls_back_to_final(monkeypatch):
     assert r["status"] == "graded" and r["result"] == "win" and r["track_name"] and r["profit"] == 36.0
     r2 = P.score({k: v for k, v in rec.items() if k != "game"}, led)
     assert r2["status"] == "check"
+
+
+def test_total_at_other_number_from_points_final():
+    assert P._result_at_point({"side": "under", "final": "23 pts"}, 37.5) == "win"
+    assert P._result_at_point({"side": "over", "final": "40 pts"}, 37.5) == "win"
+    assert P._result_at_point({"side": "home", "final": "23 pts"}, 3.5) is None
+    assert P._result_at_point({"side": "away", "final": "10-13"}, 3.5) == "win"
