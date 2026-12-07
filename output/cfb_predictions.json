@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T20:30+00:00",
+ "generated_at": "2026-12-07T21:37+00:00",
  "season": 2026,
- "odds_checked_at": "2026-12-07T18:27+00:00",
+ "odds_checked_at": "2026-12-07T21:36+00:00",
  "model": {
   "n_games_fit": 5252,
   "note": "Model spreads are display only (no model rule passed its holdout). College bets come only from price rules: shop-vs-sharp (spreads, totals, moneylines vs Pinnacle) and the moneyline price track."
@@ -27,13 +27,13 @@
    "model_total": 53.2,
    "model_home_prob": 0.49,
    "odds": {
-    "spread": -1.0,
-    "total": 37.0,
-    "home_prob": 0.505,
+    "spread": 0.0,
+    "total": 37.5,
+    "home_prob": 0.5,
     "n_books": 21,
     "pinnacle": {
-     "spread": -1.0,
-     "home_prob": 0.5071,
+     "spread": 1.0,
+     "home_prob": 0.4881,
      "total": 37.0
     },
     "best_ml": {
@@ -66,7 +66,7 @@
      },
      "Under": {
       "point": 37.5,
-      "price": -120,
+      "price": -118,
       "book": "DraftKings"
      }
     },
@@ -78,9 +78,9 @@
        "price": -110,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": 0.0007,
-       "grade": "B",
-       "p_win": 0.5242,
+       "edge": -0.0065,
+       "grade": "C",
+       "p_win": 0.5204,
        "p_push": 0.0
       },
       "away": {
@@ -88,9 +88,9 @@
        "price": 100,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0484,
+       "edge": -0.0408,
        "grade": "C",
-       "p_win": 0.4758,
+       "p_win": 0.4796,
        "p_push": 0.0
       }
      },
@@ -100,9 +100,9 @@
        "price": 100,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": 0.0143,
-       "grade": "B",
-       "p_win": 0.5071,
+       "edge": -0.0238,
+       "grade": "C",
+       "p_win": 0.4881,
        "p_push": 0.0
       },
       "away": {
@@ -110,9 +110,9 @@
        "price": -110,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0591,
+       "edge": -0.0227,
        "grade": "C",
-       "p_win": 0.4929,
+       "p_win": 0.5119,
        "p_push": 0.0
       }
      },
@@ -122,33 +122,33 @@
        "price": -116,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0386,
+       "edge": -0.0052,
        "grade": "C",
-       "p_win": 0.5163,
+       "p_win": 0.5343,
        "p_push": 0.0
       },
       "under": {
-       "point": 36.5,
-       "price": 100,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0326,
+       "point": 37.5,
+       "price": -118,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.064,
        "grade": "C",
-       "p_win": 0.4837,
+       "p_win": 0.5067,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": 0.03,
-     "pin_spread": -1.0,
-     "mu_t": 36.2,
+     "mu_m": -0.12,
+     "pin_spread": 1.0,
+     "mu_t": 36.88,
      "pin_total": 37.0,
-     "q_ml": 0.51
+     "q_ml": 0.49
     }
    },
-   "gap": -1.4,
-   "total_gap": 16.2,
+   "gap": -0.4,
+   "total_gap": 15.7,
    "news": {
     "home": [],
     "away": []
@@ -159,7 +159,7 @@
     "gust_mph": 21.7,
     "temp_f": 45.1,
     "precip_in": 0.0,
-    "hours_before": 119.5
+    "hours_before": 118.4
    }
   }
  ],
@@ -171,7 +171,92 @@
   "track": "cfb_ml",
   "mode": "shadow",
   "rules_version": 3,
-  "new": [],
+  "new": [
+   {
+    "id": "cfb:2b9c57781640f89a366cb84deb8ca152:P1:home",
+    "track": "cfb_ml",
+    "rules_version": 3,
+    "placed_at": "2026-12-07T21:37+00:00",
+    "event_id": "2b9c57781640f89a366cb84deb8ca152",
+    "season": 2026,
+    "kickoff_utc": "2026-12-15T22:30:00+00:00",
+    "home": "Tulsa Golden Hurricane",
+    "away": "Kennesaw State Owls",
+    "gameday": "2026-12-15",
+    "units": 1.0,
+    "status": "open",
+    "rule": "P1",
+    "side": "home",
+    "team": "Tulsa Golden Hurricane",
+    "price": -238,
+    "book": "DraftKings",
+    "edge": 0.0202,
+    "p_fair": 0.7184
+   },
+   {
+    "id": "cfb:bb3628c3e954ea7dfbb3b4469b7a1259:P1:away",
+    "track": "cfb_ml",
+    "rules_version": 3,
+    "placed_at": "2026-12-07T21:37+00:00",
+    "event_id": "bb3628c3e954ea7dfbb3b4469b7a1259",
+    "season": 2026,
+    "kickoff_utc": "2026-12-18T16:00:00+00:00",
+    "home": "Florida Atlantic Owls",
+    "away": "UConn Huskies",
+    "gameday": "2026-12-18",
+    "units": 1.0,
+    "status": "open",
+    "rule": "P1",
+    "side": "away",
+    "team": "UConn Huskies",
+    "price": -134,
+    "book": "FanDuel",
+    "edge": 0.0225,
+    "p_fair": 0.5855
+   },
+   {
+    "id": "cfb:ebb4c46adec63fa370e60207b51e0400:P1:home",
+    "track": "cfb_ml",
+    "rules_version": 3,
+    "placed_at": "2026-12-07T21:37+00:00",
+    "event_id": "ebb4c46adec63fa370e60207b51e0400",
+    "season": 2026,
+    "kickoff_utc": "2026-12-22T22:00:00+00:00",
+    "home": "Georgia Southern Eagles",
+    "away": "Toledo Rockets",
+    "gameday": "2026-12-22",
+    "units": 1.0,
+    "status": "open",
+    "rule": "P1",
+    "side": "home",
+    "team": "Georgia Southern Eagles",
+    "price": -245,
+    "book": "FanDuel",
+    "edge": 0.0207,
+    "p_fair": 0.7249
+   },
+   {
+    "id": "cfb:bf2ce709283431569460ec0071bc947b:P1+P2:away",
+    "track": "cfb_ml",
+    "rules_version": 3,
+    "placed_at": "2026-12-07T21:37+00:00",
+    "event_id": "bf2ce709283431569460ec0071bc947b",
+    "season": 2026,
+    "kickoff_utc": "2026-12-30T16:30:00+00:00",
+    "home": "Auburn Tigers",
+    "away": "Louisville Cardinals",
+    "gameday": "2026-12-30",
+    "units": 1.0,
+    "status": "open",
+    "rule": "P1+P2",
+    "side": "away",
+    "team": "Louisville Cardinals",
+    "price": 260,
+    "book": "theScore Bet",
+    "edge": 0.0643,
+    "p_fair": 0.2956
+   }
+  ],
   "open": [
    {
     "id": "cfb:3a3e2a092374bb4b00bc443f3feb8abc:P1:home",
@@ -382,6 +467,90 @@
     "book": "theScore Bet",
     "edge": 0.0336,
     "p_fair": 0.5658
+   },
+   {
+    "id": "cfb:2b9c57781640f89a366cb84deb8ca152:P1:home",
+    "track": "cfb_ml",
+    "rules_version": 3,
+    "placed_at": "2026-12-07T21:37+00:00",
+    "event_id": "2b9c57781640f89a366cb84deb8ca152",
+    "season": 2026,
+    "kickoff_utc": "2026-12-15T22:30:00+00:00",
+    "home": "Tulsa Golden Hurricane",
+    "away": "Kennesaw State Owls",
+    "gameday": "2026-12-15",
+    "units": 1.0,
+    "status": "open",
+    "rule": "P1",
+    "side": "home",
+    "team": "Tulsa Golden Hurricane",
+    "price": -238,
+    "book": "DraftKings",
+    "edge": 0.0202,
+    "p_fair": 0.7184
+   },
+   {
+    "id": "cfb:bb3628c3e954ea7dfbb3b4469b7a1259:P1:away",
+    "track": "cfb_ml",
+    "rules_version": 3,
+    "placed_at": "2026-12-07T21:37+00:00",
+    "event_id": "bb3628c3e954ea7dfbb3b4469b7a1259",
+    "season": 2026,
+    "kickoff_utc": "2026-12-18T16:00:00+00:00",
+    "home": "Florida Atlantic Owls",
+    "away": "UConn Huskies",
+    "gameday": "2026-12-18",
+    "units": 1.0,
+    "status": "open",
+    "rule": "P1",
+    "side": "away",
+    "team": "UConn Huskies",
+    "price": -134,
+    "book": "FanDuel",
+    "edge": 0.0225,
+    "p_fair": 0.5855
+   },
+   {
+    "id": "cfb:ebb4c46adec63fa370e60207b51e0400:P1:home",
+    "track": "cfb_ml",
+    "rules_version": 3,
+    "placed_at": "2026-12-07T21:37+00:00",
+    "event_id": "ebb4c46adec63fa370e60207b51e0400",
+    "season": 2026,
+    "kickoff_utc": "2026-12-22T22:00:00+00:00",
+    "home": "Georgia Southern Eagles",
+    "away": "Toledo Rockets",
+    "gameday": "2026-12-22",
+    "units": 1.0,
+    "status": "open",
+    "rule": "P1",
+    "side": "home",
+    "team": "Georgia Southern Eagles",
+    "price": -245,
+    "book": "FanDuel",
+    "edge": 0.0207,
+    "p_fair": 0.7249
+   },
+   {
+    "id": "cfb:bf2ce709283431569460ec0071bc947b:P1+P2:away",
+    "track": "cfb_ml",
+    "rules_version": 3,
+    "placed_at": "2026-12-07T21:37+00:00",
+    "event_id": "bf2ce709283431569460ec0071bc947b",
+    "season": 2026,
+    "kickoff_utc": "2026-12-30T16:30:00+00:00",
+    "home": "Auburn Tigers",
+    "away": "Louisville Cardinals",
+    "gameday": "2026-12-30",
+    "units": 1.0,
+    "status": "open",
+    "rule": "P1+P2",
+    "side": "away",
+    "team": "Louisville Cardinals",
+    "price": 260,
+    "book": "theScore Bet",
+    "edge": 0.0643,
+    "p_fair": 0.2956
    }
   ],
   "recent_graded": [
