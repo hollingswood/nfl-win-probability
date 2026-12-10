@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-09T14:50+00:00",
- "signals": 23531,
- "units": 5463,
+ "generated_at": "2026-12-10T14:50+00:00",
+ "signals": 23773,
+ "units": 5562,
  "skipped": {
-  "team_unclear": 525,
-  "no_game": 575,
-  "not_game_week": 1759
+  "team_unclear": 537,
+  "no_game": 576,
+  "not_game_week": 1766
  },
  "roster_check": {
-  "match": 22138,
-  "team_mismatch": 831,
-  "not_found": 559,
+  "match": 22362,
+  "team_mismatch": 837,
+  "not_found": 571,
   "ambiguous": 3
  },
  "graded": 2656,
- "pending": 85,
+ "pending": 112,
  "overall": {
   "n": 2656,
   "correct": 2176,
@@ -66,13 +66,13 @@
   "n": 309,
   "correct": 206,
   "pct": 66.7,
-  "pending": 21
+  "pending": 26
  },
  "rule_population": {
   "n": 252,
   "correct": 185,
   "pct": 73.4,
-  "pending": 17
+  "pending": 21
  },
  "official_report_agreement": {
   "n": 2293,
@@ -80,17 +80,946 @@
   "pct": 73.4
  },
  "lead_vs_report_hours": {
-  "n": 2741,
-  "median": 23.3,
-  "share_before_report": 63.9
+  "n": 2768,
+  "median": 23.6,
+  "share_before_report": 64.0
  },
  "qb_line_move_6h": {
-  "n": 509,
-  "avg_abs_after": 0.58,
-  "avg_abs_before": 0.37,
-  "avg_after_negative_signals": -0.29
+  "n": 520,
+  "avg_abs_after": 0.57,
+  "avg_abs_before": 0.36,
+  "avg_after_negative_signals": -0.28
  },
  "rows": [
+  {
+   "seen_at": "2026-12-10T12:23+00:00",
+   "player": "Drake Maye",
+   "team": "NE",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -15.4,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-10T12:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Who is Tommy DeVito? Patriots QB starting with Drake Maye sidelined",
+     "quote": "Drake Maye injured",
+     "link": "https://sports.yahoo.com/nfl/articles/tommy-devito-patriots-qb-starting-120521686.html",
+     "player": "Drake Maye",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-10T12:23+00:00",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -15.4,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-10T12:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Who is Tommy DeVito? Patriots QB starting with Drake Maye sidelined",
+     "quote": "Tommy DeVito is getting a chance to start for the Patriots with Drake Maye injured",
+     "link": "https://sports.yahoo.com/nfl/articles/tommy-devito-patriots-qb-starting-120521686.html",
+     "player": "Tommy DeVito",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-10T04:23+00:00",
+   "player": "Brock Bowers",
+   "team": "LV",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_LAC_LV",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 40.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-10T04:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Raiders expect TE Brock Bowers to return this week",
+     "quote": "expected to return to the lineup Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-expect-te-brock-bowers-to-return-this-week",
+     "player": "Brock Bowers",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-10T04:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Raiders expect TE Brock Bowers to return this week",
+     "quote": "expected to return to the lineup Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/raiders-expect-te-brock-bowers-035706999.html",
+     "player": "Brock Bowers",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-10T08:24+00:00",
+     "source": "google_injury",
+     "outlet": "KTNV Las Vegas",
+     "title": "Raiders TE Brock Bowers expected to play vs. Chargers, coach Klint Kubiak says - KTNV Las Vegas",
+     "quote": "expected to play vs. Chargers, coach Klint Kubiak says",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaTE2Ymt3RGZMa2h1dDVrWTFnaDRnNFA2WEtFXzVWVi1Oc3dmeHo1anFwc0V0STQ0eV90bDF4Sk00OVo0R203QTVUREZEY1VYWkhXbkVYZ2h2Q0h1aWdfLTJ6ZHVQQ3Zqc2JIbldRSWluWG9KSGJnMndfZGtQak9sM1hEV3pfU1owVE01Y0NDM05oMFNOLXd6a3hUWktKNVZNTGNreUxja0tuZ181RVhCMkZR?oc=5",
+     "player": "Brock Bowers",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-10T03:23+00:00",
+   "player": "Jarran Reed",
+   "team": "SEA",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_NYG_SEA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 41.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-10T03:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Seahawks-Giants injury report: Emanuel Wilson has new injury, Jarran Reed returns",
+     "quote": "Jarran Reed returns",
+     "link": "https://sports.yahoo.com/nfl/articles/seahawks-giants-injury-report-emanuel-022805661.html",
+     "player": "Jarran Reed",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-10T06:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Seahawks-Giants injury report: Emanuel Wilson has new injury, Jarran Reed returns - Yahoo Sports",
+     "quote": "returns",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0dCeUNwd0R6clZHR0REZ1lNRzhoQ3dEUjRZa05GM1hYX2sxUFZiLWdNdUFxZ0psa2VDT01GZWFYVC04dE41d3BILVZwUkRPZDlTNFlLX09XWWk2RlFUU0ZDTS1LV290dE54MU9DRlZQT0pvbExKWnpDMHVpREFtQTgzLWRHcm1uS3RQTTFLU2F3SU80?oc=5",
+     "player": "Jarran Reed",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-10T02:23+00:00",
+   "player": "Jalen Hurts",
+   "team": "PHI",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_14_IND_PHI",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 42.6,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-10T02:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Jalen Hurts returns to Eagles' facility, participates in meetings",
+     "quote": "returns to Eagles' facility, participates in meetings",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-hurts-returns-to-eagles-facility-participates-in-meetings",
+     "player": "Jalen Hurts",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-10T02:23+00:00",
+   "player": "Bilhal Kone",
+   "team": "BAL",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_TB_BAL",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 42.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-10T02:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens open IR return windows for CB Bilhal Kone, K Tyler Loop",
+     "quote": "opened injured reserve return windows for",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-open-ir-return-windows-013321383.html",
+     "player": "Bilhal Kone",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-10T02:23+00:00",
+   "player": "Tyler Loop",
+   "team": "BAL",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_TB_BAL",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 42.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-10T02:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens open IR return windows for CB Bilhal Kone, K Tyler Loop",
+     "quote": "opened injured reserve return windows for",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-open-ir-return-windows-013321383.html",
+     "player": "Tyler Loop",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T23:23+00:00",
+   "player": "Derrick Moore",
+   "team": "DET",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_TEN_DET",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 45.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T23:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Injury report: Jahmyr Gibbs doesn\u2019t practice, Derrick Moore returns - Yahoo Sports",
+     "quote": "Derrick Moore returns",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc19OVjFadlZ0SHFpTzVuWXRxVG4xNnFzWWV4cmNOTFMwNF84eDRLQW83ZU0wMkEyQUQ0VnNoRmwwSTRzTGdMOFFJd0UteVB2Z3ZQVUp5dzN2ajJlMnFFZXZWZWlSYnk1LTFIRzlWczBIV29VVVQwaGxUbDF5alFKNnZPUzdGS0k?oc=5",
+     "player": "Derrick Moore",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T22:23+00:00",
+   "player": "Maxx Crosby",
+   "team": "LV",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_LAC_LV",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 46.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Raiders get promising update on star who missed practice Wednesday",
+     "quote": "Maxx Crosby missed practice Wednesday with a back issue, but Raiders coach Klint Kubiak expects him back on the field Thursday",
+     "link": "https://sports.yahoo.com/nfl/articles/raiders-promising-star-missed-practice-214344486.html",
+     "player": "Maxx Crosby",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T22:23+00:00",
+   "player": "Carlton Davis III",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": -1.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "New England Patriots",
+     "title": "Injury Report Analysis: CB Carlton Davis III, DT Christian Barmore expected to return for Thursday Night Football vs. the Vikings - New England Patriots",
+     "quote": "CB Carlton Davis III, DT Christian Barmore expected to return for Thursday Night Football vs. the Vikings",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVG83WTlDM24zR1NuVVZIQVBKSlhZejFJX3U4TFVWWlpPX19tUzA0Z0oxVG5FX2ZLZHV5Mno2X3ByUDFCTkR6cG56dy1BU211S0l0Qi1hRUU4cDdDVnh6a3pvZkZ6WWw2MWZIOWZHa2hJeTdnNnJUUFlJTk5DT2ZaR1hUeWVlUUhHTV9Md0ptS0tXSWxEUTVPaG9kc3RXSVk1V095Tmt2MFBmaGxmU0VuWmhOeVg2Tm5YM0hzcmc2eUpKMFpSR1pqZGJ0S0NpY3NpaGZUUE9WM3VZWmhjSGdoVkNSMTlGZnM3d3JPLQ?oc=5",
+     "player": "Carlton Davis III",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T22:23+00:00",
+   "player": "Christian Barmore",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": -1.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "New England Patriots",
+     "title": "Injury Report Analysis: CB Carlton Davis III, DT Christian Barmore expected to return for Thursday Night Football vs. the Vikings - New England Patriots",
+     "quote": "CB Carlton Davis III, DT Christian Barmore expected to return for Thursday Night Football vs. the Vikings",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVG83WTlDM24zR1NuVVZIQVBKSlhZejFJX3U4TFVWWlpPX19tUzA0Z0oxVG5FX2ZLZHV5Mno2X3ByUDFCTkR6cG56dy1BU211S0l0Qi1hRUU4cDdDVnh6a3pvZkZ6WWw2MWZIOWZHa2hJeTdnNnJUUFlJTk5DT2ZaR1hUeWVlUUhHTV9Md0ptS0tXSWxEUTVPaG9kc3RXSVk1V095Tmt2MFBmaGxmU0VuWmhOeVg2Tm5YM0hzcmc2eUpKMFpSR1pqZGJ0S0NpY3NpaGZUUE9WM3VZWmhjSGdoVkNSMTlGZnM3d3JPLQ?oc=5",
+     "player": "Christian Barmore",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T21:31+00:00",
+   "player": "C.J. West",
+   "team": "SF",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 47.5,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T21:31+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "49ers promote WR Brandin Cooks from the practice squad, place DL C.J. West on IR",
+     "quote": "place DL C.J. West on IR",
+     "link": "https://sports.yahoo.com/nfl/articles/49ers-promote-wr-brandin-cooks-211146344.html",
+     "player": "C.J. West",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T21:20+00:00",
+   "player": "Isaiah Rodgers",
+   "team": "MIN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -0.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T21:20+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Isaiah Rodgers, Myles Price and Andrew Van Ginkel are all out for the Vikings tomorrow night, while Blake Cashman is questionable to return.",
+     "quote": "Isaiah Rodgers, Myles Price and Andrew Van Ginkel are all out for the Vikings tomorrow night",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4b7zugtyj2c",
+     "player": "Isaiah Rodgers",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "FOX Sports",
+     "title": "Vikings rule out cornerback Isaiah Rodgers and star return man Myles Price against the Patriots - FOX Sports",
+     "quote": "Vikings rule out cornerback Isaiah Rodgers and star return man Myles Price against the Patriots",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNXzFDZ1JVdlliRHpORV9DeVVjSS1pTXNjRHR6YnlUWDhJa1g2cUd5MjVQTUNxTDhKU2pEbjNzWk53MDVvc2pMbGszbGQ0WXZKenJMYlF1ZVdrNW0xNVVFc0E3VmtkZ0RNN3JteEJVZjZpTnV2dU5sRFBwRHpCNjhlbEhqOXc5M0lZVWZsYW9Ta1ozc1BMWVJkZDJXNnlLTzRiVFVfZmp4dTJpMlVJRWJ2RXZzTDVKWEo3NjdycWV0djN4WWQ5UThZeTRzbnRpalk?oc=5",
+     "player": "Isaiah Rodgers",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T23:23+00:00",
+     "source": "google_injury",
+     "outlet": "The Washington Post",
+     "title": "Vikings rule out cornerback Isaiah Rodgers and star return man Myles Price against the Patriots - The Washington Post",
+     "quote": "Vikings rule out cornerback Isaiah Rodgers",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRE4yUmlkNGVJRWJiN3RlMW5kN0xYTVNtZ3U5QWFoZWtnUWFaekd6QVNhcDUxZUhaanp5bEhiaTF1N3dfSkJwam9LRS1DcDJKcWJ0eUp4ajFvUjlSWnpkMGtxUEt5dklTVEl4VTVTeHh5X2xCZlJnUnItZmIyR2xjYzdXQ3hZc1Nhd1M2SXNaemg1aHdlV09BdEIwSGR2RGNaOFZzS1Q4UHJQRVlVQjE0Y0o1Q0ZBNTdVbFpoa3BuTklqS3lM?oc=5",
+     "player": "Isaiah Rodgers",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T21:20+00:00",
+   "player": "Myles Price",
+   "team": "MIN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -0.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T21:20+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Isaiah Rodgers, Myles Price and Andrew Van Ginkel are all out for the Vikings tomorrow night, while Blake Cashman is questionable to return.",
+     "quote": "Isaiah Rodgers, Myles Price and Andrew Van Ginkel are all out for the Vikings tomorrow night",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4b7zugtyj2c",
+     "player": "Myles Price",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "FOX Sports",
+     "title": "Vikings rule out cornerback Isaiah Rodgers and star return man Myles Price against the Patriots - FOX Sports",
+     "quote": "Vikings rule out cornerback Isaiah Rodgers and star return man Myles Price against the Patriots",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNXzFDZ1JVdlliRHpORV9DeVVjSS1pTXNjRHR6YnlUWDhJa1g2cUd5MjVQTUNxTDhKU2pEbjNzWk53MDVvc2pMbGszbGQ0WXZKenJMYlF1ZVdrNW0xNVVFc0E3VmtkZ0RNN3JteEJVZjZpTnV2dU5sRFBwRHpCNjhlbEhqOXc5M0lZVWZsYW9Ta1ozc1BMWVJkZDJXNnlLTzRiVFVfZmp4dTJpMlVJRWJ2RXZzTDVKWEo3NjdycWV0djN4WWQ5UThZeTRzbnRpalk?oc=5",
+     "player": "Myles Price",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T23:23+00:00",
+     "source": "google_injury",
+     "outlet": "The Washington Post",
+     "title": "Vikings rule out cornerback Isaiah Rodgers and star return man Myles Price against the Patriots - The Washington Post",
+     "quote": "Vikings rule out...star return man Myles Price against the Patriots",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRE4yUmlkNGVJRWJiN3RlMW5kN0xYTVNtZ3U5QWFoZWtnUWFaekd6QVNhcDUxZUhaanp5bEhiaTF1N3dfSkJwam9LRS1DcDJKcWJ0eUp4ajFvUjlSWnpkMGtxUEt5dklTVEl4VTVTeHh5X2xCZlJnUnItZmIyR2xjYzdXQ3hZc1Nhd1M2SXNaemg1aHdlV09BdEIwSGR2RGNaOFZzS1Q4UHJQRVlVQjE0Y0o1Q0ZBNTdVbFpoa3BuTklqS3lM?oc=5",
+     "player": "Myles Price",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T21:20+00:00",
+   "player": "Brandin Cooks",
+   "team": "SF",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 47.7,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T21:20+00:00",
+     "source": "team_sites_4",
+     "outlet": "San Francisco 49ers",
+     "title": "49ers Promote WR Cooks to Active Roster, Sign LB Eifler, and Other Moves - San Francisco 49ers",
+     "quote": "49ers Promote WR Cooks to Active Roster",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTEszUTYyWXJYXzNMbFdXd3lsWEJqMDdMYnV1b0k4NXVQamJEUVRYZ00zUTdqX2FOR0hoX21wSnFFWF9XYV81QW1NSDJYSXdVdXNPSmQ1NHNXbS1qQkw2dFlxeTJFc2tvdHRhb2RVU05USjBqMTlYQ0lMckUwZnAzT2dFTVNqeXJCcnZKVDZqR0dwYUN2azdsMGVlWkN3dw?oc=5",
+     "player": "Brandin Cooks",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-09T21:31+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "49ers promote WR Brandin Cooks from the practice squad, place DL C.J. West on IR",
+     "quote": "promoted wide receiver Brandin Cooks to the active roster",
+     "link": "https://sports.yahoo.com/nfl/articles/49ers-promote-wr-brandin-cooks-211146344.html",
+     "player": "Brandin Cooks",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T20:23+00:00",
+   "player": "Caleb Lohner",
+   "team": "DEN",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_DEN_NYJ",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 48.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Broncos TE Caleb Lohner will finish season on IR",
+     "quote": "will finish the season on injured reserve",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-te-caleb-lohner-will-finish-season-on-ir",
+     "player": "Caleb Lohner",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T20:23+00:00",
+   "player": "Penix",
+   "team": "ATL",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 48.6,
+   "line_move": {
+    "after": -0.0,
+    "before": 0.5
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "The Seattle Times",
+     "title": "Falcons quarterback Penix is placed on IR and will miss at least 4 games with left shoulder sprain - The Seattle Times",
+     "quote": "placed on IR and will miss at least 4 games with left shoulder sprain",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRzBnbU02elRZMUE0UVl0MFllNU51MmpYRWpuOEU2cUVucnNXYlpzZlNadEwyVkxmNDl3VC1EcGNSS042OGNkNjJhV2lEQWhwOXJkck1PN0pjS1FQREJsaGFiT1JUNzlGNFhYcU5CakFfODcyVHZ2NzhIWE1hVlJDWWpDdGRnN0w3MU10VXhjNzhxcHhFOFJkUFJvWF9NR1BlNlE3a0lrVkR1R3RMSm1XWDdDVQ?oc=5",
+     "player": "Penix",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Chron",
+     "title": "Falcons quarterback Penix is placed on IR and will miss at least 4 games with left shoulder sprain - Chron",
+     "quote": "placed on IR and will miss at least 4 games with left shoulder sprain",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWFPMFBnYmxsTTlqd0Z3MXpUb0FCNXpKUDltcWhvOF9vNk8yeUdFMmZMZFNkT3dhMlZsY1M1ODlzT2M1SkstOW9oTXBPVVdyc3JHSlJ2TUk3QkJBQTNlWGprYlNRSXI4dzlBTTRNeFI1THJBdm45bWRwZDJHY3pNbnk2MUZqQWVSN2lBRi1LSkY4cE9Ja2s1WFF6dw?oc=5",
+     "player": "Penix",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T21:31+00:00",
+     "source": "google_injury",
+     "outlet": "myMotherLode.com",
+     "title": "Falcons quarterback Penix is placed on IR and will miss at least 4 games with left shoulder sprain - myMotherLode.com",
+     "quote": "Falcons quarterback Penix is placed on IR and will miss at least 4 games with left shoulder sprain",
+     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQb29RcHFjVW83a2dOTzhDRXN6Mk5OelBxOGRCNER2UlhOVFdicDlnNGdSVFBfR0RuZm83OWxiR2t3UmUycEREalFvLWx6S1JRblVuTktld3BSdnBjb3VBS21MRmpDMzZ3VndJSWc2NTBpek16YWY1Vjg5YURQTWQyY0w3QzdBanloTzI5VG9rVWdxZFZUNnNTN3VuRWJNZXFueFA1VElHazRLMksxSkJLWlAtZ2pUSjNZTTZadjlEMlYzNHJ2bVI3MU5hSlFMRnZjcGxZQWtTbWtVRXd5aXpXU3k5bjZSelE3M0N1WGpCNkhjbXRaMGw5RNIB-AFBVV95cUxQb29RcHFjVW83a2dOTzhDRXN6Mk5OelBxOGRCNER2UlhOVFdicDlnNGdSVFBfR0RuZm83OWxiR2t3UmUycEREalFvLWx6S1JRblVuTktld3BSdnBjb3VBS21MRmpDMzZ3VndJSWc2NTBpek16YWY1Vjg5YURQTWQyY0w3QzdBanloTzI5VG9rVWdxZFZUNnNTN3VuRWJNZXFueFA1VElHazRLMksxSkJLWlAtZ2pUSjNZTTZadjlEMlYzNHJ2bVI3MU5hSlFMRnZjcGxZQWtTbWtVRXd5aXpXU3k5bjZSelE3M0N1WGpCNkhjbXRaMGw5RA?oc=5",
+     "player": "Penix",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "San Francisco Chronicle",
+     "title": "Falcons quarterback Penix is placed on IR and will miss at least 4 games with left shoulder sprain - San Francisco Chronicle",
+     "quote": "Falcons quarterback Penix is placed on IR and will miss at least 4 games with left shoulder sprain",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ21fRU92SDB3azJMWXRyNmdxeFpqVGs3LWsxTHl5WDVpVXBZc1FYUXpKZm5jT0UwdzRMUUdZVzloaU5qVXo2MF9meE02N2Nzd0s4NmYxcWRCaFdFbFFzdnlPZzNnRmNtNThWbWpLeXdPX2VYMUVaZHhIYzdKdWtVSU41WWdnRXU1R3lJVERpdFIzQ0g4ck4tcWZxc2xnTDR2RWI4?oc=5",
+     "player": "Penix",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T20:23+00:00",
+   "player": "Maye",
+   "team": "NE",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 0.6,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T20:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:christopherprice.bsky.social (NE)",
+     "title": "Mike Vrabel says Barmore and Davis have a chance to play. Maye is out.",
+     "quote": "Maye is out",
+     "link": "https://bsky.app/profile/christopherprice.bsky.social/post/3n4b4rdtzqs2w",
+     "player": "Maye",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T18:23+00:00",
+   "player": "David Montgomery",
+   "team": "HOU",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 50.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "David Montgomery injury update as Texans RB ruled out for year",
+     "quote": "ruled out for year",
+     "link": "https://sports.yahoo.com/nfl/articles/david-montgomery-injury-texans-rb-181142159.html",
+     "player": "David Montgomery",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "David Montgomery out for season with foot injury in latest Texans blow",
+     "quote": "out for season with foot injury",
+     "link": "https://sports.yahoo.com/nfl/articles/david-montgomery-season-foot-injury-180115950.html",
+     "player": "David Montgomery",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "Texans\u2019 David Montgomery\u2019s season is over after injury move - ClutchPoints",
+     "quote": "season is over after injury move",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlRvTXdMUFZab2k0UlZmYWxKSl9CTldhZllmYVhISGlVeXp5YUNaVmZJbF9NY0ZKWENjTy1RWWFaN0Z1Rmw4OHFPajhKVUFpb3ZtZ09hZjBlUHZtTkxGTVZYMEx3THVuaDV1RWoxc181aXF5MVh4d2xwLW1yWmd3cFZEbUpuZTBIOWZhQmxnTHUtcVRkWkl3ZjEyMU5JS28ybTEzdQ?oc=5",
+     "player": "David Montgomery",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "David Montgomery out for season with foot injury in latest Texans blow - Yahoo Sports",
+     "quote": "out for season with foot injury",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNalFrS2pvdGYtdzU0cWdGOEtuc1pmSXNvLXdTVFF1Um1UMWFIU3RxOUpVSkFsV2c3UEtaek1udkVQUHZSQTNDdVNoTWNLNVNhUjBVU0xBbWZJUlpJWHJpX29lZkhsV3hKcDNUbUhMenU5cHJSaFdfYWZFVUhJYUdoZTlOV2NLZy00LWpGM1R6ZEQ3UQ?oc=5",
+     "player": "David Montgomery",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-10T02:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "What Texans' DeMeco Ryans Said on David Montgomery's Season-Ending Injury - Yahoo Sports",
+     "quote": "David Montgomery's Season-Ending Injury",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeWlPWm5tRnFLN1MtTlpkZVRDOGlaai1SQ0ZwdVp3LWt0dE1KODdYNThVNUFrZEpxTjdOSTJvcG1ZV2NzQzctRVRQZWdzeC1uM3hZdjdGZXAxVVo1N1FjcnM4eUtsVUdwMHVHSy1CZXVzWXp6Z3JVMWRpeC1Hemh1R3JvWWJDWm54OTFJ?oc=5",
+     "player": "David Montgomery",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T18:23+00:00",
+   "player": "Jadarian Price",
+   "team": "SEA",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_NYG_SEA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 50.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Seahawks place Jadarian Price on IR, sign Joe Mixon to practice squad",
+     "quote": "place Jadarian Price on IR",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-place-jadarian-price-on-ir-sign-joe-mixon-to-practice-squad",
+     "player": "Jadarian Price",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Seahawks place Jadarian Price on IR, sign Joe Mixon to practice squad",
+     "quote": "place Jadarian Price on IR",
+     "link": "https://sports.yahoo.com/nfl/articles/seahawks-place-jadarian-price-ir-175930207.html",
+     "player": "Jadarian Price",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T18:23+00:00",
+   "player": "Laremy Tunsil",
+   "team": "WAS",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 50.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "Quinn confirmed that LT Laremy Tunsil (torn triceps) won't be able to return during the regular season, which I reported a few weeks ago.",
+     "quote": "won't be able to return during the regular season",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4aw4sbkd22x",
+     "player": "Laremy Tunsil",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T18:23+00:00",
+   "player": "Antonio Williams",
+   "team": "WAS",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 50.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "Quinn said CB Amik Robertson (ankle) will return to practice this week. Sounds optimistic about his changes of playing Sunday. WR Brandon Ai",
+     "quote": "will be out again this week",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4avkvg7rs2x",
+     "player": "Antonio Williams",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T18:23+00:00",
+   "player": "Larry Borom",
+   "team": "DET",
+   "signal": "will_start",
+   "qb": false,
+   "game_id": "2026_14_TEN_DET",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 50.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "NDTV Sports",
+     "title": "Detroit Lions Quarterback Jared Goff Trusts Larry Borom To Replace Injured Penei Sewell - NDTV Sports",
+     "quote": "Trusts Larry Borom To Replace Injured Penei Sewell",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYk0wb3pwWVFYS2dQSmlETTBUNFVxWUZCc2JrLWZhcWMzM1E3VWJ5d1JuSV9hWU4xQ2V2ZThJU21ZOS1JUzdtM2pFWUFyOXhuaDJ5YkJTV0RsQUJXdnV1c1VFcTl5MjR1cGFFYU04dkNEWmNJYUNQcmVIZjRwSUN0Mk1JdzA0SGpJdlZta0l2b0dRYTc4bkJvZTdHTEltRGQ0UUVoaGdwR3ZnOVpTaDlGczZETDNtM3l0U2wtV3lUVVdESGZpY2c?oc=5",
+     "player": "Larry Borom",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-10T13:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Larry Borom has 'chip on my shoulder' for return to Lions starting OL, Lions confident no drop off coming in Penei Sewell\u2019s absence www.free",
+     "quote": "return to Lions starting OL",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n4cwzempkc22",
+     "player": "Larry Borom",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T17:24+00:00",
+   "player": "David Montgomery",
+   "team": "HOU",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 51.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T17:24+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Injury Central",
+     "title": "Texans RB David Montgomery Out for Season With Foot Injury, Placed on Injured Reserve - Sports Injury Central",
+     "quote": "Out for Season With Foot Injury, Placed on Injured Reserve",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VSXNxeE1GdjFCc25kRDMzSHRPYVdLRmdILXFlTFJNUHo5YTJ1LXpZSUU2RjRzMU1kMzE4dDlkNmhPVE00WUJoVUMtQjJ6cXZOVHF2NFhDdU1YT3VwQktNYXFjZDJaUWVIemtNc2laTXJsTnNs?oc=5",
+     "player": "David Montgomery",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T17:24+00:00",
+     "source": "google_injury",
+     "outlet": "RotoBaller",
+     "title": "David Montgomery Placed on IR With Season-Ending Foot Injury - NFL News | Fantasy Football - RotoBaller",
+     "quote": "Placed on IR With Season-Ending Foot Injury",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQb3JoUmtjeXRHOGtyX3RGbGtvOXBfWFdzY0E0al9SQlRkTDFoQ1NpVkl4WkRJRWxyZTlXMFhiWDQ1NkJ1VG1Lemd4MDc3UXJ4Y3RlVUxDMzV5a2JMeDZUQnItOHdlZ0xscnlBYmdmdGRROHhmYjdWT2lmczl6YmJKTlZhbU8yYV9GVUdPVkt2d2pqSzhIS2NvcGx0NHk2aE9ZWGRYb2xiQQ?oc=5",
+     "player": "David Montgomery",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T17:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Texans place David Montgomery on IR with season-ending foot injury",
+     "quote": "Texans place David Montgomery on IR with season-ending foot injury",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-place-david-montgomery-on-ir-with-season-ending-foot-injury",
+     "player": "David Montgomery",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Texans place RB David Montgomery on injured reserve with foot injury - ESPN",
+     "quote": "place RB David Montgomery on injured reserve with foot injury",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHV2bGV5TnRiS3A2MEl3WUhMR2hKMDBiN0VCTll6MW9pZWZ5em1XQi15QVoydEU3QkFtd2M5Z29yRFM3VzdRZVI2Y21GbjlxOVBtZDUtZEFORVBSYmxVeU9BaWFWMUM4bEpsVnBHRW1CWWlncXJGNjh0Q1laUG1ONVdCRzVvcnR6MjBsVE5PUWEycGEzM2s4?oc=5",
+     "player": "David Montgomery",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Illustrated",
+     "title": "Fantasy Football Injury Update: David Montgomery Placed on Season-Ending IR, Sets up Woody Marks for RB 1 Role - Sports Illustrated",
+     "quote": "Placed on Season-Ending IR",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVUFuUzF5UmVtSUdKTG02dll1MFFXM205NUp5LWlNSUhrb2NvNnJvQUVtbk03UFItNFRyNnBLSXdsZWVxZDh3Y2N6SkJUczhERDExTXQ0V180RWlSOGJwdUJiQjJCSEs5VHNNVERtS0gtTmVlQ0p6OTA1M3N4RkdpNXZwcE1WWnZFajZRWWVESnBpMElCSEczVXV5TVlsZkdoMjNZcmdMUkFhWU5aVGhfNl9DREw2dENwQ0JMYy1lV3RXRHNzMXBIWWdjT3o1MTRCLWZnY29BVTI1dERpOWc?oc=5",
+     "player": "David Montgomery",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T21:31+00:00",
+     "source": "google_injury",
+     "outlet": "LancasterOnline",
+     "title": "Texans place David Montgomery on injured reserve with a season-ending foot injury - LancasterOnline",
+     "quote": "place David Montgomery on injured reserve with a season-ending foot injury",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQk9BeG1aUUZSYlpHOTl3OTVsMkhfWklxNWxqNlF4MExJcHJ6TE9vT2Y3OUd5eWNEdnN4Y284VTQ4THJKVV9vODVYY3RTdXZHeUtTdGJGV1RCOFJuaTJNWU02UEQ3Z0FRZ2pjTDVOeU1SRVhSS0VPMkdlN2F0Q193MEx5WmxhOFBJQkp4dWwyQmNYTF9xUVpzQ1BITE94NDE0UDEzclE4V2JlZklrNnlpSUtJUXNqUFo2WUVqMzBscW80WXFlb0VXbVZwdjZteWZVbEtXYlZWcWtoSTUtTWZmZTRrZDZMQjU3N3I0S2lGV0hMejRrVGh6dmJuVGtEcWs?oc=5",
+     "player": "David Montgomery",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-10T00:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Texans Place RB Montgomery on IR With Season-Ending Foot Injury",
+     "quote": "Houston's starting RB now heads to Injured Reserved to end his 2026 season",
+     "link": "https://sports.yahoo.com/nfl/articles/texans-place-rb-montgomery-ir-000259305.html",
+     "player": "David Montgomery",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-10T02:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Texans Place RB Montgomery on IR With Season-Ending Foot Injury - Yahoo Sports",
+     "quote": "Place RB Montgomery on IR With Season-Ending Foot Injury",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHlVdU5jQWtTVnVaTWhHSEQ4bFJYZkQ1YkN2bldZWTh6WnFsY3V2eDB5eDBWTTNpZXBmSWgxdUNjTkR3QnN1VU5TYTRtU2dOUk1wdmRhdmRTb0MxdHMxa1A1MjV1cnFXd0Zad2ZneDNDa2tiSlpIU1dQSkRxQ2xQOERQWnVPcVZBN0E?oc=5",
+     "player": "David Montgomery",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T17:24+00:00",
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_KC_CIN",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 51.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T17:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Tee Higgins Injury Update: Bengals WR \u201cExpected to Play\u201d Week 14 - Yahoo Sports",
+     "quote": "Bengals WR \"Expected to Play\" Week 14",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2Z4dlB4X1ktcFpycksxUEU0c1ltMl9RWS1kSjg0V0ZRZ2J3WWRaYkRLS3FDOGgwUnlDUWhMUE1pZVdaMlY1NndldVByN2lVRk4zYXJndjJ4OHFrOWlTVFJYV2VESHhSOHNtU2UxZ3RmT1duYnJSeUJpVTAzLXlkQ213LWNWdGpoQUE?oc=5",
+     "player": "Tee Higgins",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T15:23+00:00",
+   "player": "Andrew Thomas",
+   "team": "NYG",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_NYG_SEA",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 53.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T15:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Giants' Andrew Thomas Getting Healthy at Just the Right Time for Playoff Push https://www.si.com/nfl/giants/onsi/giants-andrew-thomas-groin-",
+     "quote": "Getting Healthy at Just the Right Time for Playoff Push",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n4ao62yr4x2m",
+     "player": "Andrew Thomas",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-09T15:23+00:00",
+   "player": "Emanuel Wilson",
+   "team": "SEA",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_NYG_SEA",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 53.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-09T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Snap Reactions: Seahawks RB Emanuel Wilson makes most of first offensive snaps since October",
+     "quote": "makes most of first offensive snaps since October",
+     "link": "https://sports.yahoo.com/nfl/articles/snap-reactions-seahawks-rb-emanuel-150000253.html",
+     "player": "Emanuel Wilson",
+     "signal": "returning"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-09T12:23+00:00",
    "player": "Abdul Carter",
@@ -647,6 +1576,16 @@
      "link": "https://sports.yahoo.com/nfl/articles/jets-activate-david-onyemata-190932431.html",
      "player": "David Onyemata",
      "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-09T17:24+00:00",
+     "source": "team_sites_4",
+     "outlet": "New York Jets",
+     "title": "Jets Activate DT David Onyemata from Injured Reserve - New York Jets",
+     "quote": "Jets Activate DT David Onyemata from Injured Reserve",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQczR5Q2czR0lmUlpVZUlXM2pNOWxPb1BabEVnQUNWQ0paY0hjbHBMcHVmZENqYWZ1RGpaVjZOc3hwUm1lWHBXbUlqMEpIOVc1Sm56V3dyU3FTYjRMcTNEWlZpUGtJS19GUUlSVS1sZVFRSlgycGNUcUJZTUg2RENMcVUzZjVxdFJaVTVQVmZjVTFOTndOMW11c2VMT2M?oc=5",
+     "player": "David Onyemata",
+     "signal": "returning"
     }
    ]
   },
@@ -755,6 +1694,16 @@
      "title": "NFL news roundup: Vikings LB Andrew Van Ginkel to undergo season-ending shoulder surgery; Seahawks sign 2-time Pro Bowl RB Joe Mixon - NFL.com",
      "quote": "Vikings LB Andrew Van Ginkel to undergo season-ending shoulder surgery",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObktOTFpva0hlc0RMVU9KcWVrazQxblpQZTdzdFc1VFRkVWZ1REhJQ1UxU2hPbklsbjJZSVZuVEhISWtyWGdKdE05THlKNmJ6a0hlbHZmbDRlRVMwaHBNQ2d4cURnQ1pfVmNtMXhJeERfcklYMlR6THhXblU0WEF1OU56S1haQXk4SGc?oc=5",
+     "player": "Andrew Van Ginkel",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T21:20+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Isaiah Rodgers, Myles Price and Andrew Van Ginkel are all out for the Vikings tomorrow night, while Blake Cashman is questionable to return.",
+     "quote": "Isaiah Rodgers, Myles Price and Andrew Van Ginkel are all out for the Vikings tomorrow night",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4b7zugtyj2c",
      "player": "Andrew Van Ginkel",
      "signal": "out"
     }
@@ -976,6 +1925,16 @@
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVHFIUXhZSHVOT00xSV94Z21LaGt4OEFValFQazZqMWx5Q0dIUXhnV0hvc0hRY3EyZUxyc2dDcGJ5ZFRTT0hPUnZ4bi02MjYxLS15b0tRSTRKT0JidjYtY3VBa3FKay04Ty04bWU0VUdKTEJ3T01wQnRBcnVoZVVScUZWemxuRzMwX0tWN0hVaF9zUTVSZVQzZmdjWlVKSi0tU3hWSHR3c3B3VlRsTWx1dHVhbGNFS2l2Z1RGalotaUpyMW9pVm1rNlNKUFZSUWs?oc=5",
      "player": "Brock Bowers",
      "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-09T20:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Brock Bowers is practicing, Maxx Crosby is not",
+     "quote": "Star tight end returns after missing two games",
+     "link": "https://sports.yahoo.com/nfl/articles/brock-bowers-practicing-maxx-crosby-195751328.html",
+     "player": "Brock Bowers",
+     "signal": "returning"
     }
    ]
   },
@@ -1145,6 +2104,46 @@
      "title": "Patriots sign veteran quarterback, add depth with Drake Maye out - MassLive.com",
      "quote": "add depth with Drake Maye out",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1ljV0ZBOW5zRHZONDdqcHNiMWRzcmxxdllkank5aUdTZS1CdFotbUFLcFJDc2NaOGt3V0hqeFN6MDlTc1lVaUpBMno4V2xrZkEwRWxWRWJwdXg0TUJkWTFLQnlCeHk5U2VfZTMtLWJlSGdpV0dVZXFXQXBFOHZhamd3b09mZnc?oc=5",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T21:20+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:andrewcallahan.bsky.social (NE)",
+     "title": "This is big. The #Patriots have cleared everyone to play tomorow vs. Minnesota except for Drake Maye.",
+     "quote": "cleared everyone to play tomorow vs. Minnesota except for Drake Maye",
+     "link": "https://bsky.app/profile/andrewcallahan.bsky.social/post/3n4ba3navv226",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T21:20+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:christopherprice.bsky.social (NE)",
+     "title": "Patriots Injury Report OUT QB Drake Maye - Fibula (DNP) DOUBTFUL None QUESTIONABLE None",
+     "quote": "OUT QB Drake Maye - Fibula (DNP)",
+     "link": "https://bsky.app/profile/christopherprice.bsky.social/post/3n4ba47dw7c23",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-10T11:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Is there a Thursday Night Football game tonight? NFL Week 14 schedule",
+     "quote": "Drake Maye broke his leg",
+     "link": "https://sports.yahoo.com/nfl/articles/thursday-night-football-game-tonight-110214648.html",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-10T12:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "What happened to Drake Maye? Latest on Patriots QB&#39;s injury, potential return date",
+     "quote": "Drake Maye is nearly four weeks into his recovery from a fractured fibula",
+     "link": "https://sports.yahoo.com/nfl/articles/happened-drake-maye-latest-patriots-114548804.html",
      "player": "Drake Maye",
      "signal": "out"
     }
@@ -2112,6 +3111,16 @@
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUE05V0hHV1VoYnh2TmZwRTA0Nk56ZDBhaXd5MkRnbnlpSVRTek43dnFuUEl4WlpOUUl2eWh2R3p1THc4S0V4dENEQklZWUxZaUMyd1ltdE8xeURxSTZIYXVqb3IxejFvWksyaGZ6cTFxVGF3N2dQQUpOTU1yM2QwMWJyemVPWHZGaTBuNHUwZFNwRVd2ODEzX2JxYjU0OVVzN1RMNTJn?oc=5",
      "player": "Penei Sewell",
      "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "NDTV Sports",
+     "title": "Detroit Lions Quarterback Jared Goff Trusts Larry Borom To Replace Injured Penei Sewell - NDTV Sports",
+     "quote": "Injured Penei Sewell",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYk0wb3pwWVFYS2dQSmlETTBUNFVxWUZCc2JrLWZhcWMzM1E3VWJ5d1JuSV9hWU4xQ2V2ZThJU21ZOS1JUzdtM2pFWUFyOXhuaDJ5YkJTV0RsQUJXdnV1c1VFcTl5MjR1cGFFYU04dkNEWmNJYUNQcmVIZjRwSUN0Mk1JdzA0SGpJdlZta0l2b0dRYTc4bkJvZTdHTEltRGQ0UUVoaGdwR3ZnOVpTaDlGczZETDNtM3l0U2wtV3lUVVdESGZpY2c?oc=5",
+     "player": "Penei Sewell",
+     "signal": "injured_reserve"
     }
    ]
   },
@@ -2369,6 +3378,16 @@
      "title": "Falcons make urgent Michael Penix Jr., Andy Dalton move after injury - Yahoo Sports",
      "quote": "Falcons make urgent Michael Penix Jr., Andy Dalton move after injury",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUZibVgxYjhveUNwNTBJeHE2cHNMSkF5OGhndGIzR1puc0V4QzFrY05HZEo4QkRxWjZYTnM1Y2ZGcEthZzNhejN5aXloSUxyN1pscDZDNEJNWTN5ak5qQ1Etc0k3NUo1bnZqZmt1NXZoczliODNaMnF4UFhaUF9yQWpPb2JPOUNaLWxCWg?oc=5",
+     "player": "Michael Penix Jr.",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-09T17:24+00:00",
+     "source": "google_qb",
+     "outlet": "UPI.com",
+     "title": "Atlanta Falcons place quarterback Michael Penix Jr. on injured reserve - UPI.com",
+     "quote": "place quarterback Michael Penix Jr. on injured reserve",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR3RHNU13QlF3eFMxalRjZEJFUlVtTzk2Q1FNaEVaY2d3aDNoaVNhSkVqQjVfdDIySWhsYlNkczRpd2ppbDVJUG5ZaVRvWDMtS2NhTzNINksybzc0Qlc5WHBmOFJiYk1acThGalFnRUptT3Z3MGFWT1RVcGRfUkhNVkVOeUxEOGxsN3hzb3FSeVJGeU1pcjI4cXI3NWs1aEh2aWQ2TFBpSzBjZw?oc=5",
      "player": "Michael Penix Jr.",
      "signal": "injured_reserve"
     }
@@ -2651,6 +3670,16 @@
      "title": "Cleveland Browns may have lost their one irreplaceable player",
      "quote": "Carson Schwesinger's injury will impact Cleveland's defense in multiple ways",
      "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-may-lost-one-230329473.html",
+     "player": "Carson Schwesinger",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-10T00:23+00:00",
+     "source": "team_sites_1",
+     "outlet": "Cleveland Browns",
+     "title": "Browns place LB Carson Schwesinger on injured reserve, sign TE Zaire Mitchell-Paden to active roster - Cleveland Browns",
+     "quote": "place LB Carson Schwesinger on injured reserve",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlg4dzAzdWVpS2M0NkRoLVpXNTB0WkY0VEJvVFUyd1VzZDNVZ0pSVnV5Y193aEVod0ZwdGIzVm5JUUZVWUxGc25BYWdoWEduR3FMaTgwcWlyMmFTZnVqRVRJNUIzQzYtMmw4YUZ4eTg2eTQwcG5jcWlLUGNCNU9jdGwyRUxTcnZyazFxN08wVHFCeEFT?oc=5",
      "player": "Carson Schwesinger",
      "signal": "injured_reserve"
     }
@@ -3051,6 +4080,26 @@
      "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n45wpq3xns2a",
      "player": "Penei Sewell",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Lions sign OL Devin Cochran to 53-man roster",
+     "quote": "With Penei Sewell out for an extended period",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-sign-ol-devin-cochran-to-53-man-roster",
+     "player": "Penei Sewell",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-09T19:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Lions sign OL Devin Cochran to 53-man roster",
+     "quote": "With Penei Sewell out for an extended period",
+     "link": "https://sports.yahoo.com/nfl/articles/lions-sign-ol-devin-cochran-181233912.html",
+     "player": "Penei Sewell",
+     "signal": "out"
     }
    ]
   },
@@ -3251,6 +4300,56 @@
      "title": "Falcons make urgent Michael Penix Jr., Andy Dalton move after injury - Yahoo Sports",
      "quote": "Falcons make urgent Michael Penix Jr., Andy Dalton move after injury",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORUZibVgxYjhveUNwNTBJeHE2cHNMSkF5OGhndGIzR1puc0V4QzFrY05HZEo4QkRxWjZYTnM1Y2ZGcEthZzNhejN5aXloSUxyN1pscDZDNEJNWTN5ak5qQ1Etc0k3NUo1bnZqZmt1NXZoczliODNaMnF4UFhaUF9yQWpPb2JPOUNaLWxCWg?oc=5",
+     "player": "Andy Dalton",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-09T17:24+00:00",
+     "source": "google_qb",
+     "outlet": "CBS News",
+     "title": "Atlanta Falcons place quarterback Michael Penix Jr. on injured reserve, Dalton set to start - CBS News",
+     "quote": "Dalton set to start",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYkM2dTQ1RFlZYzRlUFdzdF92bEE5N0tUVkpTcnQzd2tXNjFBOERBb29NbzBTTXI2MlJCTWpnNVlHenpHd0ZGa3RBQVZiaXZfd1puaWpRTlpZLXBfdlRITEc1dkxtdEVLU1lQNGRIR0tyT2JNeXRFN1RURmFLVGVlRTQzdGpDNFZpRjFPZk5GN0NLQnpQdzJ0X3pUbDQyUzlKazZoVm5DZWJCS20wNzFYRi1PMkdUbU5UWGlRcnUzNDhSbC1Wcmc?oc=5",
+     "player": "Andy Dalton",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-09T17:24+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Michael Penix Jr. avoids surgery, but still lands on IR likely ending his season",
+     "quote": "Andy Dalton will start this week against the Browns with Penix out",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/michael-penix-jr-avoids-surgery-but-still-lands-on-ir-likely-ending-his-season-164536302.html",
+     "player": "Andy Dalton",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-09T18:23+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Former Eagles QB Andy Dalton set to start for Falcons with Penix on IR - Yahoo Sports",
+     "quote": "set to start for Falcons with Penix on IR",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTTVLR0M4b0cxQzdDZXU1SExfM0NRTHVmcTNiNUV0RS15VjJzQm1HVFJxejNCNDg4cHpYS1pvOWNkSGh2akFtN1k2MFczRU1HSE1hMW90dGM2djcwUnhMLUpjV0NfdDRTVGo0azcwdUJGMFRqbVNZTHhjWTJrS0Y0S09NWUdDUkJm?oc=5",
+     "player": "Andy Dalton",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-09T22:23+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Andy Dalton takes over as Atlanta Falcons starting quarterback - Yahoo Sports",
+     "quote": "Andy Dalton takes over as Atlanta Falcons starting quarterback",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV25WQ05OTkVqa0FrRm43TTBQRWNaSmFXV2NRaXJTbG1mZTZJVWI4UEhDRmlPWGdpZEdUMzRFTE5jUkc5NDhzaENqZDNpNzRJZ1UxZmhHNEItTUJYOTgxMzBUSi10b1BnY1hyZXpyclJ2SW1NQWNmMVdORGVoOGNMcVZQWTdKVWJoTThJ?oc=5",
+     "player": "Andy Dalton",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-09T23:23+00:00",
+     "source": "google_qb",
+     "outlet": "Touchdown Wire",
+     "title": "Andy Dalton takes over as Atlanta Falcons starting quarterback - Touchdown Wire",
+     "quote": "Andy Dalton takes over as Atlanta Falcons starting quarterback",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0duR2k2SnFiYlFfZTVDZ21OT3N0ekUyQ1JpclZFaEtDelM4SGk4bmlmbU9WNHhsVXVtdjlvZUg3MTBhWGVzRy1FN0lmSFNvQjBtOVc1QU8wblZVLW5fRFRnVjRDWThvZEdRZzVBY3V0cTZKakdDWTFnSER1dC1ya2p1SU44YmRWYmpJVWtiNnhZNHlvUTVmcTduTmdxMHpmS0N4LVRwOWl2RXpFR1hNeHhB?oc=5",
      "player": "Andy Dalton",
      "signal": "will_start"
     }
