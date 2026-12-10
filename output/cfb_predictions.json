@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T17:31+00:00",
+ "generated_at": "2026-12-10T18:33+00:00",
  "season": 2026,
- "odds_checked_at": "2026-12-10T17:31+00:00",
+ "odds_checked_at": "2026-12-10T18:32+00:00",
  "model": {
   "n_games_fit": 5252,
   "note": "Model spreads are display only (no model rule passed its holdout). College bets come only from price rules: shop-vs-sharp (spreads, totals, moneylines vs Pinnacle) and the moneyline price track."
@@ -181,7 +181,7 @@
     "gust_mph": 13.6,
     "temp_f": 47.1,
     "precip_in": 0.0,
-    "hours_before": 50.5
+    "hours_before": 49.4
    }
   },
   {
@@ -210,7 +210,7 @@
     "n_books": 19,
     "pinnacle": {
      "spread": -7.0,
-     "home_prob": 0.7315,
+     "home_prob": 0.7297,
      "total": 53.5
     },
     "best_ml": {
@@ -255,9 +255,9 @@
        "price": -115,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": 0.0196,
+       "edge": 0.0139,
        "grade": "B",
-       "p_win": 0.5454,
+       "p_win": 0.5423,
        "p_push": 0.0
       },
       "away": {
@@ -265,10 +265,10 @@
        "price": -108,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0649,
+       "edge": -0.0591,
        "grade": "C",
-       "p_win": 0.4546,
-       "p_push": 0.0594
+       "p_win": 0.4577,
+       "p_push": 0.0595
       }
      },
      "ml": {
@@ -277,9 +277,9 @@
        "price": -275,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0026,
+       "edge": -0.005,
        "grade": "C",
-       "p_win": 0.7315,
+       "p_win": 0.7297,
        "p_push": 0.0
       },
       "away": {
@@ -287,9 +287,9 @@
        "price": 235,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.1004,
+       "edge": -0.0944,
        "grade": "C",
-       "p_win": 0.2685,
+       "p_win": 0.2703,
        "p_push": 0.0
       }
      },
@@ -317,7 +317,7 @@
      }
     },
     "sharp": {
-     "mu_m": 8.92,
+     "mu_m": 8.8,
      "pin_spread": -7.0,
      "mu_t": 54.02,
      "pin_total": 53.5,
@@ -357,7 +357,7 @@
     "gust_mph": 13.0,
     "temp_f": 46.7,
     "precip_in": 0.0,
-    "hours_before": 125.0
+    "hours_before": 123.9
    }
   },
   {
@@ -728,7 +728,7 @@
     "gust_mph": 14.5,
     "temp_f": 74.2,
     "precip_in": 0.0,
-    "hours_before": 190.5
+    "hours_before": 189.4
    }
   }
  ],
@@ -2218,13 +2218,81 @@
   "track": "cfb_shop",
   "mode": "shadow",
   "rules_version": 4,
-  "new": [],
+  "new": [
+   {
+    "id": "cfbshop:8530fca72fafd8feddc42d15f3300f63:total:over:v4",
+    "track": "cfb_shop",
+    "rules_version": 4,
+    "placed_at": "2026-12-10T18:33+00:00",
+    "event_id": "8530fca72fafd8feddc42d15f3300f63",
+    "season": 2026,
+    "kickoff_utc": "2026-12-16T02:00:00+00:00",
+    "home": "Buffalo Bulls",
+    "away": "North Texas Mean Green",
+    "gameday": "2026-12-16",
+    "units": 1.0,
+    "status": "open",
+    "your_book": true,
+    "market": "total",
+    "side": "over",
+    "team": "Over",
+    "point": 56.5,
+    "price": -105,
+    "book": "FanDuel",
+    "book_key": "fanduel",
+    "edge": 0.0209,
+    "p_win": 0.5229,
+    "p_push": 0.0,
+    "kelly_pct": 0.55,
+    "sharp": {
+     "mu_m": -13.01,
+     "pin_spread": 11.0,
+     "mu_t": 58.42,
+     "pin_total": 58.0,
+     "q_ml": 0.2
+    }
+   }
+  ],
   "books": [
    "draftkings",
    "fanduel",
    "espnbet"
   ],
-  "open": [],
+  "open": [
+   {
+    "id": "cfbshop:8530fca72fafd8feddc42d15f3300f63:total:over:v4",
+    "track": "cfb_shop",
+    "rules_version": 4,
+    "placed_at": "2026-12-10T18:33+00:00",
+    "event_id": "8530fca72fafd8feddc42d15f3300f63",
+    "season": 2026,
+    "kickoff_utc": "2026-12-16T02:00:00+00:00",
+    "home": "Buffalo Bulls",
+    "away": "North Texas Mean Green",
+    "gameday": "2026-12-16",
+    "units": 1.0,
+    "status": "open",
+    "your_book": true,
+    "market": "total",
+    "side": "over",
+    "team": "Over",
+    "point": 56.5,
+    "price": -105,
+    "book": "FanDuel",
+    "book_key": "fanduel",
+    "edge": 0.0209,
+    "p_win": 0.5229,
+    "p_push": 0.0,
+    "kelly_pct": 0.55,
+    "sharp": {
+     "mu_m": -13.01,
+     "pin_spread": 11.0,
+     "mu_t": 58.42,
+     "pin_total": 58.0,
+     "q_ml": 0.2
+    }
+   }
+  ],
   "recent_graded": [
    {
     "id": "cfbshop:4c15d7c4261fa1d8b75615a46d4d2ea7:total:under:v4",
