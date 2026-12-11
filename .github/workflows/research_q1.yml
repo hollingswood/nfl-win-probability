@@ -1,0 +1,35 @@
+name: Research - 1Q totals probe
+
+# scripts/research/q1/probe.py (2026-12-11): live = totals_q1 for the next 8 days (~1-2 credits per game);
+# historical = ONE historical event call to see whether the backfill endpoint carries totals_q1 (~11 credits).
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: "live or historical"
+        required: true
+        default: "live"
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run stage
+        run: python scripts/research/q1/probe.py ${{ inputs.stage }}
+        env:
+          PYTHONPATH: src
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+      - name: Save
+        if: always()
+        run: bash scripts/push_results.sh "Research - 1Q probe ${{ inputs.stage }}" history/q1 history/odds_credits.json
