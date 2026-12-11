@@ -130,6 +130,7 @@ predictions.json. Never report a betting edge from in-sample or tuned-on-holdout
   college ML track, all college, all A+, everything, ordinary NFL; compared with singles on the SAME weeks
   (round_robin_matched.py): only 4 of 315 formats pass, all college A+ top-5/6 on 3-6 weeks = chance. A+ parlays raise
   CLV-implied ROI (2 legs ~2x singles) but drawdowns 2-5x.
+  1Q totals 2026-12-11 (output/research/q1/q1_report.md, pre-registered): 1Q = ~20% of the full-game total, stable 2012-26, no team/game feature; DK/FD 1Q unders hit 52.3% at ~-112 (blanket -1.2% ROI, CLV -3.8%); model and same-point-shop under rules FAIL (too few bets / t < 2). Lead for a NEW prereg only: FanDuel 1Q OVER same-point shop (+1.5% CLV, 24 bets, post hoc).
 - Spread CLV must use closing PRICES (spread_bets.closing_margins / edge_lab.closing_fair), never spread_line alone.
 - Leads to paper-track: moneyline v2 (live), Tuesday forecast-wind unders (needs totals odds + logged forecast), hourly price checks.
 - Measure "favorites early, dogs late" from history/odds_*.json once ~6 weeks of snapshots exist
