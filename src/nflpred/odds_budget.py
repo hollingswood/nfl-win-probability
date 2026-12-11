@@ -66,12 +66,15 @@ def status(hist: Path = HIST, now: datetime | None = None, update: bool = False)
         start = next_renewal(start)
     end = next_renewal(start)
     days = max(0.25, (now - start).total_seconds() / 86400)
-    per_day = used / days
+    # one-off research spend this cycle (e.g. a historical backfill) counts as used but not in the daily pace,
+    # so a backfill doesn't flip the throttle to 'tight' for the rest of the month (2026-12-11: 1Q backfill)
+    one_off = sum(int(x.get("credits", 0)) for x in st.get("one_off", []))
+    per_day = max(0, used - one_off) / days
     proj = used + per_day * max(0.0, (end - now).total_seconds() / 86400)
     tier = "critical" if left < 0.04 * plan else "tight" if (left < 0.15 * plan or (days >= 3 and proj > plan)) else "ok"
     out = {"plan": plan, "used": used, "left": left, "used_pct": round(used / plan, 3) if plan else None,
            "per_day": round(per_day), "projected": round(proj), "cycle_start": start.isoformat(timespec="minutes"),
-           "renews": end.isoformat(timespec="minutes"), "tier": tier, "checked_at": now.isoformat(timespec="minutes")}
+           "renews": end.isoformat(timespec="minutes"), "tier": tier, "one_off": one_off, "checked_at": now.isoformat(timespec="minutes")}
     if update:
         st.update(cycle_start=out["cycle_start"], last_used=used, last=out)
         (hist / "odds_budget_state.json").write_text(json.dumps(st, indent=1))

@@ -201,9 +201,131 @@ def live_stage():
     return df
 
 
+# ================================================================== market test (pre-registered: q1_prereg.json)
+BET_BOOKS = ("draftkings", "fanduel")
+
+
+def quotes(seasons) -> pd.DataFrame:
+    """1Q total quotes with implied means, the model fair, same-point leave-one-out no-vig, close consensus, result."""
+    fit = json.loads((OUT / "q1_fit.json").read_text())
+    b, dist = fair(fit)
+    fr = [D._read(ROOT / "data" / "historical_odds" / "derivatives" / f"totals_q1_{s}.csv.gz", s) for s in seasons]
+    q = pd.concat(fr, ignore_index=True)
+    q = q[q.market == "totals_q1"].copy()
+    q["snap"] = np.where((q.commence - q.requested_ts).dt.total_seconds() < 3 * 3600, "close", "early")
+    ok = (q.over_price.between(-300, 250) & q.under_price.between(-300, 250)
+          & (q.over_price.abs() >= 100) & (q.under_price.abs() >= 100) & q.point.between(3, 20))
+    q = q[ok].copy()
+    q["overround"] = D.imp(q.over_price) + D.imp(q.under_price)
+    q = q[(q.overround > 1.0) & (q.overround < 1.15)].copy()
+    q["q_over"] = D.imp(q.over_price) / q.overround
+    q["x"] = q.point.astype(float)
+    g = D.load_games()
+    g = g[g.season.isin(seasons)]
+    q = D.attach_fg(q, D.fg_fair(list(seasons)), g)
+    q["S_ref"], q["T_ref"] = q.S_sharp.fillna(q.S_all), q.T_sharp.fillna(q.T_all)
+    q = q[q.T_ref.notna()].copy()
+    q["imean"] = np.nan
+    for xv in q.x.unique():
+        s_ = (q.x == xv).values
+        q.loc[s_, "imean"] = dist.implied_mean(q.x.values[s_], q.q_over.values[s_])
+    q["model_mean"] = mu_of(b, q.S_ref.fillna(0), q.T_ref)
+    key = ["event_id", "requested_ts"]
+    # same-point leave-one-out no-vig median of OTHER books (U2)
+    q["nv_ex"], q["n_ex"] = np.nan, 0
+    for k, idx in q.groupby(key + ["x"]).indices.items():
+        v = q.q_over.values[idx]
+        if len(v) > 1:
+            q.iloc[idx, q.columns.get_loc("nv_ex")] = [np.median(np.delete(v, i)) for i in range(len(v))]
+            q.iloc[idx, q.columns.get_loc("n_ex")] = len(v) - 1
+    c = q[q.snap == "close"].groupby("game_id").imean.median().rename("close_cons")
+    q = q.merge(c, on="game_id", how="left")
+    h = games()[["game_id", "p1"]]
+    q = q.merge(h, on="game_id", how="left")
+    # under-side numbers
+    gt, eq = dist.p_gt_eq(q.model_mean.values, q.x.values)
+    d_u = D.dec(q.under_price.values)
+    q["ev_model"] = (1 - gt - eq) * d_u + eq - 1
+    q["ev_shop"] = (1 - q.nv_ex) * d_u - 1                        # same point: pushes cancel in a two-way no-vig
+    gtc, eqc = dist.p_gt_eq(q.close_cons.fillna(q.model_mean).values, q.x.values)
+    q["clv"] = np.where(q.close_cons.notna(), (1 - gtc - eqc) * d_u + eqc - 1, np.nan)
+    q["units"] = np.where(q.p1 < q.x, d_u - 1, np.where(q.p1 == q.x, 0.0, -1.0))
+    # over side (control)
+    d_o = D.dec(q.over_price.values)
+    q["ev_model_o"] = gt * d_o + eq - 1
+    q["ev_shop_o"] = q.nv_ex * d_o - 1
+    q["clv_o"] = np.where(q.close_cons.notna(), gtc * d_o + eqc - 1, np.nan)
+    q["units_o"] = np.where(q.p1 > q.x, d_o - 1, np.where(q.p1 == q.x, 0.0, -1.0))
+    return q
+
+
+def pick(q, books, side="under"):
+    o = "" if side == "under" else "_o"
+    z = q[q.book.isin(books) & q.p1.notna()].copy()
+    out = {}
+    c = z[z.snap == "close"]
+    # U0: every game, better allowed price at the close (higher decimal under; then the higher point)
+    c0 = c.assign(dd=D.dec(c.under_price if side == "under" else c.over_price),
+                  pt=c.x if side == "under" else -c.x).sort_values(["pt", "dd"], ascending=False)
+    out["U0_blanket"] = c0.drop_duplicates("game_id")
+    m = z[z[f"ev_model{o}"] >= 0.02].copy()
+    m["so"] = (m.snap == "close").astype(int)
+    out["U1_model"] = m.sort_values(["so", f"ev_model{o}"], ascending=[True, False]).drop_duplicates("game_id")
+    s2 = c[(c.n_ex >= 3) & (c[f"ev_shop{o}"] >= 0.01)]
+    out["U2_shop"] = s2.sort_values(f"ev_shop{o}", ascending=False).drop_duplicates("game_id")
+    s3 = s2[s2[f"ev_model{o}"] >= 0]
+    out["U3_model_and_shop"] = s3.sort_values(f"ev_shop{o}", ascending=False).drop_duplicates("game_id")
+    return out
+
+
+def summarize(bets: pd.DataFrame, side="under"):
+    o = "" if side == "under" else "_o"
+    n = len(bets)
+    if not n:
+        return {"n": 0}
+    cl = bets[f"clv{o}"].dropna()
+    u = bets[f"units{o}"]
+    se_u = u.std() / math.sqrt(n) if n > 1 else float("nan")
+    return {"n": n, "clv": round(float(cl.mean()), 4), "clv_t": round(float(cl.mean() / (cl.std() / math.sqrt(len(cl)))), 2)
+            if len(cl) > 1 and cl.std() > 0 else None, "roi": round(float(u.mean()), 4), "roi_se": round(float(se_u), 4),
+            "w_l_p": [int((u > 0).sum()), int((u < 0).sum()), int((u == 0).sum())],
+            "avg_line": round(float(bets.x.mean()), 2), "books": bets.book.value_counts().to_dict()}
+
+
+def market_stage(name, seasons):
+    path = OUT / f"q1_{name}.json"
+    if name == "holdout":
+        import os
+        if os.environ.get("Q1_HOLDOUT") != "I_HAVE_REGISTERED":
+            raise SystemExit("holdout runs once: set Q1_HOLDOUT=I_HAVE_REGISTERED")
+        if path.exists():
+            raise SystemExit(f"{path} exists: the holdout was already run")
+    q = quotes(seasons)
+    allb = sorted(set(q.book) - {"betonlineag", "betus", "bovada", "lowvig", "circasports"})
+    res = {"seasons": list(seasons), "n_quotes": int(len(q)), "games": int(q.game_id.nunique()),
+           "books": q.book.value_counts().to_dict(),
+           "line_dist_close": q[q.snap == "close"].x.value_counts().sort_index().to_dict(),
+           "actual_under_rate_close_dk": None}
+    dk = q[(q.book == "draftkings") & (q.snap == "close") & q.p1.notna()].drop_duplicates("game_id")
+    res["actual_under_rate_close_dk"] = {"n": int(len(dk)), "under": round(float((dk.p1 < dk.x).mean()), 3),
+                                         "push": round(float((dk.p1 == dk.x).mean()), 3),
+                                         "avg_under_price_dec": round(float(D.dec(dk.under_price).mean()), 3)}
+    res["market_vs_model_mean_close"] = round(float((q[q.snap == "close"].imean - q[q.snap == "close"].model_mean).mean()), 3)
+    res["model_vs_actual"] = round(float((q.drop_duplicates("game_id").p1 - q.drop_duplicates("game_id").model_mean).mean()), 3)
+    for label, books in (("dk_fd", BET_BOOKS), ("all_us_books_info", allb)):
+        for side in ("under", "over"):
+            res[f"{label}:{side}"] = {k: summarize(v, side) for k, v in pick(q, books, side).items()}
+    path.write_text(json.dumps(res, indent=1, default=str))
+    return res
+
+
 if __name__ == "__main__":
     stage = sys.argv[1]
     if stage == "fit":
         print(json.dumps(fit_stage(), indent=1, default=float)[:6000])
     elif stage == "live":
         print(live_stage().to_string())
+    elif stage == "dev":
+        print(json.dumps(market_stage("dev", DEV), indent=1, default=str))
+    elif stage == "holdout":
+        print(json.dumps(market_stage("holdout", HOLD), indent=1, default=str))

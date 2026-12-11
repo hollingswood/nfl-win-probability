@@ -44,3 +44,13 @@ def test_renewal_starts_a_new_cycle(tmp_path):
     s = OB.check(tmp_path, datetime(2026, 12, 1, 1, tzinfo=U), send=lambda *a, **k: None)
     st = json.loads((tmp_path / "odds_budget_state.json").read_text())
     assert s["tier"] == "ok" and st["alerted"] == [] and st["cycle_start"] > "2026-11-30"
+
+
+def test_one_off_backfill_is_not_counted_in_the_daily_pace(tmp_path):
+    now = datetime(2026, 11, 10, 3, tzinfo=U)
+    _setup(tmp_path, 9000, 11000)                     # 1000/day would be 'tight' ...
+    st = json.loads((tmp_path / "odds_budget_state.json").read_text())
+    st["one_off"] = [{"what": "1Q backfill", "credits": 5000}]   # ... but 5,000 of it was a one-off backfill
+    (tmp_path / "odds_budget_state.json").write_text(json.dumps(st))
+    s = OB.status(tmp_path, now)
+    assert s["tier"] == "ok" and s["one_off"] == 5000 and s["projected"] < 20000
