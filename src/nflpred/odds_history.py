@@ -137,7 +137,7 @@ def backfill_props(seasons, key, market="player_reception_yds", regions="us", re
     region per event-snapshot). Two snapshots per game: Friday 21:40 UTC (or 24 h before a non-Sunday
     kickoff) and 75 min before kickoff (the close, for CLV). Event ids come from the side-odds files."""
     out_dir = out_dir or OUT_DIR / ("alternates" if market.startswith("alternate") else
-                                    "derivatives" if ("_h1" in market or "team_totals" in market) else "props")
+                                    "derivatives" if ("_h1" in market or "_q1" in market or "team_totals" in market) else "props")
     out_dir.mkdir(parents=True, exist_ok=True)
     total = {"snapshots": 0, "credits": 0, "fetched": 0, "rows": 0, "remaining": None, "stopped": None}
     for s in seasons:

@@ -1,0 +1,63 @@
+{
+ "study": "nfl_q1_unders",
+ "version": 1,
+ "registered_at": "2026-12-11T23:07+00:00",
+ "requested_by": "Tyler, 2026-12-11: 'explore 1Q unders; develop a model that makes that angle profitable'",
+ "status": "registered BEFORE any historical 1Q line was read (only data seen: one 2024 game in the endpoint probe and this week's live board, history/q1/probe_*)",
+ "data": {
+  "lines": "data/historical_odds/derivatives/totals_q1_{season}.csv.gz (Odds API historical per-event, regions us; snapshots early = Fri 21:40 UTC for Sunday games / kick-24h, close = kick-75 min)",
+  "results": "nflverse play-by-play: 1Q points = max total_*_score over qtr == 1",
+  "full_game_fair": "derivatives.fg_fair (sharp lowvig/BetOnline full-game S and T at the same requested_ts; all-book median fallback)"
+ },
+ "seasons": {
+  "fit": "2012-2022 results only (done: output/research/q1/q1_fit.json)",
+  "dev": [
+   2023
+  ],
+  "holdout": [
+   2024,
+   2025
+  ],
+  "live": "2026+ paper track only if a rule passes"
+ },
+ "model": {
+  "file": "output/research/q1/q1_fit.json",
+  "sha256": "c8926d47dbec406335d75125e2dfa3e4d1915b9c696578e6f4c4387e7f84ebe3",
+  "mean": "E[1Q pts] = b0 + b1*T + b2*|S| (b = coef_p1), key-number pmf dist_p1q (derivatives.KeyDist count)",
+  "style_features": "none adopted: no walk-forward team/game feature reached |t| >= 3 on 2012-22 (q1_fit.json style_screen)"
+ },
+ "books": {
+  "bet_at": [
+   "draftkings",
+   "fanduel"
+  ],
+  "note": "Tyler's books that post 1Q totals (theScore Bet/espnbet not in the feed). Same rules also reported for all US books, informational only"
+ },
+ "rules": [
+  {
+   "id": "U0_blanket",
+   "desc": "the angle as asked: the 1Q UNDER of every game at the better DK/FD price, close snapshot; one bet per game"
+  },
+  {
+   "id": "U1_model",
+   "desc": "1Q UNDER at DK/FD when EV >= 2% under the model fair (sharp full-game S,T at that snapshot); first qualifying snapshot (early, then close); one bet per game"
+  },
+  {
+   "id": "U2_shop",
+   "desc": "1Q UNDER at DK/FD when EV >= 1% vs the leave-one-out median no-vig of >= 3 OTHER books quoting the SAME point, close snapshot (the 1H rule R1 that passed its holdout); one bet per game"
+  },
+  {
+   "id": "U3_model_and_shop",
+   "desc": "U2 AND model EV >= 0"
+  }
+ ],
+ "controls": [
+  "the same rules on the 1Q OVER (informational, not tested)"
+ ],
+ "measures": {
+  "clv": "EV of the bet under the CLOSE snapshot's consensus of the same market (all books' no-vig -> median implied mean under the key-number pmf), as in derivatives.py",
+  "results": "units at the bet price graded on actual 1Q points (push refunds)"
+ },
+ "pass": "a rule PASSES only if, in the 2024-25 holdout run ONCE: n >= 50 bets, mean CLV > 0 with t >= 2.0, and results ROI not below -10%. Dev 2023 may only be used to drop a rule, not to change thresholds. A pass becomes a 2026+ paper track (new rules file, frozen), never a live recommendation by itself",
+ "expectation_stated_in_advance": "U0 is expected to FAIL: on this week's board the books already juice 1Q unders (7.5 at about -130) and the model's average under EV at DK/FD is about -2% to -4%. 1Q scoring has been a stable ~20% of the full-game total 2012-2026 with no drift, so a blanket under has no structural edge; any edge would have to come from price differences between books (U2)."
+}
