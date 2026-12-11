@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-11T15:02+00:00",
- "signals": 23992,
- "units": 5644,
+ "generated_at": "2026-12-11T22:06+00:00",
+ "signals": 24124,
+ "units": 5693,
  "skipped": {
-  "team_unclear": 547,
+  "team_unclear": 550,
   "no_game": 592,
   "not_game_week": 1788
  },
  "roster_check": {
-  "match": 22562,
-  "team_mismatch": 846,
-  "not_found": 581,
+  "match": 22682,
+  "team_mismatch": 855,
+  "not_found": 584,
   "ambiguous": 3
  },
  "graded": 2686,
- "pending": 107,
+ "pending": 131,
  "overall": {
   "n": 2686,
   "correct": 2204,
@@ -66,13 +66,13 @@
   "n": 314,
   "correct": 211,
   "pct": 67.2,
-  "pending": 23
+  "pending": 25
  },
  "rule_population": {
   "n": 256,
   "correct": 189,
   "pct": 73.8,
-  "pending": 18
+  "pending": 20
  },
  "official_report_agreement": {
   "n": 2320,
@@ -80,17 +80,859 @@
   "pct": 73.2
  },
  "lead_vs_report_hours": {
-  "n": 2793,
-  "median": 22.9,
+  "n": 2817,
+  "median": 22.6,
   "share_before_report": 63.9
  },
  "qb_line_move_6h": {
-  "n": 524,
+  "n": 525,
   "avg_abs_after": 0.57,
   "avg_abs_before": 0.36,
   "avg_after_negative_signals": -0.28
  },
  "rows": [
+  {
+   "seen_at": "2026-12-11T21:23+00:00",
+   "player": "DeVonta Smith",
+   "team": "PHI",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_IND_PHI",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": -0.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T21:23+00:00",
+     "source": "google_injury",
+     "outlet": "Fantasy Footballers Podcast",
+     "title": "DeVonta Smith Avoids injury designation - Fantasy Footballers Podcast",
+     "quote": "Avoids injury designation",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3RkT0plVWJHVUZFenZjZ1lVNmpvRC13M0tURkE4M3NTX1g4RmllVkNvMEtHczlhblFTYzdiVXNiM1IzdmhQSDRQX2xGanNtMUthal9aanFQazhfOVdNWlRzNmpFdTJrS3NWS0RCZGJaa1NONjRLd0w1XzFPaUFYMlg2ZUdxLVNEcFBOc3AzLTFMRVVm?oc=5",
+     "player": "DeVonta Smith",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T21:23+00:00",
+   "player": "Josh Blackwell",
+   "team": "CHI",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -0.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "The Bears placed CB Josh Blackwell (ankle) on IR. He\u2019ll miss at least the next four games.",
+     "quote": "placed CB Josh Blackwell (ankle) on IR. He'll miss at least the next four games",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4gcni2s722c",
+     "player": "Josh Blackwell",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T21:23+00:00",
+   "player": "Amik Robertson",
+   "team": "WAS",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -0.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "#Commanders will officially get CB Amik Robertson back on Sunday after he missed 3 games due to an ankle injury",
+     "quote": "will officially get CB Amik Robertson back on Sunday after he missed 3 games",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4gc4dkcj22j",
+     "player": "Amik Robertson",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T21:02+00:00",
+   "player": "Riq Woolen",
+   "team": "PHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_IND_PHI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -0.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Riq Woolen, Dallas Goedert ruled out for Eagles",
+     "quote": "ruled out for Eagles",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/riq-woolen-dallas-goedert-ruled-out-for-eagles",
+     "player": "Riq Woolen",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T21:02+00:00",
+   "player": "Dallas Goedert",
+   "team": "PHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_IND_PHI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -0.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Riq Woolen, Dallas Goedert ruled out for Eagles",
+     "quote": "ruled out for Eagles",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/riq-woolen-dallas-goedert-ruled-out-for-eagles",
+     "player": "Dallas Goedert",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T21:23+00:00",
+     "source": "google_injury",
+     "outlet": "Fantasy Footballers Podcast",
+     "title": "Dallas Goedert Ruled out for Sunday's game - Fantasy Footballers Podcast",
+     "quote": "Ruled out for Sunday's game",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWlNOEhYa3lnRUFWcXVZNlVvOFZvWjZNQzUwbDM5NW4wTkY4QjdFa20yTmh3eHpZYmRUeWNOZlUzWmw2NnpoeTJGU2NHUXEyX29wUTd2WEllQ08ycXJFSTZZeEZCZlJlT0gtdHN3ZEF6blVZbzZ4Q2RCNjJRR0FGOVRoWEhPNmtZQWxVQTBhNEYyVGxzRFU0?oc=5",
+     "player": "Dallas Goedert",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T21:02+00:00",
+   "player": "Trey Smith",
+   "team": "KC",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_KC_CIN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -0.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Trey Smith, Jaylon Moore set to play for Chiefs on Sunday",
+     "quote": "set to play for Chiefs on Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-smith-jaylon-moore-set-to-play-for-chiefs-on-sunday",
+     "player": "Trey Smith",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T21:02+00:00",
+   "player": "Jaylon Moore",
+   "team": "KC",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_KC_CIN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -0.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Trey Smith, Jaylon Moore set to play for Chiefs on Sunday",
+     "quote": "set to play for Chiefs on Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-smith-jaylon-moore-set-to-play-for-chiefs-on-sunday",
+     "player": "Jaylon Moore",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T21:02+00:00",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_14_KC_CIN",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -0.0,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Joe Burrow, Tee Higgins off injury report, set to play",
+     "quote": "off injury report, set to play",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-tee-higgins-off-injury-report-set-to-play",
+     "player": "Joe Burrow",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T20:24+00:00",
+   "player": "Trey Hendrickson",
+   "team": "BAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_TB_BAL",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 0.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T20:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Ravens rule out Trey Hendrickson for Sunday vs. Bucs",
+     "quote": "Ravens rule out Trey Hendrickson for Sunday vs. Bucs",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rule-out-trey-hendrickson-for-sunday-vs-bucs",
+     "player": "Trey Hendrickson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers - ESPN",
+     "quote": "Ravens DE Trey Hendrickson (elbow) out vs. Buccaneers",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHVTQ1ljVVREZWRVVk96RVBEMVJmZm9BTllUeWVDS19QY2dGU0FjUTE0YzdRUmh0Zzd6YmZqZWt3UGNmVm9TUnZ5bHYwTlRqeFU1UURxbGl2aWdSdDQwR3FDTU80b20zeXdxZ01jZnhOWlhGZ2ZDY290cDZlX29OWTNYS2xqekljUmR6V2gtcjJjYnRsWGc?oc=5",
+     "player": "Trey Hendrickson",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T19:24+00:00",
+   "player": "Emmanuel Forbes",
+   "team": "LA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": 1.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:adamgrosbard.bsky.social (LA)",
+     "title": "Rams CB Emmanuel Forbes will practice today after popping up on the injury report with an Achilles injury. Sean McVay said he had a \"little ",
+     "quote": "will practice today after popping up on the injury report with an Achilles injury. Sean McVay said he had a 'little scare' but he's okay",
+     "link": "https://bsky.app/profile/adamgrosbard.bsky.social/post/3n4g4kh2hbk2v",
+     "player": "Emmanuel Forbes",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T20:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:nateatkins.bsky.social (LA)",
+     "title": "Rams CB Emmanuel Forbes Jr. had a scare yesterday with his calf/Achilles and got checked for it, but he's fine and is likely to practice tod",
+     "quote": "he's fine and is likely to practice today",
+     "link": "https://bsky.app/profile/nateatkins.bsky.social/post/3n4g5aw5noc2r",
+     "player": "Emmanuel Forbes Jr.",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T19:24+00:00",
+   "player": "Josh Blackwell",
+   "team": "CHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 1.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Bears injury report on Friday DNP: DB Josh Blackwell (ankle), TE Colston Loveland (knee) Limited: RB D'Andre Swift (knee) Full: DB Kyler Gor",
+     "quote": "DNP: DB Josh Blackwell (ankle)... Blackwell and Loveland are out for Sunday",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4g4e6jnf22y",
+     "player": "Josh Blackwell",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears injury report... Out: Josh Blackwell, Colston Loveland Questionable: D'Andre Swift (limited), Hayden Large (full - still on IR) No inj",
+     "quote": "Out: Josh Blackwell, Colston Loveland",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4g4agjlkc2v",
+     "player": "Josh Blackwell",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T19:24+00:00",
+   "player": "Colston Loveland",
+   "team": "CHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 1.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Bears injury report on Friday DNP: DB Josh Blackwell (ankle), TE Colston Loveland (knee) Limited: RB D'Andre Swift (knee) Full: DB Kyler Gor",
+     "quote": "DNP: TE Colston Loveland (knee)... Blackwell and Loveland are out for Sunday",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4g4e6jnf22y",
+     "player": "Colston Loveland",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears injury report... Out: Josh Blackwell, Colston Loveland Questionable: D'Andre Swift (limited), Hayden Large (full - still on IR) No inj",
+     "quote": "Out: Josh Blackwell, Colston Loveland",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4g4agjlkc2v",
+     "player": "Colston Loveland",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T20:24+00:00",
+     "source": "google_injury",
+     "outlet": "RotoBaller",
+     "title": "Colston Loveland Ruled Out on Sunday - NFL News | Fantasy Football - RotoBaller",
+     "quote": "Colston Loveland Ruled Out on Sunday",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb3JhNTVCd2gtWWdydnFsQmpDTEJqR2xDSVVtZ3Noclg2Rk5JTGVvTWJqbTl5b2F5Y0d2T2hiMHZoZGpzZkV5TS0xMHk0NllBZ3dhWkpfb1hyRk0weDlpelFRTlFwSnhPQ0lrQXVvTF9qWkp2N3FYamdRVFVGMlZWdmxTMmJ3ZVJyb1VlSVpGQ0ZvYkJBTkdwNDU4YXQwTzBFVXNuWVc2NnRaUQ?oc=5",
+     "player": "Colston Loveland",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "google_injury",
+     "outlet": "NFLTradeRumors.co",
+     "title": "Bears Rule Out Two For Week 14, Including TE Colston Loveland - NFLTradeRumors.co",
+     "quote": "Bears Rule Out Two For Week 14, Including TE Colston Loveland",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOFE2R3pZblBQR3dKczBXSjFMelNGV0dmanBtMTBXZjdvTG9sN2VLYXNKNGhWTGFBREphams4UFFySlFkOG13NEpwOWhhZElvUDlrYmtRSWIxV0xncmViNTBTczlzLWhrUENlSXFHd3VtTkFKV1FscS1JcTBEQUlBaFNHUkFjZ1ZhV1Uxc21remg?oc=5",
+     "player": "Colston Loveland",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T19:24+00:00",
+   "player": "Kyler Gordon",
+   "team": "CHI",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 1.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Bears injury report on Friday DNP: DB Josh Blackwell (ankle), TE Colston Loveland (knee) Limited: RB D'Andre Swift (knee) Full: DB Kyler Gor",
+     "quote": "Full: DB Kyler Gordon (shoulder)... Gordon is a go",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4g4e6jnf22y",
+     "player": "Kyler Gordon",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears injury report... Out: Josh Blackwell, Colston Loveland Questionable: D'Andre Swift (limited), Hayden Large (full - still on IR) No inj",
+     "quote": "No injury designation for Kyler Gordon, so he should be good to go",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4g4agjlkc2v",
+     "player": "Kyler Gordon",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Bears RB D'Andre Swift questionable, CB Kyler Gordon set to play vs. Dolphins - ESPN",
+     "quote": "CB Kyler Gordon set to play vs. Dolphins",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUmpwWW5tZUNTV2JoNEM4cFBsSDFVVFBQc2t1MnB2OEZsZHZTS2RhU0VsUzlKSE9MWlpEREdpNmNMMTZ0V0xQM2RlalBHZWd5NklLeUxOX3Z4dGhNX2hHVExxMjFhLU9ROXV3bngzajl2RWtuWWx3c2JEZ1dORFZqRXdCbk14cllENm5MeFBWXy14Y1NpNFJULQ?oc=5",
+     "player": "Kyler Gordon",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T19:24+00:00",
+   "player": "Omar Speights",
+   "team": "LA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 1.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:nateatkins.bsky.social (LA)",
+     "title": "Rams star Myles Garrett (hamstring) will be limited in practice and will be questionable for Sunday against the 49ers. Sean McVay indicated ",
+     "quote": "LB Omar Speights (knee) is OUT",
+     "link": "https://bsky.app/profile/nateatkins.bsky.social/post/3n4g3t4avls2o",
+     "player": "Omar Speights",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T19:24+00:00",
+   "player": "Cam Skattebo",
+   "team": "NYG",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_NYG_SEA",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 1.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
+     "quote": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-expect-to-have-abdul-carter-cam-skattebo-back-in-the-lineup-sunday",
+     "player": "Cam Skattebo",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
+     "quote": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/giants-expect-abdul-carter-cam-183445018.html",
+     "player": "Cam Skattebo",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T20:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Cam Skattebo Says He's 'Ready' to Return for Giants vs. Seahawks https://www.si.com/nfl/giants/onsi/giants-cam-skattebo-calf-injury-return-s",
+     "quote": "Says He's 'Ready' to Return for Giants vs. Seahawks",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n4g7vjjg3b2m",
+     "player": "Cam Skattebo",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T18:24+00:00",
+   "player": "Quinshon Judkins",
+   "team": "CLE",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 2.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T18:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:spencito.bsky.social (CLE)",
+     "title": "Quinshon Judkins has been ruled out for Sunday's matchup with the Falcons. DT Mike Hall Jr. is questionable after going inside during practi",
+     "quote": "ruled out for Sunday's matchup with the Falcons",
+     "link": "https://bsky.app/profile/spencito.bsky.social/post/3n4fz6bsjvc2l",
+     "player": "Quinshon Judkins",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Quinshon Judkins will not play this week",
+     "quote": "Quinshon Judkins will not play this week",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quinshon-judkins-will-not-play-this-week",
+     "player": "Quinshon Judkins",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Quinshon Judkins will not play this week",
+     "quote": "Quinshon Judkins will not play this week",
+     "link": "https://sports.yahoo.com/nfl/articles/quinshon-judkins-not-play-week-182803630.html",
+     "player": "Quinshon Judkins",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Quinshon Judkins ruled out for Browns against Atlanta Falcons - Yahoo Sports",
+     "quote": "Quinshon Judkins ruled out for Browns against Atlanta Falcons",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ05wRW9YYzVDWHliUDhaeUdrZW1VdmxnejcyQURXZHpreUF6czhXVUJVQnRRdkQxVFRKem10S0hWSFNKWjFKeFI5MXpfaDVFampCV2g5YUt6SEgyeC1iMDdKUGhlaS1JOExSUjA2Uld3dDBQdF9MZkhuWFBPVGpkYmJqU1l1cDRGSVd0VWY0QXlxREt2cEE?oc=5",
+     "player": "Quinshon Judkins",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T20:24+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Illustrated",
+     "title": "Fantasy Football Injury Update: Quinshon Judkins Ruled Out, Opening Door for Dylan Sampson, Raheim Sanders - Sports Illustrated",
+     "quote": "Quinshon Judkins Ruled Out",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWEV1MlFsckphdlFqWk01TTBrb0ZQZ3NUNFZBLTVTQzJrSUxMRkR6SV9zV2l1eVRRb1BaeTIxMmFqeXBnajN1UG5sUnlBQ3FEdFZGVjNVdUh5NWdVM0p2WWhkeHhoeU5uUFp5enhYV2x2cVpYa0NYNTFZNExRMEpnaF96ZGVBa1ZyMkoyalhfWWFYRkt1bFM1Mk1sYVpZQnZvQmNQcHJPWUY0cmlfYTZaNlBNUkJUNzA4VTZUOU5GWk1xR0YzWUszM1kwWjhOUjhTU0Q3a21UQVZQcWN4?oc=5",
+     "player": "Quinshon Judkins",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T18:24+00:00",
+   "player": "Greg Rousseau",
+   "team": "BUF",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_BUF_GB",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 2.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T18:24+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Bills to be without star pass rusher for game vs. Packers",
+     "quote": "Bills to be without star pass rusher for game vs. Packers",
+     "link": "https://sports.yahoo.com/nfl/articles/bills-without-star-pass-rusher-181451570.html",
+     "player": "Greg Rousseau",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T18:24+00:00",
+     "source": "google_injury",
+     "outlet": "NFLTradeRumors.co",
+     "title": "Bills DE Greg Rousseau Ruled Out Week 14 - NFLTradeRumors.co",
+     "quote": "Ruled Out Week 14",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fdzBYMk9IaUVNeVl0U1pWdmdmU1NSOHlvaDNmdkRRYVVhNWMyNUthbTFsdW9TaDZiSmQ0RzRSMzNGUEg5WlpDaWlYYlBGRjlzN3FKOEc2X1lrclNvMW1ZRlgwUVhjT1kyMmtZVXJURFIyLXExdGc?oc=5",
+     "player": "Greg Rousseau",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers - ESPN",
+     "quote": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa0RNZVl5TnVqTFh4NmozbWRHNGdLVU5Ma185eldVcEhtU0JYZWJ1bVZ6OHljWm1KTk5XQnd1MDBiQ2JxUkV4LWplQjEyVnNOaGdnbUlQdEJES0p4eS1RRmhoR1ZsWm50c3VTNEpjZFBCYzRsZFdOVGNWa2hhZ29GUDVpRm9MRkx2QTdST19tcmNkZFhFdGlLR29B?oc=5",
+     "player": "Greg Rousseau",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "google_injury",
+     "outlet": "theScore",
+     "title": "Bills' Rousseau out vs. Packers due to knee injury - theScore",
+     "quote": "Bills' Rousseau out vs. Packers due to knee injury",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbTcxR21iLVlmTW5oelczMkx1YjFseE44NjMzUWthMzJkbUR2eWZvb1VnRmR5ZVVTdGRpVmZvUFVjdy14eXR0eEdZVG1QbFp6ZW40ejRTZEhyTHZRRHBka1ZqeVNMQU1za1E3dnpDMm9XWkdEMFkyMjlydXl0Nmw2dlFnOURfY3RualFYbHN4aVMtNGJC?oc=5",
+     "player": "Greg Rousseau",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Bills rule out Greg Rousseau for Sunday night",
+     "quote": "Bills rule out Greg Rousseau for Sunday night",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-rule-out-greg-rousseau-for-sunday-night",
+     "player": "Greg Rousseau",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T20:24+00:00",
+     "source": "google_injury",
+     "outlet": "Sportsnet.ca",
+     "title": "Bills rule out Greg Rousseau against Packers with knee injury - Sportsnet.ca",
+     "quote": "Bills rule out Greg Rousseau against Packers with knee injury",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3FYNEZzZ3ZZNEFPVl9Dc3REMG9TT3VyTzNHM2Q2YmhOZVVHdHpvekFFS3ROMGVkMERNSW1lY1Ytd1IzeXFrWXM5YmlmN213RUJmRkZTZjhzUzM4ejFQVG9sN21xMEgwaUJVc3g2NUtjQlZOX2xQR1NDZ1N5OVlCQmVLMUZLT1RybjZQa0ZTYVREYmcyd2xNWG9lYmJfUUVw?oc=5",
+     "player": "Greg Rousseau",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "google_injury",
+     "outlet": "FOX Sports",
+     "title": "Bills Rule Out NFL QB Hits Leader Greg Rousseau Against Packers - FOX Sports",
+     "quote": "Bills Rule Out NFL QB Hits Leader Greg Rousseau Against Packers",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVXRCRjZwa1BIdkhsYjE2WVRzODR4T3BTSTJ4OV9EdndzSEZfaVBZSU5hNXA5eEhPMm5HWm03cXpQejFWQW9KSTJIaWpUb1NiRmtodWxPaG10cVlGN1V0U2NaR2dhRUZMZ3NDSXJHU2I0a18xeVpBUTRDU01fQ1Z1NDdBX2dWYkVqbHRaNNIBjAFBVV95cUxOSkZhaXBWUk1aRHJkOFBEOURHZUt4dUtDczJLcl9nZlpXSC1Pck5aV3NIdGhmMlhtcUlyWDBHME92cFBGTFFHcDhhVzNJdHd0eHUwcFNyNHlsTmlhSGVXZk01WV96TXpFcUoyQkxjWWRGT1dnNGgzVndpM3JXcjhoM3hNTGFWMzd5dXVZcQ?oc=5",
+     "player": "Greg Rousseau",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "google_injury",
+     "outlet": "LancasterOnline",
+     "title": "Bills rule out pass-rush leader Greg Rousseau from playing against Packers because of knee injury - LancasterOnline",
+     "quote": "Bills rule out pass-rush leader Greg Rousseau from playing against Packers because of knee injury",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNYnQxd2dGMmZ5WFB0bjNpZXkwanJ0SGN4RDY4NGY0cldmeHdKLXpYTVZvRS1sSHY0aU5RRm1ySDBOb2pOYmg3MzJYVXVaVGtyempZWjVEeXhINmcxdnhFZHpoNlo1M0pyYmM2dFZxRk96a01kRF9TMXpPeEFOajdUeG1YT09KX0NuLVhnVXFMOXMwVjczMzEtaWY3X3pwQU5MdkJTNmxiNFJVWmlIVVlncXFqOFc1Tk9zNXRXc0NjcDVoQjROVVowV3k2TzU1N01FMGtKb05XNzduU3dkYVE2eHJVelhDUXhsR29OcUV5TkhaLVBydmtBTU9uOXJfdkdwR1RnbnpDRU9XNTRIMVNXcXBBRGdqT3M?oc=5",
+     "player": "Greg Rousseau",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T18:24+00:00",
+   "player": "Luke McCaffrey",
+   "team": "WAS",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 2.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T18:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "#Commanders HC Dan Quinn ruled out WR Luke McCaffrey, WR Antonio Williams and DE Charles Omenihu for Sunday. Omenihu injured his calf yester",
+     "quote": "ruled out WR Luke McCaffrey",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4fwnnrlp22b",
+     "player": "Luke McCaffrey",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T18:24+00:00",
+   "player": "Charles Omenihu",
+   "team": "WAS",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 2.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T18:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "#Commanders HC Dan Quinn ruled out WR Luke McCaffrey, WR Antonio Williams and DE Charles Omenihu for Sunday. Omenihu injured his calf yester",
+     "quote": "ruled out DE Charles Omenihu for Sunday",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4fwnnrlp22b",
+     "player": "Charles Omenihu",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T20:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Commanders rule out DL Charles Omenihu, two others",
+     "quote": "Commanders rule out DL Charles Omenihu",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-rule-out-dl-charles-omenihu-two-others",
+     "player": "Charles Omenihu",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Commanders rule out DL Charles Omenihu, two others",
+     "quote": "Commanders rule out DL Charles Omenihu",
+     "link": "https://sports.yahoo.com/nfl/articles/commanders-rule-dl-charles-omenihu-201857465.html",
+     "player": "Charles Omenihu",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T18:24+00:00",
+   "player": "Pat Jones",
+   "team": "CAR",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_NO_CAR",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 2.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T18:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikekayefootball.bsky.social (CAR)",
+     "title": "#Panthers injury report: - OUT: Pat Jones (ankle) - Questionable: OT Ickey Ekwonu (knee - PUP), TE Feleipe Franks (wrist) and TE Darren Wall",
+     "quote": "OUT: Pat Jones (ankle)",
+     "link": "https://bsky.app/profile/mikekayefootball.bsky.social/post/3n4fw5ujwhk2d",
+     "player": "Pat Jones",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T17:23+00:00",
+   "player": "Kyren Williams",
+   "team": "LA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_LA_SF",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 3.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:adamgrosbard.bsky.social (LA)",
+     "title": "Kyren Williams is playing through a bone bruise in his big toe. He says there is a small chance of further injury, but he feels he owes it t",
+     "quote": "is playing through a bone bruise in his big toe",
+     "link": "https://bsky.app/profile/adamgrosbard.bsky.social/post/3n4fuv3b4vk2c",
+     "player": "Kyren Williams",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T17:23+00:00",
+   "player": "Abdul Carter",
+   "team": "NYG",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_NYG_SEA",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 3.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Giants Expect Pass-Rush Boost With Abdul Carter's Return and More Von Miller https://www.si.com/nfl/giants/onsi/giants-abdul-carter-von-mill",
+     "quote": "Giants Expect Pass-Rush Boost With Abdul Carter's Return",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n4ftn7dhxe2l",
+     "player": "Abdul Carter",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T17:23+00:00",
+   "player": "Jaxson Dart",
+   "team": "NYG",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_14_NYG_SEA",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 3.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "Newsweek",
+     "title": "Giants QB Jaxson Dart \u2018Highly Unlikely\u2019 to Return This Season: Report - Newsweek",
+     "quote": "'Highly Unlikely' to Return This Season",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb1k1UklpTm1FNlQwOUNmV0ZrcTA3bTNLd2NrNnhyZjkzUThhVS1XWElWQ2FyVnRvUUFFTnlMMjM3aVE3RWRfeXVxU1h4ekVBYzVBS2VLbjJ0WF9VNDJTckxULXpyMXZxaEhOdkZ0UWVrLU4tMnVneGRuWVItQ2tFc2VLRnIzRTFvNy1FVTZqb0pKTm1pLVZrT1hwaTFxVTctMFZiRWgxMTk2ZUluSFh1Rg?oc=5",
+     "player": "Jaxson Dart",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T15:23+00:00",
+   "player": "Tyrone Tracy",
+   "team": "NYG",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_NYG_SEA",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 5.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "NY Giants\u2019 RB Tyrone Tracy appears ready to rejoin team\u2019s backfield",
+     "quote": "appears ready to rejoin team's backfield",
+     "link": "https://sports.yahoo.com/nfl/articles/ny-giants-rb-tyrone-tracy-143853383.html",
+     "player": "Tyrone Tracy",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-11T14:23+00:00",
    "player": "Brandon Aiyuk",
@@ -126,7 +968,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 6.6,
-   "line_move": null,
+   "line_move": {
+    "after": -0.0,
+    "before": -0.0
+   },
    "verdict": "pending",
    "in_rule_population": false,
    "evidence": [
@@ -344,6 +1189,16 @@
      "title": "Washington Commanders quarterback Jayden Daniels will start Sunday vs. Houston Texans | 'The NFL Report' - NFL.com",
      "quote": "Washington Commanders quarterback Jayden Daniels will start Sunday vs. Houston Texans",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFpPTlVDd0lmZEZjanh2eFRVX2JSSzg4dlhtZUtCQk1WaENpTWEtVDkzeVlnMkJNRVFDV2UwYnVnckMxR0xRME8yUjBwbERrZk42NThfbmtIVXViaGFjUndDb3hoc1pOMjBmekxCZHkwUnp1dXpsTFFYZjJFLTdjQ1pLaDFkcElEcUxhMg?oc=5",
+     "player": "Jayden Daniels",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-11T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Officially official: Jayden Daniels cleared to play Texans on Commanders injury report",
+     "quote": "Jayden Daniels cleared to play Texans on Commanders injury report",
+     "link": "https://sports.yahoo.com/nfl/articles/officially-official-jayden-daniels-cleared-210617693.html",
      "player": "Jayden Daniels",
      "signal": "will_start"
     }
@@ -881,6 +1736,16 @@
      "title": "Raiders TE Brock Bowers expected to play vs. Chargers, coach Klint Kubiak says - KTNV Las Vegas",
      "quote": "expected to play vs. Chargers, coach Klint Kubiak says",
      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaTE2Ymt3RGZMa2h1dDVrWTFnaDRnNFA2WEtFXzVWVi1Oc3dmeHo1anFwc0V0STQ0eV90bDF4Sk00OVo0R203QTVUREZEY1VYWkhXbkVYZ2h2Q0h1aWdfLTJ6ZHVQQ3Zqc2JIbldRSWluWG9KSGJnMndfZGtQak9sM1hEV3pfU1owVE01Y0NDM05oMFNOLXd6a3hUWktKNVZNTGNreUxja0tuZ181RVhCMkZR?oc=5",
+     "player": "Brock Bowers",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Raiders injury news: Brock Bowers is expected to play in Week 14",
+     "quote": "Brock Bowers is expected to play in Week 14",
+     "link": "https://sports.yahoo.com/nfl/articles/raiders-injury-news-brock-bowers-202159189.html",
      "player": "Brock Bowers",
      "signal": "expected_to_play"
     }
@@ -1565,6 +2430,16 @@
      "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4avkvg7rs2x",
      "player": "Antonio Williams",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T18:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "#Commanders HC Dan Quinn ruled out WR Luke McCaffrey, WR Antonio Williams and DE Charles Omenihu for Sunday. Omenihu injured his calf yester",
+     "quote": "ruled out WR Antonio Williams",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4fwnnrlp22b",
+     "player": "Antonio Williams",
+     "signal": "out"
     }
    ]
   },
@@ -1760,6 +2635,36 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSElyS19mUW1JU0FNdEdqcEVqNk45V2pvdG9Tdl8zZ3M0d0k0YkQzYVd0Z1MweDNTZ2ZMaGtOZTcyTWFYaGFTWlQ1QXl6SGo1bkU4NWFSeEpOTk1tdFhzdVlBUDVvbVpBQmtHM0hNOVBYUFBUVDNKSUZmeXBwd19FOVk0ZzFUVnBSci1fWQ?oc=5",
      "player": "Tee Higgins",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Zac Taylor: Tee Higgins is good to go for Sunday vs. Chiefs",
+     "quote": "It sounds like Tee Higgins will be available for Sunday's game against the Chiefs",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-tee-higgins-is-good-to-go-for-sunday-vs-chiefs",
+     "player": "Tee Higgins",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T20:24+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "NFL news roundup: Jahmyr Gibbs returns to Lions practice; Bengals' Tee Higgins to play vs. Chiefs - NFL.com",
+     "quote": "Bengals' Tee Higgins to play vs. Chiefs",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNajJCbm9NTGloN2dxUEhKdy1tSzJvaFQ1ZEJyT01NZ2JYYkM3OWZKejM3QjZjQ29Nc3NLc2RJWDBocGMzdWwyejFqN0NmeW1RaE84X2Fjaml2MnJKeDlHY3VtbUtvSEk2NkdYUkJnVWw2cklEa1ZMemN3V0ZOY1VESmJMc0lwYjJvWFE?oc=5",
+     "player": "Tee Higgins",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T21:02+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Joe Burrow, Tee Higgins off injury report, set to play",
+     "quote": "off injury report, set to play",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-tee-higgins-off-injury-report-set-to-play",
+     "player": "Tee Higgins",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -1835,6 +2740,26 @@
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkRCSU9lM1RxZUVicDZOU2hUUjlCNnV2MURhTk53WnVvb0w2TWFrcHdDT2RiVmdYcFVDd2NYb3plbEJmZklYNHFWZlA4MTEyYWJYUWY1ZEJyUWhoOGo3QlFzZWpfdHh4VUhueGk0VENtckVBZEgwVmxiLTNTYThOb0xoZDRkZm5PS3lJeDRqZkxOOU9NSlM5Y2ROanZJOHd6aC1pZ1BEMzE0Tkg2TnpscklLVGpCYWs0SzN3VUpOT0luVkg5dXNHQXBpcWJpSUNiaHfSAdcBQVVfeXFMT2FiWXR2cUpIZlpJM1ppdlpxVzFfeUxMb1RYWF9lM1RKNjgzOTl1bFZWRXZzcVAwa0FKMEl4RmtXZElBRGJOZ1pyekFtOHQ0amRaUjVmc1FCcmZHT3l6dm8yZC1yZll0VUJoSVozeW8wcFF2eEI1OXlXcXhZVVg3bWxWSXRxeEd3TjJaaTBid2xHUmFGbW1kVnNLd2VneGdqQXUzd3hsYkVTVFBhMWZLTDN3QWRLYXNvOXljU3AwV0RKaTVPWkI2eGNkNEtMbzlLQ2tQd0VBVjg?oc=5",
      "player": "Abdul Carter",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
+     "quote": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-expect-to-have-abdul-carter-cam-skattebo-back-in-the-lineup-sunday",
+     "player": "Abdul Carter",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T19:24+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
+     "quote": "Giants expect to have Abdul Carter, Cam Skattebo back in the lineup Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/giants-expect-abdul-carter-cam-183445018.html",
+     "player": "Abdul Carter",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -1858,6 +2783,36 @@
      "title": "Bobby Wagner could make his Lions debut on Sunday",
      "quote": "might be ready to go as soon as this week",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-could-make-his-lions-debut-on-sunday",
+     "player": "Bobby Wagner",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Detroit Lions sign LB Bobby Wagner to 53-man roster",
+     "quote": "signed LB Bobby Wagner to 53-man roster",
+     "link": "https://sports.yahoo.com/nfl/articles/detroit-lions-sign-lb-bobby-151055183.html",
+     "player": "Bobby Wagner",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T15:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Bobby Wagner to join Lions 53-man roster, play against Titans",
+     "quote": "set to make his Lions debut this weekend",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-to-sign-to-lions-53-man-roster-play-against-titans",
+     "player": "Bobby Wagner",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Dan also said Devin White will continue with the green dot for the time being, though Bobby Wagner is on the 53-man roster and will play. On",
+     "quote": "Bobby Wagner is on the 53-man roster and will play",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n4fu6wajqk2u",
      "player": "Bobby Wagner",
      "signal": "expected_to_play"
     }
@@ -3826,6 +4781,16 @@
      "title": "Injury to Jahmyr Gibbs not considered serious; Penei Sewell expected to miss significant time - CBS News",
      "quote": "Injury to Jahmyr Gibbs not considered serious",
      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqREpiWG1Dc2NKRm1aVER0SHU0MW8yYVgxOVdUTXYtSkJjY0RmS1NlcVlQLWtFU2Q0UTNQdm1aek1rMjZnQXhzRThadDlCcDJXSDRsSU0wSldCdmhPRVd3N1lUeWlWY2RwbW9kdXZGOGlTZ3R1WHBPLTdn?oc=5",
+     "player": "Jahmyr Gibbs",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Dan Campbell said Jahmyr Gibbs will practice today, if he makes it to gameday feeling good, Lions won't restrict him at all on the field",
+     "quote": "if he makes it to gameday feeling good, Lions won't restrict him at all on the field",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n4fu46x6zk2u",
      "player": "Jahmyr Gibbs",
      "signal": "expected_to_play"
     }
