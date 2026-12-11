@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-11T00:23+00:00",
- "signals": 23883,
- "units": 5603,
+ "generated_at": "2026-12-11T15:02+00:00",
+ "signals": 23992,
+ "units": 5644,
  "skipped": {
-  "team_unclear": 545,
-  "no_game": 576,
-  "not_game_week": 1767
+  "team_unclear": 547,
+  "no_game": 592,
+  "not_game_week": 1788
  },
  "roster_check": {
-  "match": 22462,
-  "team_mismatch": 839,
-  "not_found": 579,
+  "match": 22562,
+  "team_mismatch": 846,
+  "not_found": 581,
   "ambiguous": 3
  },
- "graded": 2656,
- "pending": 116,
+ "graded": 2686,
+ "pending": 107,
  "overall": {
-  "n": 2656,
-  "correct": 2176,
-  "pct": 81.9
+  "n": 2686,
+  "correct": 2204,
+  "pct": 82.1
  },
  "by_signal": {
   "benched": {
@@ -32,24 +32,24 @@
    "pct": 88.4
   },
   "expected_to_play": {
-   "n": 714,
-   "correct": 552,
-   "pct": 77.3
+   "n": 720,
+   "correct": 558,
+   "pct": 77.5
   },
   "injured_reserve": {
-   "n": 333,
-   "correct": 277,
-   "pct": 83.2
+   "n": 336,
+   "correct": 280,
+   "pct": 83.3
   },
   "out": {
-   "n": 925,
-   "correct": 840,
-   "pct": 90.8
+   "n": 939,
+   "correct": 852,
+   "pct": 90.7
   },
   "returning": {
-   "n": 416,
-   "correct": 303,
-   "pct": 72.8
+   "n": 421,
+   "correct": 308,
+   "pct": 73.2
   },
   "suspended": {
    "n": 10,
@@ -57,40 +57,606 @@
    "pct": 60.0
   },
   "will_start": {
-   "n": 199,
-   "correct": 151,
-   "pct": 75.9
+   "n": 201,
+   "correct": 153,
+   "pct": 76.1
   }
  },
  "qb": {
-  "n": 309,
-  "correct": 206,
-  "pct": 66.7,
-  "pending": 26
+  "n": 314,
+  "correct": 211,
+  "pct": 67.2,
+  "pending": 23
  },
  "rule_population": {
-  "n": 252,
-  "correct": 185,
-  "pct": 73.4,
-  "pending": 21
+  "n": 256,
+  "correct": 189,
+  "pct": 73.8,
+  "pending": 18
  },
  "official_report_agreement": {
-  "n": 2293,
-  "agree": 1682,
-  "pct": 73.4
+  "n": 2320,
+  "agree": 1699,
+  "pct": 73.2
  },
  "lead_vs_report_hours": {
-  "n": 2772,
-  "median": 23.6,
-  "share_before_report": 64.1
+  "n": 2793,
+  "median": 22.9,
+  "share_before_report": 63.9
  },
  "qb_line_move_6h": {
-  "n": 522,
+  "n": 524,
   "avg_abs_after": 0.57,
   "avg_abs_before": 0.36,
   "avg_after_negative_signals": -0.28
  },
  "rows": [
+  {
+   "seen_at": "2026-12-11T14:23+00:00",
+   "player": "Brandon Aiyuk",
+   "team": "WAS",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 6.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T14:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "\u201cIt\u2019s just been a lot of man-hours,\" WR coach Bobby Engram said. Inside the granular, hands-on work that went into getting Brandon Aiyuk (li",
+     "quote": "getting Brandon Aiyuk (likely) ready to play for the #Commanders this Sunday",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4flbm3v6s2p",
+     "player": "Brandon Aiyuk",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T14:23+00:00",
+   "player": "Michael Penix Jr.",
+   "team": "ATL",
+   "signal": "returning",
+   "qb": true,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 6.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T14:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Michael Penix Jr. Shares Injury Update, Thoughts On Returning from IR - Yahoo Sports",
+     "quote": "Shares Injury Update, Thoughts On Returning from IR",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0tHYnNjakw5anEzejRZeFlZbkozWG9QdTJ3RkJ1cDIwLXpKRjV3dkFPM1d4ckUwNnU1aHEwMkk4QXhkYi1CTGlHVlVLeER3RG93dW1Kb3B4ZHV6T2RrSjZzYlJHcU5MSWN3RWFnQ0lPVWhnQlgtcXFaa1JQTzU3WXVmZ2RjVTM2QnI0?oc=5",
+     "player": "Michael Penix Jr.",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T13:23+00:00",
+   "player": "Easton Mascarenas-Arnold",
+   "team": "CLE",
+   "signal": "will_start",
+   "qb": false,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 7.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T13:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Cleveland Browns LB ready to take on an expanded role",
+     "quote": "Easton Mascarenas-Arnold moves into a starting role he has been preparing for all season",
+     "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-lb-ready-expanded-130051496.html",
+     "player": "Easton Mascarenas-Arnold",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T13:23+00:00",
+   "player": "Mason McCormick",
+   "team": "PIT",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_PIT_JAX",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 31.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T13:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Mason McCormick getting closer to returning to Steelers",
+     "quote": "Mason McCormick is getting close to returning to the Steelers' lineup",
+     "link": "https://sports.yahoo.com/nfl/articles/mason-mccormick-getting-closer-returning-130000036.html",
+     "player": "Mason McCormick",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T03:24+00:00",
+   "player": "Vega Ioane",
+   "team": "BAL",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_TB_BAL",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 17.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T03:24+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens RG Vega Ioane upgraded on 2nd injury report of Week 14",
+     "quote": "Ravens RG Vega Ioane upgraded on 2nd injury report of Week 14",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-rg-vega-ioane-upgraded-031205189.html",
+     "player": "Vega Ioane",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T02:23+00:00",
+   "player": "Chris Godwin Jr.",
+   "team": "TB",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_TB_BAL",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": 18.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T02:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Buccaneers vs. Ravens: Thursday injury report",
+     "quote": "returned to practice Thursday",
+     "link": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-ravens-thursday-injury-013255826.html",
+     "player": "Chris Godwin Jr.",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T02:23+00:00",
+   "player": "Cody Mauch",
+   "team": "TB",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_TB_BAL",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": 18.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T02:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Buccaneers vs. Ravens: Thursday injury report",
+     "quote": "returned to practice Thursday",
+     "link": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-ravens-thursday-injury-013255826.html",
+     "player": "Cody Mauch",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T01:23+00:00",
+   "player": "Austin Jackson",
+   "team": "MIA",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 19.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T01:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Austin Jackson Returns as Dolphins Get Injury Boost Before Bears Game - Yahoo Sports",
+     "quote": "Austin Jackson Returns as Dolphins Get Injury Boost Before Bears Game",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOODZobGFzd2ZlRWZJQWp1U1oxbmFuWlJxaEtxalBpSENXVHFoeTR0NzdwNkFkV0dObDNfWjdqVVJIX3F4OVNWMzBMMzBZaDQ5ZDl5LTdKanBRaGZXd1FnZjNUWktoRlMyYldzdldzU3k1UTBWRDhudWJScmdXbEdMVTVyamVtX2EwMUw4QWZyaldJd1ZoYVE?oc=5",
+     "player": "Austin Jackson",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Blake Cashman",
+   "team": "MIN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -27.4,
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Thursday Night Football: LB Blake Cashman is active for Vikings vs. Patriots",
+     "quote": "The Vikings will have linebacker Blake Cashman for Thursday Night Football",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-lb-blake-cashman-is-active-for-vikings-vs-patriots",
+     "player": "Blake Cashman",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Jayden Daniels",
+   "team": "WAS",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_14_HOU_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 20.6,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "google_qb",
+     "outlet": "NFL.com",
+     "title": "Washington Commanders quarterback Jayden Daniels will start Sunday vs. Houston Texans | 'The NFL Report' - NFL.com",
+     "quote": "Washington Commanders quarterback Jayden Daniels will start Sunday vs. Houston Texans",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFpPTlVDd0lmZEZjanh2eFRVX2JSSzg4dlhtZUtCQk1WaENpTWEtVDkzeVlnMkJNRVFDV2UwYnVnckMxR0xRME8yUjBwbERrZk42NThfbmtIVXViaGFjUndDb3hoc1pOMjBmekxCZHkwUnp1dXpsTFFYZjJFLTdjQ1pLaDFkcElEcUxhMg?oc=5",
+     "player": "Jayden Daniels",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Kyle Williams",
+   "team": "NE",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:andrewcallahan.bsky.social (NE)",
+     "title": "Patriots inactives vs. Minnesota: QB Drake Maye WR Kyle Williams OT Marcus Bryant OT Dametrious Crownover DT Eric Gregory CB Channing Canada",
+     "quote": "WR Kyle Williams",
+     "link": "https://bsky.app/profile/andrewcallahan.bsky.social/post/3n4e3houj3k2p",
+     "player": "Kyle Williams",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Marcus Bryant",
+   "team": "NE",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:andrewcallahan.bsky.social (NE)",
+     "title": "Patriots inactives vs. Minnesota: QB Drake Maye WR Kyle Williams OT Marcus Bryant OT Dametrious Crownover DT Eric Gregory CB Channing Canada",
+     "quote": "OT Marcus Bryant",
+     "link": "https://bsky.app/profile/andrewcallahan.bsky.social/post/3n4e3houj3k2p",
+     "player": "Marcus Bryant",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Dametrious Crownover",
+   "team": "NE",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:andrewcallahan.bsky.social (NE)",
+     "title": "Patriots inactives vs. Minnesota: QB Drake Maye WR Kyle Williams OT Marcus Bryant OT Dametrious Crownover DT Eric Gregory CB Channing Canada",
+     "quote": "OT Dametrious Crownover",
+     "link": "https://bsky.app/profile/andrewcallahan.bsky.social/post/3n4e3houj3k2p",
+     "player": "Dametrious Crownover",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Eric Gregory",
+   "team": "NE",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:andrewcallahan.bsky.social (NE)",
+     "title": "Patriots inactives vs. Minnesota: QB Drake Maye WR Kyle Williams OT Marcus Bryant OT Dametrious Crownover DT Eric Gregory CB Channing Canada",
+     "quote": "DT Eric Gregory",
+     "link": "https://bsky.app/profile/andrewcallahan.bsky.social/post/3n4e3houj3k2p",
+     "player": "Eric Gregory",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Channing Canada",
+   "team": "NE",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:andrewcallahan.bsky.social (NE)",
+     "title": "Patriots inactives vs. Minnesota: QB Drake Maye WR Kyle Williams OT Marcus Bryant OT Dametrious Crownover DT Eric Gregory CB Channing Canada",
+     "quote": "CB Channing Canada",
+     "link": "https://bsky.app/profile/andrewcallahan.bsky.social/post/3n4e3houj3k2p",
+     "player": "Channing Canada",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Christian Barmore",
+   "team": "NE",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -27.4,
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "team_sites_3",
+     "outlet": "New England Patriots",
+     "title": "Inactives Analysis: DT Christian Barmore, CB Carlton Davis III return for Patriots vs. Vikings on Thursday Night Football - New England Patriots",
+     "quote": "DT Christian Barmore, CB Carlton Davis III return for Patriots vs. Vikings",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnh4VGRGUDhKbG1ISktUSFA2bUZiLS1aa0NVMlN1aXpmYlV3TlJZZjlwM0dPLXdrbThNQk1zejdESHAwUkpqbGo3emI5RW5oalRROGpvV2RRYU8wWmQzbUpadW9aSXg2RzZsMGZPd0s2eVRaTU9uVVphWDlaUTFZTzk2ZWFMSjJ5NkVNNmtqZ0QtQUpmb0hoWm56Z0s2bVlIeks4QXBIUE5QTmNDa0dxazFyTnZhNDU2TlB2MWJMRmpVM0dYTTV4MlpPd2JuTUpsTFBkYTFkdlZlbmxPcGY5NU1R?oc=5",
+     "player": "Christian Barmore",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Carlton Davis III",
+   "team": "NE",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -27.4,
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "team_sites_3",
+     "outlet": "New England Patriots",
+     "title": "Inactives Analysis: DT Christian Barmore, CB Carlton Davis III return for Patriots vs. Vikings on Thursday Night Football - New England Patriots",
+     "quote": "DT Christian Barmore, CB Carlton Davis III return for Patriots vs. Vikings",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNnh4VGRGUDhKbG1ISktUSFA2bUZiLS1aa0NVMlN1aXpmYlV3TlJZZjlwM0dPLXdrbThNQk1zejdESHAwUkpqbGo3emI5RW5oalRROGpvV2RRYU8wWmQzbUpadW9aSXg2RzZsMGZPd0s2eVRaTU9uVVphWDlaUTFZTzk2ZWFMSjJ5NkVNNmtqZ0QtQUpmb0hoWm56Z0s2bVlIeks4QXBIUE5QTmNDa0dxazFyTnZhNDU2TlB2MWJMRmpVM0dYTTV4MlpPd2JuTUpsTFBkYTFkdlZlbmxPcGY5NU1R?oc=5",
+     "player": "Carlton Davis III",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Blake Cashman",
+   "team": "MIN",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Blake Cashman is back for the Vikings; he\u2019ll be active tonight after returning from his back injury. Vikings inactives vs. Patriots: Andrew ",
+     "quote": "Blake Cashman is back for the Vikings; he'll be active tonight after returning from his back injury",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4e2p6tn5m25",
+     "player": "Blake Cashman",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Max Brosmer",
+   "team": "MIN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Blake Cashman is back for the Vikings; he\u2019ll be active tonight after returning from his back injury. Vikings inactives vs. Patriots: Andrew ",
+     "quote": "Vikings inactives vs. Patriots: Max Brosmer",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4e2p6tn5m25",
+     "player": "Max Brosmer",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Jakobe Thomas",
+   "team": "MIN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Blake Cashman is back for the Vikings; he\u2019ll be active tonight after returning from his back injury. Vikings inactives vs. Patriots: Andrew ",
+     "quote": "Vikings inactives vs. Patriots: Jakobe Thomas",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4e2p6tn5m25",
+     "player": "Jakobe Thomas",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-11T00:26+00:00",
+   "player": "Carson Wentz",
+   "team": "MIN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_MIN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Blake Cashman is back for the Vikings; he\u2019ll be active tonight after returning from his back injury. Vikings inactives vs. Patriots: Andrew ",
+     "quote": "Vikings inactives vs. Patriots: Carson Wentz (emergency 3rd QB)",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4e2p6tn5m25",
+     "player": "Carson Wentz",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-10T22:23+00:00",
    "player": "Denzel Boston",
@@ -215,7 +781,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": true,
    "evidence": [
     {
@@ -244,7 +813,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -498,7 +1070,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": -1.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -523,7 +1098,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": -1.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -573,7 +1151,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.3,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -605,6 +1186,16 @@
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRE4yUmlkNGVJRWJiN3RlMW5kN0xYTVNtZ3U5QWFoZWtnUWFaekd6QVNhcDUxZUhaanp5bEhiaTF1N3dfSkJwam9LRS1DcDJKcWJ0eUp4ajFvUjlSWnpkMGtxUEt5dklTVEl4VTVTeHh5X2xCZlJnUnItZmIyR2xjYzdXQ3hZc1Nhd1M2SXNaemg1aHdlV09BdEIwSGR2RGNaOFZzS1Q4UHJQRVlVQjE0Y0o1Q0ZBNTdVbFpoa3BuTklqS3lM?oc=5",
      "player": "Isaiah Rodgers",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Blake Cashman is back for the Vikings; he\u2019ll be active tonight after returning from his back injury. Vikings inactives vs. Patriots: Andrew ",
+     "quote": "Vikings inactives vs. Patriots: Isaiah Rodgers",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4e2p6tn5m25",
+     "player": "Isaiah Rodgers",
+     "signal": "out"
     }
    ]
   },
@@ -618,7 +1209,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.3,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -648,6 +1242,16 @@
      "title": "Vikings rule out cornerback Isaiah Rodgers and star return man Myles Price against the Patriots - The Washington Post",
      "quote": "Vikings rule out...star return man Myles Price against the Patriots",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRE4yUmlkNGVJRWJiN3RlMW5kN0xYTVNtZ3U5QWFoZWtnUWFaekd6QVNhcDUxZUhaanp5bEhiaTF1N3dfSkJwam9LRS1DcDJKcWJ0eUp4ajFvUjlSWnpkMGtxUEt5dklTVEl4VTVTeHh5X2xCZlJnUnItZmIyR2xjYzdXQ3hZc1Nhd1M2SXNaemg1aHdlV09BdEIwSGR2RGNaOFZzS1Q4UHJQRVlVQjE0Y0o1Q0ZBNTdVbFpoa3BuTklqS3lM?oc=5",
+     "player": "Myles Price",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "Blake Cashman is back for the Vikings; he\u2019ll be active tonight after returning from his back injury. Vikings inactives vs. Patriots: Andrew ",
+     "quote": "Vikings inactives vs. Patriots: Myles Price",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n4e2p6tn5m25",
      "player": "Myles Price",
      "signal": "out"
     }
@@ -769,6 +1373,16 @@
      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ21fRU92SDB3azJMWXRyNmdxeFpqVGs3LWsxTHl5WDVpVXBZc1FYUXpKZm5jT0UwdzRMUUdZVzloaU5qVXo2MF9meE02N2Nzd0s4NmYxcWRCaFdFbFFzdnlPZzNnRmNtNThWbWpLeXdPX2VYMUVaZHhIYzdKdWtVSU41WWdnRXU1R3lJVERpdFIzQ0g4ck4tcWZxc2xnTDR2RWI4?oc=5",
      "player": "Penix",
      "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-11T01:23+00:00",
+     "source": "google_qb",
+     "outlet": "The Washington Post",
+     "title": "Falcons quarterback Penix is placed on IR and will miss at least 4 games with left shoulder sprain - The Washington Post",
+     "quote": "Falcons quarterback Penix is placed on IR and will miss at least 4 games with left shoulder sprain",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaExKM0diQ3N3QzZNekkyQWxPSU5zY3JBY2pfMWRESFJtME1qZXBQZFExSDFDNDQ5bXJ0aVVlSEstWkI5UnR4UE9TYU1BNjlOc21GV0ZzbmFmam1JSzhRekN4YWV3YXhzUnNPbkdvN1FSN1NfbFZTSFRCUUNFcXBMX253enFFYTljcDM0VVBqSEhGeEtoQ3JKTHR1OEhUcUJVMUdCSmNWZzJKMFo1Tk1LcFhLaktrSEcwcDJpeXlR?oc=5",
+     "player": "Penix",
+     "signal": "injured_reserve"
     }
    ]
   },
@@ -786,7 +1400,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": true,
    "evidence": [
     {
@@ -1256,7 +1873,10 @@
    "roster": "match",
    "certainty": 0.65,
    "lead_vs_report_h": 12.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1285,7 +1905,10 @@
     "after": 0.0,
     "before": 0.5
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1310,7 +1933,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 18.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1550,7 +2176,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 23.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1800,7 +2429,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 26.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1895,7 +2527,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 28.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2270,7 +2905,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -2320,6 +2958,26 @@
      "title": "What happened to Drake Maye? Latest on Patriots QB&#39;s injury, potential return date",
      "quote": "Drake Maye is nearly four weeks into his recovery from a fractured fibula",
      "link": "https://sports.yahoo.com/nfl/articles/happened-drake-maye-latest-patriots-114548804.html",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:andrewcallahan.bsky.social (NE)",
+     "title": "Patriots inactives vs. Minnesota: QB Drake Maye WR Kyle Williams OT Marcus Bryant OT Dametrious Crownover DT Eric Gregory CB Channing Canada",
+     "quote": "QB Drake Maye",
+     "link": "https://bsky.app/profile/andrewcallahan.bsky.social/post/3n4e3houj3k2p",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-11T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikereiss.bsky.social (NE)",
+     "title": "Patriots inactives: \ud83c\udfc8 WR Kyle Williams \ud83c\udfc8 CB Channing Canada \ud83c\udfc8 OT Marcus Bryant \ud83c\udfc8 OT Dametrious Crownover \ud83c\udfc8 DT Eric Gregory \ud83c\udfc8 QB Drake Maye (",
+     "quote": "QB Drake Maye (fibula)",
+     "link": "https://bsky.app/profile/mikereiss.bsky.social/post/3n4e2ww5mfs2p",
      "player": "Drake Maye",
      "signal": "out"
     }
@@ -2672,6 +3330,16 @@
      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNUpuQ2RRMVNYN1ZrTUJWOWtRSGtXV1V3MmpJTjNlcEdRUjlyeUpWRXh3LUVFWk9fa0FUcUdiRmc0b09MZllWR1FRdmltQ2JLUVExT1V1eE82TzdGRnJwaWlnWnhkRVdfZUtITVZEMWtfR1JiaEVrU3hyWXJvUnRfWkltMzU3VkUxX0haQlFqM0ZTbl9FVFIzbzVSQ05YVzB3UGZiUTdaQklvZVdCWVJWV0pzUnQyeGFtZlZuTHhzTEd2dFhlcWxBRnV5X2VsMEExZWZHbXhFa0tBdU9uRG54bjRPYjkySDNnWTNwM2pYTFA1Z1Z2VFc3cHRDdVpEeDVObHZUWDhR?oc=5",
      "player": "Malik Willis",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-11T03:24+00:00",
+     "source": "google_qb",
+     "outlet": "Athlon Sports",
+     "title": "Dolphins QB Malik Willis Back at Practice, Could Start vs. Bears in Week 14 - Athlon Sports",
+     "quote": "Malik Willis Back at Practice, Could Start vs. Bears in Week 14",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZnRyTWJBQXV0MEZVbDhkcU1rZjYtTi1rX1dFNXBUa0p3YUxWZ081T2hHc3VSaHdNc3owdzdtM2pkX1ZLOVVCd3N3RjRjaEstaDRXWG1IUkZySUtmNlIwZmdiTUNoY2p5SHJMNWUxNkZDWWI0cWlrelB2SmNVNVRaVlZvUW5XbWtJOVE2Y0s5ZlNnTGd0bURneHJYMW15d0V1ZjZmZHJXcXgtYlZuTHlZa3hpc1pmdG11VVMwRw?oc=5",
+     "player": "Malik Willis",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -2724,7 +3392,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 58.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2749,7 +3420,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 58.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2774,7 +3448,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 58.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2799,7 +3476,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 58.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -121316,11 +121996,11 @@
  "promotion": {
   "eligible": false,
   "reasons": [
-   "precision 73% (needs >= 95%)"
+   "precision 74% (needs >= 95%)"
   ],
-  "n": 252,
-  "correct": 185,
-  "precision": 0.7341,
+  "n": 256,
+  "correct": 189,
+  "precision": 0.7383,
   "rules_version": 1,
   "min_n": 25,
   "min_precision": 0.95
