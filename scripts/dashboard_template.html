@@ -1175,6 +1175,7 @@ renderPickers(D.picks, 'nfl', D.picks_audit, {who:'NFL pickers', label:'all grad
 
 // per-track facts for the paper-bets summary: what it bets, when it can bet, and the research behind it
 // (evidence = one-shot holdout results from the rules files' notes and the README; `top` marks the strongest)
+const TI = k => TRACK_INFO[k] || {es:0, label:(TRACKS[k]||{}).short||k, what:(TRACKS[k]||{}).name||'', when:'', ev:'', tip:''};
 const TRACK_INFO = {
   ml_v2:{es:0.6, label:'Moneyline v2', what:"Moneyline where your book beats the sharp books' fair price and the model agrees",
     when:'Hourly, once the injury report is out and both QBs are confirmed',
@@ -1193,6 +1194,12 @@ const TRACK_INFO = {
   props_news:{es:0, label:'Props + news', what:"Over on the next men up when our news reader learns a regular WR, TE or RB is out, before the books adjust",
     when:'Within minutes of the news', ev:'New 2026 test · no history',
     tip:'Pre-registered 2026-10-30 (props_news_rules.json): the 2023-25 props studies used the official injury report and found the closing prop line efficient; this tests the window between the news and the books. Graded on closing-line value and how far the books move the line after we bet; 100 bets needed.'},
+  q1o:{es:0.5, label:'1Q overs (line shop)', what:"1st-quarter over at DraftKings or FanDuel priced 2%+ better than 3+ other books at the same number (mostly FanDuel)",
+    when:'Tue 7:10am, Fri 2:40pm, 5 h and ~75 min before kickoff (AZ)', ev:'+2.1% CLV · 25 bets 2023–25 · found after looking',
+    tip:'From the 2026-12-11 1Q study (output/research/q1/q1_report.md): every pre-registered 1Q under rule failed; this over rule was the comparison side and looked good afterwards (25 bets 2023–25, +2.1% closing-line value, ROI +11.5% ± 22). Because it was found after looking, the live record is its real test: 30 bets, closing-line value clearly above 0. Paper only, no alerts.'},
+  q1u:{es:0.2, label:'1Q unders (model, shadow)', what:"1st-quarter under the model (≈20% of the full-game total, key numbers) rates 4%+ good",
+    when:'Same checks as 1Q overs', ev:'+2.3% CLV · 23 bets 2023–25 · weak (t 1.6)',
+    tip:'Logged alongside the 1Q over track. The pre-registered 2% version failed its 2024–25 test (40 bets, +0.8% CLV); this stronger 4% cut was chosen after looking. Paper only, no alerts.'},
   props_rec:{es:2.7, label:'Receptions props', what:"Receptions over/under priced 2%+ better than other books' median", top:true,
     ev:'+2.7% CLV · 278 bets 2024–25',
     tip:'Rule set on 2023, tested once on 2024–25: 278 bets, +2.7% ± 0.4 closing line value; realized ROI −6% ± 6.5 (44% hit rate), about 6.5 bets a week.'},
@@ -1264,10 +1271,16 @@ function nextSlot(wins, tolMin){
   return best;
 }
 function trackWindow(key){
-  const R=RULES[key]||{}, I=TRACK_INFO[key], ko=g=>Date.parse(g.kickoff_utc||''), now=Date.now();
+  const R=RULES[key]||{}, I=TI(key), ko=g=>Date.parse(g.kickoff_utc||''), now=Date.now();
   const slot=(w,t)=>w?`<b>${w.now?'Open now':fmtWhen(w.at)}</b><small>${t}</small>`:`<small>${t}</small>`;
   if(key==='ml_v4') return slot(nextSlot(R.windows_utc||[['Tue','14:10'],['Fri','21:40'],['Sun','14:10']], R.window_tolerance_minutes??50), 'Tue & Sun 7:10am, Fri 2:40pm AZ');
   if(key==='props_news') return slot(null, 'When the news breaks (checked every ~15 min)');
+  if(key==='q1o'||key==='q1u'){
+    let w=nextSlot([['Tue','14:10'],['Fri','21:40']], 50);
+    for(const g of P.upcoming||[]){ const k=ko(g); if(!Number.isFinite(k)) continue;
+      for(const t of [k-5*3600e3, k-75*60e3]) if(t>now && (!w||t<w.at)) w={at:t, now:false}; }
+    return slot(w, 'Tue 7:10am, Fri 2:40pm, 5 h and ~75 min before each kickoff');
+  }
   if(key==='props_un') return slot(nextSlot(R.window_utc?[R.window_utc]:[['Tue','14:10']], R.window_tolerance_minutes??50), 'Tue 7:10am AZ');
   if(key==='totals_eu') return slot(nextSlot(R.windows_utc||[['Tue','14:10']], R.window_tolerance_minutes??50), 'Tue 7:10am AZ');
   if(key==='props_rec'){
@@ -1323,7 +1336,7 @@ function trackWindow(key){
     return clv*n/(n+20) + roi*n/(n+200); };
   const tracks=Object.keys(TRACKS).map(k=>[TRACKS[k].name,P[TRACKS[k].key],k]).filter(([,B])=>B&&!B.error)
     .map(t=>[...t, liveScore(t[1])])
-    .sort((a,b)=> (a[3]==null)-(b[3]==null) || (a[3]!=null ? b[3]-a[3] : (TRACK_INFO[b[2]].es??0)-(TRACK_INFO[a[2]].es??0)));
+    .sort((a,b)=> (a[3]==null)-(b[3]==null) || (a[3]!=null ? b[3]-a[3] : (TI(b[2]).es??0)-(TI(a[2]).es??0)));
   if(!tracks.length){document.getElementById('betswrap').hidden=true;return;}
   const failed=Object.keys(TRACKS).filter(k=>P[TRACKS[k].key]&&P[TRACKS[k].key].error).map(k=>TRACKS[k].short||TRACKS[k].name);
   const anyLive=tracks.some(([,B])=>B.mode==='live'), fmtP=x=>x>0?`+${x}`:`${x}`;
@@ -1335,7 +1348,7 @@ function trackWindow(key){
   const pctS=x=>`${x>0?'+':''}${(x*100).toFixed(1)}%`;
   const rankTip='Tracks with graded bets come first, ranked by a live score: closing-line value plus profit, each shrunk toward zero while the sample is small (a few lucky wins cannot jump a track to the top). Tracks with nothing graded yet follow, ranked by the strength of their research evidence. The order updates every run.';
   document.getElementById('betsum').innerHTML = `<thead><tr><th title="${esc(rankTip)}">#</th><th>Track</th><th>What it bets</th><th>Next betting window</th><th>Open</th><th title="Graded bets / bets needed before the track is judged">Graded</th><th>W–L</th><th title="Profit ÷ units staked on graded bets (flat or track stakes)">ROI</th><th title="Average closing line value of graded bets">Avg CLV</th><th>Status</th><th>Evidence (holdout)</th></tr></thead><tbody>`+
-    tracks.map(([,B,key,sc],i)=>{ const I=TRACK_INFO[key], r=B.record||{}, live=B.mode==='live', g=r.graded||0;
+    tracks.map(([,B,key,sc],i)=>{ const I=TI(key), r=B.record||{}, live=B.mode==='live', g=r.graded||0;
       const td=(l,html,cls='',tip='')=>`<td data-l="${l}"${cls?` class="${cls}"`:''}${tip?` title="${esc(tip)}"`:''}><div>${html}</div></td>`;
       const rk = sc!=null ? `<b>${i+1}</b><small> score ${sc>=0?'+':'−'}${Math.abs(sc*100).toFixed(1)}%</small>` : `<b>${i+1}</b><small> by evidence</small>`;
       return `<tr>${td('#',rk,'', sc!=null?`Score ${(sc*100).toFixed(2)}%: closing-line value plus ROI on ${g} graded bet${g===1?'':'s'}, each shrunk toward 0 while the sample is small`:`Nothing graded yet: ranked by research evidence (expected edge about ${I.es??0}% after discounting weak or after-the-fact findings)`)}${td('Track',ACT.has(key)?`<a class="tlink" href="#trk-${key}" title="Jump to this track's bets"><b>${I.label}</b></a>`:`<b>${I.label}</b>`)}${td('What it bets',esc(I.what),'wr')}${td('Next window',trackWindow(key),'wr nw')}`+
