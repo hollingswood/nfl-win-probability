@@ -157,7 +157,8 @@ RULE_FILES = {"ml_v1": "betting_rules.json", "spread": "spread_rules.json", "ml_
               "totals_eu": "totals_early_under_rules.json", "props_rec": "props_receptions_rules.json", "props_un": "props_unders_rules.json", "props_news": "props_news_rules.json",
               "aplus_ml": "grade_aplus_ml_rules.json", "aplus_sp": "grade_aplus_spread_rules.json",
               "aplus_tot": "grade_aplus_totals_rules.json", "exch": "exchange_value_rules.json",
-              "pre": "preseason_prior_rules.json", "tue": "tuesday_move_rules.json"}
+              "pre": "preseason_prior_rules.json", "tue": "tuesday_move_rules.json",
+              "q1o": "q1_over_rules.json", "q1u": "q1_under_model_rules.json"}
 
 
 def load_rule_limits(root: Path = ROOT) -> dict:

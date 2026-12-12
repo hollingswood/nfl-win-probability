@@ -404,6 +404,11 @@ def cmd_update(df: pd.DataFrame, today: dt.date, horizon_days: int = 9, offline:
         result["props_receptions_bets"] = {"error": str(e)}
         print("props receptions bets: failed:", e)
     try:
+        from . import q1_totals    # 1Q over shop + 1Q under model shadow (2026-12-12; paper only, no alerts)
+        result.update(q1_totals.process(result, ROOT / "history", fetch=None if offline else odds_lib.fetch_event_props))
+    except Exception as e:
+        print("q1 tracks: failed:", e)
+    try:
         from . import props_news   # grading + record (triggers run in the QB-news check)
         result["props_news_bets"] = props_news.process(result, ROOT / "history", games=df)
     except Exception as e:
@@ -752,6 +757,14 @@ def cmd_watch(now: dt.datetime | None = None) -> dict | None:
                 print(f"watch: new {key} paper bet {b['id']} {b['price']:+d} at {b['book']}")
         except Exception as e:
             print(f"watch: {key} failed: {e}")
+    try:
+        from . import q1_totals
+        for key, res in q1_totals.process(pred, ROOT / "history", now=now, fetch=odds_lib.fetch_event_props).items():
+            pred[key] = res
+            for b in res.get("new", []):
+                print(f"watch: new {key} paper bet {b['id']} {b['price']:+d} at {b['book']}")
+    except Exception as e:
+        print(f"watch: q1 tracks failed: {e}")
     _aplus_tracks(pred, no_games, now)
     _grade_v2_record(pred)
     _totals_grade_record(pred)

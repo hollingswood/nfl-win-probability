@@ -620,6 +620,8 @@ const TRACKS = {
   props_un:{name:'Props · Tuesday star unders (rush yds, receptions, rec yds)', key:'props_unders_bets', short:'Tue unders'},
   props_news:{name:'Props + news · next man up when a regular WR/TE/RB is reported out (new 2026 test)', key:'props_news_bets', short:'Props + news'},
   night:{name:'Night games · western team', key:'night_west_bets', short:'Night game'},
+  q1o:{name:'1st quarter · overs priced 2%+ better than other books at the same number (new test, mostly FanDuel)', key:'q1_over_bets', short:'1Q over'},
+  q1u:{name:'1st quarter · unders the model rates 4%+ good (shadow log)', key:'q1_under_model_bets', short:'1Q under'},
   aplus_ml:{name:'A+ moneyline · every moneyline-grade A+ offer', key:'aplus_ml_bets', short:'A+ ML'},
   aplus_sp:{name:'A+ spread · every spread-grade A+ offer', key:'aplus_spread_bets', short:'A+ spread'},
   aplus_tot:{name:'A+ totals · every totals-grade A+ offer', key:'aplus_totals_bets', short:'A+ totals'},
@@ -637,8 +639,8 @@ const od = x => x==null ? '' : x>0 ? `+${x}` : `−${Math.abs(x)}`;          // 
 const ptd = x => x>0 ? `+${x}` : x<0 ? `−${Math.abs(x)}` : 'PK';
 const niceReason = r => plain(r, null);
 const RULES = D.rules || {};
-const CHIP = {ml_v2:'ML v2', ml_v3:'ML v3', ml_v23:'ML v2 + v3', ml_v4:'ML v4', ml_v1:'Original model', spread:'Original model', night:'Night game', totals:'Wind under', totals_eu:'Early under', props_rec:'Rec props', props_un:'Tue unders', props_news:'Props + news', aplus_ml:'A+ ML', aplus_sp:'A+ spread', aplus_tot:'A+ totals', exch:'Exchange', kmk:'Kalshi maker', fut:'Futures', pre:'Preseason', tue:'Tue move'};
-const LEDGER = {ml_v2:'ml_v2_bets', ml_v3:'ml_v3_bets', ml_v23:'ml_v2_bets', ml_v4:'ml_v4_bets', ml_v1:'bets', spread:'spread_bets', night:'night_west_bets', totals:'totals_wind_bets', totals_eu:'totals_early_under_bets', props_rec:'props_receptions_bets', props_un:'props_unders_bets', props_news:'props_news_bets', aplus_ml:'aplus_ml_bets', aplus_sp:'aplus_spread_bets', aplus_tot:'aplus_totals_bets', exch:'exchange_value_bets', kmk:'kalshi_maker_bets', fut:'futures_shop_bets', pre:'preseason_prior_bets', tue:'tuesday_move_bets', qbn:'qb_news_bets'};
+const CHIP = {ml_v2:'ML v2', ml_v3:'ML v3', ml_v23:'ML v2 + v3', ml_v4:'ML v4', ml_v1:'Original model', spread:'Original model', night:'Night game', totals:'Wind under', totals_eu:'Early under', props_rec:'Rec props', props_un:'Tue unders', props_news:'Props + news', aplus_ml:'A+ ML', aplus_sp:'A+ spread', aplus_tot:'A+ totals', exch:'Exchange', kmk:'Kalshi maker', fut:'Futures', pre:'Preseason', tue:'Tue move', q1o:'1Q over', q1u:'1Q under'};
+const LEDGER = {ml_v2:'ml_v2_bets', ml_v3:'ml_v3_bets', ml_v23:'ml_v2_bets', ml_v4:'ml_v4_bets', ml_v1:'bets', spread:'spread_bets', night:'night_west_bets', totals:'totals_wind_bets', totals_eu:'totals_early_under_bets', props_rec:'props_receptions_bets', props_un:'props_unders_bets', props_news:'props_news_bets', aplus_ml:'aplus_ml_bets', aplus_sp:'aplus_spread_bets', aplus_tot:'aplus_totals_bets', exch:'exchange_value_bets', kmk:'kalshi_maker_bets', fut:'futures_shop_bets', pre:'preseason_prior_bets', tue:'tuesday_move_bets', qbn:'qb_news_bets', q1o:'q1_over_bets', q1u:'q1_under_model_bets'};
 const TIMING = /injury report not out|starting QB not confirmed|only bets at the|bets only in the last/;
 const rangeTxt = k => { const r=RULES[k==='ml_v23'?'ml_v2':k]; return r&&r.min_odds!=null&&r.max_odds!=null ? ` (${od(r.min_odds)} to ${od(r.max_odds)})` : ''; };
 const fmtWhen = ms => new Date(ms).toLocaleString('en-US',{timeZone:'America/Phoenix',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' AZ';

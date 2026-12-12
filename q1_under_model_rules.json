@@ -1,0 +1,38 @@
+{
+  "track": "q1_under_model",
+  "version": 1,
+  "frozen_on": "2026-12-12",
+  "market": "totals_q1",
+  "snapshots": {
+    "tue": "Tuesday 14:10 UTC +-50 min, games kicking off within 7 days",
+    "early": "Friday 21:40 UTC +-50 min for games kicking off on a Sunday (UTC), else kickoff - 24 h +-50 min (the research 'early' snapshot)",
+    "sunam": "kickoff - 5 h +-35 min",
+    "close": "45-105 min before kickoff (the research 'close' was kickoff - 75 min)",
+    "note": "each snapshot fetched once per game (Odds API per-event call, markets=totals_q1, regions=us: 1 credit). The research only had early + close; tue and sunam add chances to catch an outlier and are part of THIS test"
+  },
+  "quote_filter": "both prices in [-300, 250] and |price| >= 100, overround 1.00-1.15, point 3..20 (research load_derivs filter)",
+  "books": "my_books.json (DraftKings, FanDuel, theScore Bet; theScore Bet does not post 1Q totals in the feed)",
+  "sizing": {
+    "units": 1.0
+  },
+  "grading": {
+    "result": "1st-quarter points from ESPN's scoreboard line scores (period 1 of each team), nflverse play-by-play as a fallback; push refunds",
+    "close": "our close snapshot (45-105 min before kickoff) of the game",
+    "clv": "EV of the bet under the close consensus: median over every close quote of its implied 1Q mean (key-number pmf, q1_model.json), priced at our point (research `clv`)"
+  },
+  "note": "Shadow log of the pre-registered U1 rule's stronger cut (model EV >= 4%), logged alongside the 1Q over track because it uses the same odds checks. U1 at 2% FAILED its 2024-25 holdout (40 bets, CLV +0.8%, t 0.8); the 4% cut was 23 bets, CLV +2.3% (t 1.6) over 2023-25, chosen after looking. Paper only, no alerts. Do not edit; bump version.",
+  "qualify": {
+    "side": "under",
+    "model": "q1_model.json: E[1Q pts] = b0 + b1*T + b2*|S| with T = the sharp full-game total (live_odds.totals.sharp_total, else consensus_total) and S = the sharp spread (live_odds.sharp_spreads, else consensus_home_margin) from the latest odds snapshot; key-number pmf",
+    "min_ev": 0.04,
+    "max_ev": 0.5,
+    "one_bet_per_game": "the first snapshot where an allowed-book under qualifies; best EV among allowed books at that snapshot"
+  },
+  "validation": {
+    "min_bets": 30,
+    "avg_clv_positive_with_p_below": 0.025,
+    "realized_roi_above": -0.1,
+    "clv_definition": "see grading.clv"
+  },
+  "ledger": "paper_bets_q1_under_model.json"
+}

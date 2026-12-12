@@ -1,0 +1,39 @@
+{
+  "track": "q1_over",
+  "version": 1,
+  "frozen_on": "2026-12-12",
+  "market": "totals_q1",
+  "snapshots": {
+    "tue": "Tuesday 14:10 UTC +-50 min, games kicking off within 7 days",
+    "early": "Friday 21:40 UTC +-50 min for games kicking off on a Sunday (UTC), else kickoff - 24 h +-50 min (the research 'early' snapshot)",
+    "sunam": "kickoff - 5 h +-35 min",
+    "close": "45-105 min before kickoff (the research 'close' was kickoff - 75 min)",
+    "note": "each snapshot fetched once per game (Odds API per-event call, markets=totals_q1, regions=us: 1 credit). The research only had early + close; tue and sunam add chances to catch an outlier and are part of THIS test"
+  },
+  "quote_filter": "both prices in [-300, 250] and |price| >= 100, overround 1.00-1.15, point 3..20 (research load_derivs filter)",
+  "books": "my_books.json (DraftKings, FanDuel, theScore Bet; theScore Bet does not post 1Q totals in the feed)",
+  "sizing": {
+    "units": 1.0
+  },
+  "grading": {
+    "result": "1st-quarter points from ESPN's scoreboard line scores (period 1 of each team), nflverse play-by-play as a fallback; push refunds",
+    "close": "our close snapshot (45-105 min before kickoff) of the game",
+    "clv": "EV of the bet under the close consensus: median over every close quote of its implied 1Q mean (key-number pmf, q1_model.json), priced at our point (research `clv`)"
+  },
+  "note": "1Q OVER line shopping. Found post hoc in the 2026-12-11 1Q-unders study (output/research/q1/q1_report.md): it was the OVER control of the pre-registered same-point shop rule. 2023-25 replay, DK/FD, first sighting per game, EV >= 2% vs >= 3 other books at the same point: 25 bets (5 / 15 / 5 by season), CLV +2.1% (t 6.7), ROI +11.5% +- 22%; mostly FanDuel. Because it was picked after looking, the live record is its only real test. Paper only, no alerts. Do not edit to fit results; bump version.",
+  "qualify": {
+    "side": "over",
+    "min_other_books_same_point": 3,
+    "fair_probability": "leave-one-out median no-vig (multiplicative) P(over) of the OTHER books (regions=us, allowed or not) quoting the SAME point at this snapshot",
+    "min_ev": 0.02,
+    "max_ev": 0.5,
+    "one_bet_per_game": "the first snapshot where an allowed-book over qualifies; best EV among allowed books at that snapshot"
+  },
+  "validation": {
+    "min_bets": 30,
+    "avg_clv_positive_with_p_below": 0.025,
+    "realized_roi_above": -0.1,
+    "clv_definition": "see grading.clv; passes = paper track judged a success, still not a live recommendation by itself"
+  },
+  "ledger": "paper_bets_q1_over.json"
+}

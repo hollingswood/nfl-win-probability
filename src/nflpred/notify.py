@@ -23,9 +23,10 @@ TRACK_NAMES = {
     "ml_v4_bets": "Moneyline v4", "night_west_bets": "Night west", "totals_wind_bets": "Wind under",
     "totals_early_under_bets": "Early under", "props_receptions_bets": "Receptions prop", "props_unders_bets": "Tuesday under", "props_news_bets": "Props + news",
     "aplus_ml_bets": "A+ moneyline", "aplus_spread_bets": "A+ spread", "aplus_totals_bets": "A+ total",
-    "exchange_value_bets": "Exchange value", "preseason_prior_bets": "Preseason prior", "tuesday_move_bets": "Tuesday move", "cfb_ml_bets": "College ML", "cfb_shop_bets": "College shop vs sharp", "cfb_shop_v3_bets": "College shop, stricter overs (test)", "cfb_aplus_bets": "College A+", "qb_news_bets": "QB news (speed)", "cfb_body_clock_bets": "College body clock (unvalidated)", "cfb_picker_follow_bets": "Following Brandon Marcello",
+    "exchange_value_bets": "Exchange value", "preseason_prior_bets": "Preseason prior", "tuesday_move_bets": "Tuesday move", "cfb_ml_bets": "College ML", "cfb_shop_bets": "College shop vs sharp", "cfb_shop_v3_bets": "College shop, stricter overs (test)", "cfb_aplus_bets": "College A+", "qb_news_bets": "QB news (speed)", "cfb_body_clock_bets": "College body clock (unvalidated)", "cfb_picker_follow_bets": "Following Brandon Marcello", "q1_over_bets": "1Q over (line shop)", "q1_under_model_bets": "1Q under (model, shadow)",
 }
 QUIET_TRACKS = {"props_unders_bets"}
+SILENT_TRACKS = {"q1_over_bets", "q1_under_model_bets"}   # paper only, no phone/email alerts (Tyler, 2026-12-12)
 # Email (2026-11-30, Tyler): these tracks' new picks also go out by email, one email per run. Needs GitHub secrets
 # GMAIL_USER + GMAIL_APP_PASSWORD (a Gmail app password, sent through smtp.gmail.com) and EMAIL_TO (comma-separated).
 # The address lives only in secrets: the repo is public.
@@ -232,7 +233,7 @@ def is_bet_block(key: str) -> bool:
 def collect(pred: dict) -> list[tuple[str, dict]]:
     out = []
     for key, block in pred.items():
-        if is_bet_block(key) and isinstance(block, dict):
+        if is_bet_block(key) and key not in SILENT_TRACKS and isinstance(block, dict):
             for b in block.get("new") or []:
                 out.append((key, b))
     return out
