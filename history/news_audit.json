@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-13T14:49+00:00",
- "signals": 24348,
- "units": 5784,
+ "generated_at": "2026-12-13T16:14+00:00",
+ "signals": 24362,
+ "units": 5786,
  "skipped": {
   "team_unclear": 552,
   "no_game": 592,
   "not_game_week": 1793
  },
  "roster_check": {
-  "match": 22879,
-  "team_mismatch": 880,
+  "match": 22889,
+  "team_mismatch": 884,
   "not_found": 586,
   "ambiguous": 3
  },
  "graded": 2686,
- "pending": 187,
+ "pending": 189,
  "overall": {
   "n": 2686,
   "correct": 2204,
@@ -66,7 +66,7 @@
   "n": 314,
   "correct": 211,
   "pct": 67.2,
-  "pending": 27
+  "pending": 28
  },
  "rule_population": {
   "n": 256,
@@ -80,7 +80,7 @@
   "pct": 73.2
  },
  "lead_vs_report_hours": {
-  "n": 2873,
+  "n": 2875,
   "median": 20.6,
   "share_before_report": 62.8
  },
@@ -91,6 +91,57 @@
   "avg_after_negative_signals": -0.28
  },
  "rows": [
+  {
+   "seen_at": "2026-12-13T15:23+00:00",
+   "player": "Josh Jacobs",
+   "team": "GB",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_BUF_GB",
+   "roster": "team_mismatch",
+   "certainty": 0.75,
+   "lead_vs_report_h": -42.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T15:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Josh Jacobs likely to play in Week 14 - Yahoo Sports",
+     "quote": "likely to play in Week 14",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWjF1UE0wbmlaclh5Ykx0UlkxZHhKeXNUcjRrTmJvcXBhMWNsREZ0SjhOUE5MdVRBakdpeDVGSkJOR0g5LTkyLVNIX0FrNG9vUjFMcVQzTGhNSk1TRGxNNUh2MU5jWTlOTFhyY09CVEhqa0J3cnJobzRBOGlVZ2JZN2NmVkZtLXdm?oc=5",
+     "player": "Josh Jacobs",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T15:23+00:00",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "signal": "returning",
+   "qb": true,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 0.5,
+   "lead_vs_report_h": -42.4,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T15:23+00:00",
+     "source": "google_qb",
+     "outlet": "CBS Sports",
+     "title": "Dolphins vs. Bears: Miami names starting QB against Chicago as Malik Willis eyes his return from IR - CBS Sports",
+     "quote": "Malik Willis eyes his return from IR",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLWVaQ1M2MUd0akJueFdGREpBVXNwN0ZjaEJvVHJfWmRqdU53bE56UzVaZGxiXzNaazBHc2dyT0taenRGb2QtX25LYlhxSWhQdU90VDd2SkJyZVc0amdGQUcwQU5mZWl4YXZCbUNrREJRZUJiMWZwOUhTQjhnYTN2cnI4c0hlbjFJaDhYY2JDRVpEWkswSHc?oc=5",
+     "player": "Malik Willis",
+     "signal": "returning"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-13T13:23+00:00",
    "player": "Ashton Jeanty",
@@ -172,6 +223,36 @@
      "title": "Rams' Matthew Stafford playing through serious elbow injury that could require offseason surgery, per report",
      "quote": "Stafford hasn't missed a snap despite the injury",
      "link": "https://www.cbssports.com/nfl/news/rams-matthew-stafford-serious-elbow-injury-offseason-surgery/",
+     "player": "Matthew Stafford",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-13T15:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "News of a Matthew Stafford UCL sprain is, and isn't, surprising",
+     "quote": "intends to keep playing through it",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/news-of-a-matthew-stafford-ucl-sprain-is-and-isnt-surprising",
+     "player": "Matthew Stafford",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-13T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Matthew Stafford dealing with UCL sprain, surgery a possibility",
+     "quote": "Stafford does in fact have an injury to his right elbow",
+     "link": "https://sports.yahoo.com/nfl/articles/matthew-stafford-dealing-ucl-sprain-150356449.html",
+     "player": "Matthew Stafford",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-13T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Matthew Stafford reportedly dealing with UCL sprain in his throwing elbow, intends to keep playing through it",
+     "quote": "intends to keep playing through it",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/matthew-stafford-reportedly-dealing-with-ucl-sprain-in-his-throwing-elbow-intends-to-keep-playing-through-it-144510671.html",
      "player": "Matthew Stafford",
      "signal": "expected_to_play"
     }
@@ -1448,6 +1529,16 @@
      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWp5cE4wajJ2UWhqdXpfZFhjV3hXNUJGUnhzN0pYeEZ2a2VrVWctbDdmWjNTVVRqTU5odjhrQTVvRUoyMUZxTENGa3lsQ0NHeTFFdjZrS2JnN0xaeDFIME1BeUp2X1FSa1hEYVROZnpVRkMwTEc3YWN2NEZHV3Vrb25rWlotRVQ0V3QzbGFrMjQtek1MU0JsaE1Ub0NBMjZFMTA0MTB0U1ZnWmhudEJv?oc=5",
      "player": "Quenton Nelson",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-13T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Quenton Nelson likely to play",
+     "quote": "likely to play",
+     "link": "https://sports.yahoo.com/nfl/articles/quenton-nelson-likely-play-145421818.html",
+     "player": "Quenton Nelson",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -2380,6 +2471,16 @@
      "title": "Week 14 NFL injury news, live updates: Jahmyr Gibbs, D&#39;Andre Swift could sit; Cam Skattebo, Tee Higgins to play",
      "quote": "Cam Skattebo, Tee Higgins to play",
      "link": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-14-schedule-inactives-highlights-stats-where-to-watch-140341940.html",
+     "player": "Cam Skattebo",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-13T15:23+00:00",
+     "source": "google_injury",
+     "outlet": "AOL.com",
+     "title": "Week 14 NFL injury news, live updates: Jahmyr Gibbs, D'Andre Swift could sit; Cam Skattebo, Tee Higgins to play - AOL.com",
+     "quote": "Cam Skattebo, Tee Higgins to play",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96cFZlcHgxZnJ6MWoxUWVDVWdmVWxKOTYyZ2JZVUVucV9WTmFkdUZKSDlmaTl4QWtjckhuY3Q2OE1yT3pSOFF4UDJzYnRGZkVJSlJmZ0NLdHZmWldmYjc2WklNTFBSOGxHcGJLczh5Nm45YXM1d2c?oc=5",
      "player": "Cam Skattebo",
      "signal": "expected_to_play"
     }
