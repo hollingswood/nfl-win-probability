@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-13T17:05+00:00",
- "signals": 24374,
- "units": 5787,
+ "generated_at": "2026-12-13T19:23+00:00",
+ "signals": 24447,
+ "units": 5812,
  "skipped": {
   "team_unclear": 552,
   "no_game": 592,
-  "not_game_week": 1794
+  "not_game_week": 1801
  },
  "roster_check": {
-  "match": 22900,
-  "team_mismatch": 885,
+  "match": 22971,
+  "team_mismatch": 887,
   "not_found": 586,
   "ambiguous": 3
  },
  "graded": 2686,
- "pending": 190,
+ "pending": 210,
  "overall": {
   "n": 2686,
   "correct": 2204,
@@ -66,13 +66,13 @@
   "n": 314,
   "correct": 211,
   "pct": 67.2,
-  "pending": 28
+  "pending": 29
  },
  "rule_population": {
   "n": 256,
   "correct": 189,
   "pct": 73.8,
-  "pending": 23
+  "pending": 24
  },
  "official_report_agreement": {
   "n": 2320,
@@ -80,17 +80,718 @@
   "pct": 73.2
  },
  "lead_vs_report_hours": {
-  "n": 2876,
+  "n": 2896,
   "median": 20.6,
-  "share_before_report": 62.8
+  "share_before_report": 62.5
  },
  "qb_line_move_6h": {
-  "n": 533,
+  "n": 534,
   "avg_abs_after": 0.56,
-  "avg_abs_before": 0.36,
+  "avg_abs_before": 0.35,
   "avg_after_negative_signals": -0.28
  },
  "rows": [
+  {
+   "seen_at": "2026-12-13T18:00+00:00",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_DET_MIN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 123.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T18:00+00:00",
+     "source": "google_injury",
+     "outlet": "DAZN",
+     "title": "NFL Week 14 Injury Report: Higgins returns whilst Gibbs is out due to an ankle injury - DAZN",
+     "quote": "Gibbs is out due to an ankle injury",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPczRBRUVOMDByMy15U3FENXhQUnNRNHRHM28yU3kxN2JjUnk2TG1WNVVpYXJmc1IwNFhPUnFvQWJOSFpBdzM1bzFxblVKZ3dlX1ZidTFwSjRfelN4Sm5wRkJSLUVGdVVwN3dybk41UlQ3anhJNlhJbkRQUnJ2azY2bkxPTm9mUHdYaDZUQTBEbUdEc2ZqZkhISWZmTWVvRFNFZy1FQzFMdHZKekNGSlVoMUVxS2RwSlY0bDB3Q2h1dEYtZzl6TmdVVUE5VTFQbkpOTC1pMS13ejRTU0xaWnBGWDlXUEJUdw?oc=5",
+     "player": "Jahmyr Gibbs",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T18:00+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jahmyr Gibbs reportedly inactive vs. Titans in Week 14 due to ankle injury - Yahoo Sports",
+     "quote": "Jahmyr Gibbs reportedly inactive vs. Titans in Week 14 due to ankle injury",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTzhNTl84TTA4QmpOb182TnZpZE85QTQ2VjFxMV9EZEJDRlI0N25aa01YQjJrWDFzZWhaRUpVd3hHeWR0UC04NnRjSGpXN0V3VUJCbkN5N2dyelF2eE5URnpjSFlDVEFLSUdRb0JGM1JlU18yRVJEbEpSYWk3d19zY214a0l3b1lRLXFnMDJtejJ1RGtueVdwRWF2NXRvczV3aWNSTFRiXzBuNFZDV09vd3kwRHJfUDgwSXc3Nkh3?oc=5",
+     "player": "Jahmyr Gibbs",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T18:00+00:00",
+   "player": "Tee Higgins",
+   "team": "CIN",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_15_CIN_CAR",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 123.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T18:00+00:00",
+     "source": "google_injury",
+     "outlet": "DAZN",
+     "title": "NFL Week 14 Injury Report: Higgins returns whilst Gibbs is out due to an ankle injury - DAZN",
+     "quote": "Higgins returns",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPczRBRUVOMDByMy15U3FENXhQUnNRNHRHM28yU3kxN2JjUnk2TG1WNVVpYXJmc1IwNFhPUnFvQWJOSFpBdzM1bzFxblVKZ3dlX1ZidTFwSjRfelN4Sm5wRkJSLUVGdVVwN3dybk41UlQ3anhJNlhJbkRQUnJ2azY2bkxPTm9mUHdYaDZUQTBEbUdEc2ZqZkhISWZmTWVvRFNFZy1FQzFMdHZKekNGSlVoMUVxS2RwSlY0bDB3Q2h1dEYtZzl6TmdVVUE5VTFQbkpOTC1pMS13ejRTU0xaWnBGWDlXUEJUdw?oc=5",
+     "player": "Tee Higgins",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T18:00+00:00",
+   "player": "Andy Dalton",
+   "team": "ATL",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_15_ATL_WAS",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 123.0,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T18:00+00:00",
+     "source": "google_qb",
+     "outlet": "Diario AS",
+     "title": "Who is Andy Dalton? This is the Atlanta Falcons starting QB against the Browns - Diario AS",
+     "quote": "Andy Dalton... starting QB against the Browns",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRDBBa2hGZFpwQ1F6SWRJaW1HYWlUdExlTU1iRlhIbGphTE5OaF90VENhLTcyRV9UZmpmYkZPcnVUSUYwM0dGRnljNWpBMl81cUtkdC1yUHgzT2RGU0NUZS1XUjdKeXVoVko4ZmxubUdFWDV0Qk1kdE90aTQzQ3phRmtVWGc4bGFpSnliY0g0ODhQRFNpT1ZjQmg4TmpWa1Nnc09sSXNXTU9NdjlGdU5rT0EwQVFRMXNWTTE4TWstRk1UMzjSAcMBQVVfeXFMTUQwQWtoRmRacENReklkSWltR2FpVHRMZU1NYkZYSGxqYUxOTmhfdFRDYS03MkVfVGZqZmJGT3J1VElGMDNHRkZ5YzVqQTJfNXFLZHQtclB4M09kRlNDVGUtV1I3Snl1aFZKOGZsbm1HRVg1dEJNZHRPdGk0M0N6YUZrVVhnOGxhaUp5YmNINDg4UERTaU9WY0JoOE5qVmtTZ3NPbElzV01PTXY5RnVOa09BMEFRUTFzVk0xOE1rLUZNVDM4?oc=5",
+     "player": "Andy Dalton",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T18:00+00:00",
+   "player": "Vega Ioane",
+   "team": "BAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_BAL_PIT",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 123.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T18:00+00:00",
+     "source": "team_sites_1",
+     "outlet": "Baltimore Ravens",
+     "title": "Vega Ioane, Rashod Bateman Inactive vs. Buccaneers - Baltimore Ravens",
+     "quote": "Vega Ioane... Inactive vs. Buccaneers",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDU2Vzd4dkwxZ0p0azZiRGw3NWktLXBTa1hERWhSLUhfY205M21vZGZJOXVra1U3LVhCb05IdW1CcHNIRUJneUU2dlE4MWpzOFo5amlLdzVSSTlBOUNuVmN6QURpaDlERnd3R2h5RkdlRUxxWGlsSWVCc0ZUclhRVzFkUzJ4S1JhSXBzcnRkY00yci1oMFdHRkxwUXZ3c0U0NGltd0dB?oc=5",
+     "player": "Vega Ioane",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T18:00+00:00",
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_BAL_PIT",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 123.0,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T18:00+00:00",
+     "source": "team_sites_1",
+     "outlet": "Baltimore Ravens",
+     "title": "Vega Ioane, Rashod Bateman Inactive vs. Buccaneers - Baltimore Ravens",
+     "quote": "Rashod Bateman Inactive vs. Buccaneers",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTDU2Vzd4dkwxZ0p0azZiRGw3NWktLXBTa1hERWhSLUhfY205M21vZGZJOXVra1U3LVhCb05IdW1CcHNIRUJneUU2dlE4MWpzOFo5amlLdzVSSTlBOUNuVmN6QURpaDlERnd3R2h5RkdlRUxxWGlsSWVCc0ZUclhRVzFkUzJ4S1JhSXBzcnRkY00yci1oMFdHRkxwUXZ3c0U0NGltd0dB?oc=5",
+     "player": "Rashod Bateman",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "D'Andre Swift",
+   "team": "CHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "team_mismatch",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "CBS Sports",
+     "title": "Week 14 Fantasy football Injury update: Jahmyr Gibbs and D'Andre Swift ruled out for pivotal Week 14 - CBS Sports",
+     "quote": "ruled out for pivotal Week 14",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUh0VlRRcTdqTFFZWkRiZUdDdmc5OVVWcFR6TmJNcXc1TUxzcDR6YXpqSGY5am9BYW1YQno3QjRxQXY1dWo3WWxQVllIendMdUV5bGs0UXBkODM3MTAyTXEyNjlBTTRhMkxWbVpIRGJJMW5MNFNyUkpOaEVGOXlnc3FDbjZuVWk1YXphUDg0SHlNdG0xTy1rNGhxUXRTQzlSWlV2enV2Z1FyS21ScFNaM1JMcw?oc=5",
+     "player": "D'Andre Swift",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "With Bears RB D'Andre Swift out and Kyle Monangai managing a turf toe injury, I'm predicting a big day for ex-Dolphin Salvon Ahmed. I know, ",
+     "quote": "Bears RB D'Andre Swift out",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kvi2y2ss2y",
+     "player": "D'Andre Swift",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "D\u2019Andre Swift, Ollie Gordon both inactive as Bears, Dolphins adjust running backs",
+     "quote": "D'Andre Swift, Ollie Gordon both inactive",
+     "link": "https://sports.yahoo.com/nfl/articles/d-andre-swift-ollie-gordon-164149790.html",
+     "player": "D'Andre Swift",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "RB D'Andre Swift",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "D'Andre Swift",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "D'Andre Swift inactive in Week 14 vs. Dolphins due to knee injury - Yahoo Sports",
+     "quote": "D'Andre Swift inactive in Week 14 vs. Dolphins due to knee injury",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN1JUTWd2cWNOTEVza2RhaFVUdzVxNXJTcHZDTlZOV1UwNU5EU3pvS2R0VnV6TUJlWjJBaktBYjA2QW0tdXhoVnJ4S3BjektxVFQ2cm1wN3FhZXBMS3hvVHFwSUZjUXRRRlRNY1BfVXliNXlKbnY3ZWN2eEJ3T1BYTEE0bHdoSmtKUTFtbUdjWGZ5dUx1ak4xRS0xY3NEQnk1bElwby11SjcxclBXdl84YnZ1OFZNbEYwS0VhS2lxMC11WGJiRDhKMg?oc=5",
+     "player": "D'Andre Swift",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears inactives: RB D'Andre Swift, TE Colston Loveland, QB Case Keenum (emergency No. 3 QB), OL Jordan McFadden, LB Keyshaun Elliott",
+     "quote": "RB D'Andre Swift",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4ktx74q3s2v",
+     "player": "D'Andre Swift",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "Bears inactives Sunday vs. Dolphins: QB Case Keenum RB D'Andre Swift LB Keyshaun Elliott OL Jordan McFadden TE Colston Loveland",
+     "quote": "RB D'Andre Swift",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n4ktwzlyt22g",
+     "player": "D'Andre Swift",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Week 14 updates: Chicago Bears RB D\u2019Andre Swift reportedly a scratch, check back for more injury news Also: > Roster depth fuels the Bears\u2019 ",
+     "quote": "not expected to play vs. Miami Dolphins, per report",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kto7vlv22y",
+     "player": "D'Andre Swift",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Kahlil Benson",
+   "team": "KC",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_KC_CIN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Chiefs-Bengals Inactives: Rookie tackle Kahlil Benson scratched",
+     "quote": "Rookie tackle Kahlil Benson scratched",
+     "link": "https://sports.yahoo.com/nfl/articles/chiefs-bengals-inactives-rookie-tackle-164500632.html",
+     "player": "Kahlil Benson",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Ollie Gordon II",
+   "team": "MIA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "D\u2019Andre Swift, Ollie Gordon both inactive as Bears, Dolphins adjust running backs",
+     "quote": "D'Andre Swift, Ollie Gordon both inactive",
+     "link": "https://sports.yahoo.com/nfl/articles/d-andre-swift-ollie-gordon-164149790.html",
+     "player": "Ollie Gordon II",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "RB Ollie Gordon II",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Ollie Gordon II",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:ml-j.bsky.social (MIA)",
+     "title": "Dolphins inactives vs the Bears: RB Ollie Gordon II, OL Austin Jackson, CB Marcellas Dial Jr., OL Christian Haynes, WR Jared Wayne",
+     "quote": "RB Ollie Gordon II",
+     "link": "https://bsky.app/profile/ml-j.bsky.social/post/3n4ktysycyv2b",
+     "player": "Ollie Gordon II",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Case Keenum",
+   "team": "CHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "QB Case Keenum (emergency 3rd QB)",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Case Keenum",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears inactives: RB D'Andre Swift, TE Colston Loveland, QB Case Keenum (emergency No. 3 QB), OL Jordan McFadden, LB Keyshaun Elliott",
+     "quote": "QB Case Keenum (emergency No. 3 QB)",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4ktx74q3s2v",
+     "player": "Case Keenum",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "Bears inactives Sunday vs. Dolphins: QB Case Keenum RB D'Andre Swift LB Keyshaun Elliott OL Jordan McFadden TE Colston Loveland",
+     "quote": "QB Case Keenum",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n4ktwzlyt22g",
+     "player": "Case Keenum",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Keyshaun Elliott",
+   "team": "CHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "LB Keyshaun Elliott",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Keyshaun Elliott",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears inactives: RB D'Andre Swift, TE Colston Loveland, QB Case Keenum (emergency No. 3 QB), OL Jordan McFadden, LB Keyshaun Elliott",
+     "quote": "LB Keyshaun Elliott",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4ktx74q3s2v",
+     "player": "Keyshaun Elliott",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "Bears inactives Sunday vs. Dolphins: QB Case Keenum RB D'Andre Swift LB Keyshaun Elliott OL Jordan McFadden TE Colston Loveland",
+     "quote": "LB Keyshaun Elliott",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n4ktwzlyt22g",
+     "player": "Keyshaun Elliott",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Jordan McFadden",
+   "team": "CHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "OL Jordan McF",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Jordan McFadden",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears inactives: RB D'Andre Swift, TE Colston Loveland, QB Case Keenum (emergency No. 3 QB), OL Jordan McFadden, LB Keyshaun Elliott",
+     "quote": "OL Jordan McFadden",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4ktx74q3s2v",
+     "player": "Jordan McFadden",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "Bears inactives Sunday vs. Dolphins: QB Case Keenum RB D'Andre Swift LB Keyshaun Elliott OL Jordan McFadden TE Colston Loveland",
+     "quote": "OL Jordan McFadden",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n4ktwzlyt22g",
+     "player": "Jordan McFadden",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Marcellas Dial Jr.",
+   "team": "MIA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "CB Marcellas Dial Jr.",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Marcellas Dial Jr.",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:ml-j.bsky.social (MIA)",
+     "title": "Dolphins inactives vs the Bears: RB Ollie Gordon II, OL Austin Jackson, CB Marcellas Dial Jr., OL Christian Haynes, WR Jared Wayne",
+     "quote": "CB Marcellas Dial Jr.",
+     "link": "https://bsky.app/profile/ml-j.bsky.social/post/3n4ktysycyv2b",
+     "player": "Marcellas Dial Jr.",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Christian Haynes",
+   "team": "MIA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "G Christian Haynes",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Christian Haynes",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:ml-j.bsky.social (MIA)",
+     "title": "Dolphins inactives vs the Bears: RB Ollie Gordon II, OL Austin Jackson, CB Marcellas Dial Jr., OL Christian Haynes, WR Jared Wayne",
+     "quote": "OL Christian Haynes",
+     "link": "https://bsky.app/profile/ml-j.bsky.social/post/3n4ktysycyv2b",
+     "player": "Christian Haynes",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Austin Jackson",
+   "team": "MIA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "T Austin Jackson",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Austin Jackson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:ml-j.bsky.social (MIA)",
+     "title": "Dolphins inactives vs the Bears: RB Ollie Gordon II, OL Austin Jackson, CB Marcellas Dial Jr., OL Christian Haynes, WR Jared Wayne",
+     "quote": "OL Austin Jackson",
+     "link": "https://bsky.app/profile/ml-j.bsky.social/post/3n4ktysycyv2b",
+     "player": "Austin Jackson",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Jared Wayne",
+   "team": "MIA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_CHI_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "WR Jared Wayne",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Jared Wayne",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:ml-j.bsky.social (MIA)",
+     "title": "Dolphins inactives vs the Bears: RB Ollie Gordon II, OL Austin Jackson, CB Marcellas Dial Jr., OL Christian Haynes, WR Jared Wayne",
+     "quote": "WR Jared Wayne",
+     "link": "https://bsky.app/profile/ml-j.bsky.social/post/3n4ktysycyv2b",
+     "player": "Jared Wayne",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Barion Brown",
+   "team": "NO",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_NO_CAR",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "New Orleans Saints vs. Carolina Panthers Game Day Inactives: WR&#39;s Barion Brown and Bryce Lance ruled out",
+     "quote": "WR's Barion Brown and Bryce Lance ruled out",
+     "link": "https://sports.yahoo.com/nfl/articles/orleans-saints-vs-carolina-panthers-163755769.html",
+     "player": "Barion Brown",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Bryce Lance",
+   "team": "NO",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_NO_CAR",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "New Orleans Saints vs. Carolina Panthers Game Day Inactives: WR&#39;s Barion Brown and Bryce Lance ruled out",
+     "quote": "WR's Barion Brown and Bryce Lance ruled out",
+     "link": "https://sports.yahoo.com/nfl/articles/orleans-saints-vs-carolina-panthers-163755769.html",
+     "player": "Bryce Lance",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Eyioma Uwazurike",
+   "team": "DEN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_DEN_NYJ",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Broncos vs. Jets gameday inactives for Week 14",
+     "quote": "Eyioma Uwazurike being active for this game",
+     "link": "https://sports.yahoo.com/nfl/articles/broncos-vs-jets-gameday-inactives-163627723.html",
+     "player": "Eyioma Uwazurike",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Darren Waller",
+   "team": "CAR",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_14_NO_CAR",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikekayefootball.bsky.social (CAR)",
+     "title": "#Panthers inactives for Week 14 vs the #Saints: TE Darren Waller (knee), OLB Pat Jones (ankle) sidelined: www.espn.com/espn/now?now...",
+     "quote": "TE Darren Waller (knee), OLB Pat Jones (ankle) sidelined",
+     "link": "https://bsky.app/profile/mikekayefootball.bsky.social/post/3n4ku5jhmf22x",
+     "player": "Darren Waller",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-13T17:23+00:00",
+   "player": "Mike Hall Jr.",
+   "team": "CLE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_14_ATL_CLE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -44.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:spencito.bsky.social (CLE)",
+     "title": "Mike Hall Jr. is officially active for the Browns today. WR Isaiah Bond is not and considered a healthy scratch.",
+     "quote": "officially active for the Browns today",
+     "link": "https://bsky.app/profile/spencito.bsky.social/post/3n4kttspeks2q",
+     "player": "Mike Hall Jr.",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-13T16:23+00:00",
    "player": "D'Andre Swift",
@@ -247,7 +948,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": -40.4,
-   "line_move": null,
+   "line_move": {
+    "after": -0.0,
+    "before": -0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -2423,6 +3127,36 @@
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOFE2R3pZblBQR3dKczBXSjFMelNGV0dmanBtMTBXZjdvTG9sN2VLYXNKNGhWTGFBREphams4UFFySlFkOG13NEpwOWhhZElvUDlrYmtRSWIxV0xncmViNTBTczlzLWhrUENlSXFHd3VtTkFKV1FscS1JcTBEQUlBaFNHUkFjZ1ZhV1Uxc21remg?oc=5",
      "player": "Colston Loveland",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:philthompsontrib.bsky.social (CHI)",
+     "title": "Chicago Bears inactives at Dolphins RB D'Andre Swift QB Case Keenum (emergency 3rd QB) TE Colston Loveland LB Keyshaun Elliott OL Jordan McF",
+     "quote": "TE Colston Loveland",
+     "link": "https://bsky.app/profile/philthompsontrib.bsky.social/post/3n4kues64hs2y",
+     "player": "Colston Loveland",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears inactives: RB D'Andre Swift, TE Colston Loveland, QB Case Keenum (emergency No. 3 QB), OL Jordan McFadden, LB Keyshaun Elliott",
+     "quote": "TE Colston Loveland",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4ktx74q3s2v",
+     "player": "Colston Loveland",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "Bears inactives Sunday vs. Dolphins: QB Case Keenum RB D'Andre Swift LB Keyshaun Elliott OL Jordan McFadden TE Colston Loveland",
+     "quote": "TE Colston Loveland",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n4ktwzlyt22g",
+     "player": "Colston Loveland",
+     "signal": "out"
     }
    ]
   },
@@ -2871,6 +3605,16 @@
      "title": "#Panthers injury report: - OUT: Pat Jones (ankle) - Questionable: OT Ickey Ekwonu (knee - PUP), TE Feleipe Franks (wrist) and TE Darren Wall",
      "quote": "OUT: Pat Jones (ankle)",
      "link": "https://bsky.app/profile/mikekayefootball.bsky.social/post/3n4fw5ujwhk2d",
+     "player": "Pat Jones",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikekayefootball.bsky.social (CAR)",
+     "title": "#Panthers inactives for Week 14 vs the #Saints: TE Darren Waller (knee), OLB Pat Jones (ankle) sidelined: www.espn.com/espn/now?now...",
+     "quote": "TE Darren Waller (knee), OLB Pat Jones (ankle) sidelined",
+     "link": "https://bsky.app/profile/mikekayefootball.bsky.social/post/3n4ku5jhmf22x",
      "player": "Pat Jones",
      "signal": "out"
     }
@@ -6130,6 +6874,26 @@
      "title": "Lions get bad news on Jahmyr Gibbs for Week 14 amid ankle injury rehab - Yahoo Sports",
      "quote": "get bad news on Jahmyr Gibbs for Week 14 amid ankle injury rehab",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPendCYW91SFJCZmV0NElkM0VrVk52NmZOOEdyNkpUdVZKV1ZvMUZRV2RoZmRNRDZfUFM4bDRaOWJ3T0FxRjIyVWdPVEFJRnZMbENHdXZ6MlNRSkVadU5IUHNZeWdQX3BCa2xYM0pLcXBFX1VFQUQ1ZjRJWFJKb2F2dXlEMUNTcGc?oc=5",
+     "player": "Jahmyr Gibbs",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "CBS Sports",
+     "title": "Week 14 Fantasy football Injury update: Jahmyr Gibbs and D'Andre Swift ruled out for pivotal Week 14 - CBS Sports",
+     "quote": "ruled out for pivotal Week 14",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcUh0VlRRcTdqTFFZWkRiZUdDdmc5OVVWcFR6TmJNcXc1TUxzcDR6YXpqSGY5am9BYW1YQno3QjRxQXY1dWo3WWxQVllIendMdUV5bGs0UXBkODM3MTAyTXEyNjlBTTRhMkxWbVpIRGJJMW5MNFNyUkpOaEVGOXlnc3FDbjZuVWk1YXphUDg0SHlNdG0xTy1rNGhxUXRTQzlSWlV2enV2Z1FyS21ScFNaM1JMcw?oc=5",
+     "player": "Jahmyr Gibbs",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-13T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jahmyr Gibbs inactive vs. Titans in Week 14 due to ankle injury - Yahoo Sports",
+     "quote": "Jahmyr Gibbs inactive vs. Titans in Week 14 due to ankle injury",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOF9oQjR6WlcwWnQzVmtVZ09qbUN2QTRzSDNidjlHOUpKSU9ETVFzR0pqenNWa2NlNFNNbWdVMHliTXRLM0VVeTE3YWpfd2MzYi1QRzdnR21Pb3hyeUZ3aHU2cjJ4NVVHTkwzNmlVZ2xCYVpuMzNnRnUxTUxFdzJCZ2xfVDQ0d0tnVktNV2dnbUVMMjRWbksxaUN2a1FhSGdSVXpRSG5ZbmlFdHkwNWJEMXlUUXNRV3plUzJTMk9aTXJkWXg3SVZn?oc=5",
      "player": "Jahmyr Gibbs",
      "signal": "out"
     }
