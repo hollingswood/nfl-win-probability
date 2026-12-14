@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-14T14:42+00:00",
- "signals": 24638,
- "units": 5887,
+ "generated_at": "2026-12-14T23:20+00:00",
+ "signals": 24757,
+ "units": 5928,
  "skipped": {
-  "team_unclear": 553,
+  "team_unclear": 556,
   "no_game": 592,
-  "not_game_week": 1875
+  "not_game_week": 1883
  },
  "roster_check": {
-  "match": 23153,
-  "team_mismatch": 895,
-  "not_found": 587,
+  "match": 23267,
+  "team_mismatch": 897,
+  "not_found": 590,
   "ambiguous": 3
  },
  "graded": 2901,
- "pending": 50,
+ "pending": 67,
  "overall": {
   "n": 2901,
   "correct": 2384,
@@ -66,13 +66,13 @@
   "n": 342,
   "correct": 231,
   "pct": 67.5,
-  "pending": 4
+  "pending": 6
  },
  "rule_population": {
   "n": 278,
   "correct": 209,
   "pct": 75.2,
-  "pending": 4
+  "pending": 5
  },
  "official_report_agreement": {
   "n": 2503,
@@ -80,17 +80,617 @@
   "pct": 73.0
  },
  "lead_vs_report_hours": {
-  "n": 2951,
-  "median": 20.6,
-  "share_before_report": 62.5
+  "n": 2968,
+  "median": 21.2,
+  "share_before_report": 62.7
  },
  "qb_line_move_6h": {
-  "n": 543,
+  "n": 545,
   "avg_abs_after": 0.57,
   "avg_abs_before": 0.35,
   "avg_after_negative_signals": -0.28
  },
  "rows": [
+  {
+   "seen_at": "2026-12-14T22:24+00:00",
+   "player": "Warren McClendon Jr.",
+   "team": "LA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_DAL_LA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 94.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T22:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:nateatkins.bsky.social (LA)",
+     "title": "Rams OT Warren McClendon Jr. ruptured his tricep and is done for the season. Brutal blow for him in a contract year.",
+     "quote": "ruptured his tricep and is done for the season",
+     "link": "https://bsky.app/profile/nateatkins.bsky.social/post/3n4nwrm2cic2e",
+     "player": "Warren McClendon Jr.",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T22:24+00:00",
+   "player": "Tyler Shough",
+   "team": "NO",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_15_NO_TB",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 94.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T22:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Saints rule out Tyler Shough for Week 15",
+     "quote": "rule out Tyler Shough for Week 15",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-rule-out-tyler-shough-for-week-15",
+     "player": "Tyler Shough",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T22:24+00:00",
+   "player": "Devin Bush",
+   "team": "CHI",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_CHI_BUF",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 70.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T22:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Devin Bush Injury Update: Bears appear to have dodged major bullet after starting linebacker was carted off in Miami - Yahoo Sports",
+     "quote": "Bears appear to have dodged major bullet after starting linebacker was carted off",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVnBzMExka3VRN2RzdVNiYkxDRkRxVEtTQXI2MWVXZzIxS3NnRnBMblRzSy1oMk5ETURidFY5Nk5GRUk3QmwzQnc3OHFXZm54MGYzV2NJcEROVUN0OFhFcGxTMjd0a0hCSEwweTZiYl91dF9aWGZQVHhVLVMyVlQ0emlzWGVzYUZKREE?oc=5",
+     "player": "Devin Bush",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T21:23+00:00",
+   "player": "Chukwuebuka Godrick",
+   "team": "MIA",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_15_MIA_GB",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 95.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Dolphins place Chukwuebuka Godrick on IR; sign cornerback Tyrique Stevenson",
+     "quote": "place Chukwuebuka Godrick on IR; Godrick will miss the remainder of the 2026 NFL season",
+     "link": "https://sports.yahoo.com/nfl/articles/dolphins-place-chukwuebuka-godrick-ir-211435976.html",
+     "player": "Chukwuebuka Godrick",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T22:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Dolphins sign Tyrique Stevenson to practice squad, put OT Chukwuebuka Godrick on IR",
+     "quote": "put OT Chukwuebuka Godrick on IR",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-practice-squad-put-ot-chukwuebuka-godrick-on-ir",
+     "player": "Chukwuebuka Godrick",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T21:23+00:00",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_DET_MIN",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 95.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Lions' Sione Vaki in concussion protocol, Jahmyr Gibbs could return vs Vikings www.freep.com/story/sports...",
+     "quote": "Jahmyr Gibbs could return vs Vikings",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n4nsn54cmc2a",
+     "player": "Jahmyr Gibbs",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T21:23+00:00",
+   "player": "Jaycee Horn",
+   "team": "CAR",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_15_CIN_CAR",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": 95.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "team_sites_1",
+     "outlet": "Carolina Panthers",
+     "title": "Monday Brew: Devin Lloyd to miss this week, plus Jaycee Horn's return, and more - Carolina Panthers",
+     "quote": "Jaycee Horn's return",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFpZY2F0NGp4U3lpNlA0b1JIenRuZ2Ixb1RmcXJwR21tQ0ZKSHN6ZEhuYWdXdWdjWUp1QU9NemUwbERTYWRsRUg4cDJCRmVwNFZDbC1VZ2ZPXzVuYkFVVnlOVm1ROGJwODdlWnZIdER0QTVUTGhtWVVxRVA3Y1MyTGZOVnR5eHotaFNCb1lqTHZKLVRMNnhYei1PZWRRTU5sVlBMUnNFQWktQQ?oc=5",
+     "player": "Jaycee Horn",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T20:23+00:00",
+   "player": "Dyami Brown",
+   "team": "WAS",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_ATL_WAS",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 96.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "#Commanders WR Dyami Brown will miss the remainder of the regular season due to a knee sprain. Washington could really use WR Brandon Aiyuk ",
+     "quote": "will miss the remainder of the regular season due to a knee sprain",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n4nqbnr3bk2k",
+     "player": "Dyami Brown",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Dyami Brown to miss time with knee injury",
+     "quote": "set to miss more time",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-dyami-brown-to-miss-time-with-knee-injury",
+     "player": "Dyami Brown",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Report: Dyami Brown to miss time with knee injury",
+     "quote": "set to miss more time",
+     "link": "https://sports.yahoo.com/nfl/articles/report-dyami-brown-miss-time-195609321.html",
+     "player": "Dyami Brown",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "google_injury",
+     "outlet": "Fantasy Footballers Podcast",
+     "title": "Dyami Brown Ruled out for Week 15 - Fantasy Footballers Podcast",
+     "quote": "Ruled out for Week 15",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHBpbktmbmlpSU1vWXotU25DdEpmOW1ycjludm50YmRKNmRlMnBwdEpRTGRzOGxYXzdQWGFBcHg2QkhpallhMmJjUjA4RkMteC0xSUZMczBCWVBjUlpGZWVqWkFVTXh3cTJ4amtJTEsxVGVWXzBMdXBGOHJISUNtSWtLWmdYdEJydHo4Sg?oc=5",
+     "player": "Dyami Brown",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Commanders injury update: Dyami Brown suffers another setback vs. Texans",
+     "quote": "knee sprain vs. Houston that will likely keep him out the rest of the regular season",
+     "link": "https://sports.yahoo.com/nfl/articles/commanders-injury-dyami-brown-suffers-201319904.html",
+     "player": "Dyami Brown",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T20:23+00:00",
+   "player": "Ty Okada",
+   "team": "SEA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_SEA_PHI",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 72.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Seahawks' Ty Okada gets 'really great news' on knee, could return this season - ESPN",
+     "quote": "could return this season",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUR5QXhVS2NOZUVBM1BDXzl1S2wwQUJjbUNYVDlsZnJ1UFVtZlAxOFpwNHhYbkEzSHFialk5NG9RSVlSVUlWckZ4QUp0d2c1MXE2djA2S0NzWEpUVjhOeFpYSmVFWWYwTHE0NnhWR0gzUTN2a0s1TllEeFpiVlVoMGtnOTJYMG1GbC1ocndtSlplTGZaLWx3?oc=5",
+     "player": "Ty Okada",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Seahawks' Ty Okada gets 'really great news' on knee, could return this season - ESPN",
+     "quote": "could return this season",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQUZnUi1LZUxtRGF3emd6MzdJVGlUbzFOdE04MjRqWFF3QmpUYTB2ODE4cEdUMmp1NUk4SHNkU1ZYUFhaa2l3a1REVU5yOUlJSmFsWG5aSW5xY3FHdXhfMkdNMGs2MzU4WnhXN2ZqNDQ3UEtlWjU1S3dPVlI2LUhTek1TWHNuUFpuY1QzRTBSblFJMzAxYjE0WG5DZw?oc=5",
+     "player": "Ty Okada",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T20:23+00:00",
+   "player": "Jalyx Hunt",
+   "team": "PHI",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_15_SEA_PHI",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 72.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jalyx Hunt injury: Eagles edge rusher reportedly suffers broken hand - Yahoo Sports",
+     "quote": "edge rusher reportedly suffers broken hand",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWjlvclB4bnhlMTBJRHdCSzE0eGFGREI5YVZQU2tsTnRUUUFNSDNBYnh4ZEQxNnd6cjQ1cW81ang2Ni1wTE5pUG1qWXB6dDJNbkpvRkdid3Iybk15Q0t5cFkxVzBuQm84MThKV0c2WExsOW05UlpFRDhOWm5nMUh4VTlKZWd1cV85RGc?oc=5",
+     "player": "Jalyx Hunt",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T19:23+00:00",
+   "player": "Blake Miller",
+   "team": "DET",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_DET_MIN",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 97.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "google_injury",
+     "outlet": "NFLTradeRumors.co",
+     "title": "Lions RT Blake Miller Will Likely Miss Six Weeks With Knee Injury - NFLTradeRumors.co",
+     "quote": "Lions RT Blake Miller Will Likely Miss Six Weeks With Knee Injury",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNDZibWc1NFFjWFNwWkJSbzlvRm52SEViajVEYVVtd0hIZWRkbFMxaHJTTWZrQnMwTHpjUms5NGZwYVVkc2JUSHhmOWZGaGZ3T3BIVExqeVFGc3dYNkd2ZnpjMHY4dWJkOWV5bU1Qek1wY2tXQU1kQ01SVlMwWkNPVU4tUWpHNTg1SGltNDRuTGt2bllxREU4?oc=5",
+     "player": "Blake Miller",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Dan Campbell on Blake Miller: \"There's a chance we get him back in 6 wks.\" Miller's knee injury does not require surgery. Sione Vaki also ba",
+     "quote": "Dan Campbell on Blake Miller: \"There's a chance we get him back in 6 wks.\"",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n4nn2c6xz22g",
+     "player": "Blake Miller",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Lions right tackle Blake Miller out about six weeks",
+     "quote": "out about six weeks",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-right-tackle-blake-miller-out-about-six-weeks",
+     "player": "Blake Miller",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Lions right tackle Blake Miller out about six weeks",
+     "quote": "out about six weeks",
+     "link": "https://sports.yahoo.com/nfl/articles/lions-tackle-blake-miller-six-200044745.html",
+     "player": "Blake Miller",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Lions right tackle Miller to miss six weeks with knee injury - ESPN",
+     "quote": "to miss six weeks with knee injury",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUVpDd3Jia2lTUndUWjdSVnRCT0oxdXZrQnZITFdlXzNfcGRQMG9TNUNpcGhkRDZDZ1JHdDJDb2M0LUp6eXcyMWNlWTE4V004M3lHalJYekVRREpnb2szemNvYnhYeEtXSjJCcjY1UnVXOEVQd2w3bldXVlJ3Y0JSQU9IWUU1R3NaQmkyRTl1RnZyZVZ5alR4bWtmZ3hIQQ?oc=5",
+     "player": "Blake Miller",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Blake Miller set to miss several weeks",
+     "quote": "will likely miss around six weeks because of the injury",
+     "link": "https://sports.yahoo.com/nfl/articles/blake-miller-set-miss-several-193206900.html",
+     "player": "Blake Miller",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T19:23+00:00",
+   "player": "Cade Mays",
+   "team": "DET",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_15_DET_MIN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 97.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Dan Campbell said Cade Mays isn't ready to come off IR yet, either. Lions are about to face the Vikings with 3/5ths of their OL out.",
+     "quote": "Dan Campbell said Cade Mays isn't ready to come off IR yet",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n4nn3v47qs2g",
+     "player": "Cade Mays",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T18:23+00:00",
+   "player": "Jalyx Hunt",
+   "team": "PHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_SEA_PHI",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 74.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Eagles LB Jalyx Hunt has a broken hand",
+     "quote": "broken hand injury that could keep him out of action moving forward",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jalyx-hunt-has-a-broken-hand",
+     "player": "Jalyx Hunt",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Jalyx Hunt injury: Eagles edge rusher reportedly suffers broken hand",
+     "quote": "This hand injury could sideline Jalyx Hunt for the rest of the season",
+     "link": "https://sports.yahoo.com/nfl/articles/jalyx-hunt-injury-eagles-edge-182829040.html",
+     "player": "Jalyx Hunt",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T18:23+00:00",
+   "player": "Hayden Large",
+   "team": "CHI",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_CHI_BUF",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 74.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "If the Bears activate Hayden Large this week, they'll go into Buffalo with three tight ends who all made their NFL debuts in 2026, including",
+     "quote": "If the Bears activate Hayden Large this week",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4nk6vl7g22v",
+     "player": "Hayden Large",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T18:23+00:00",
+   "player": "Stephen Carlson",
+   "team": "CHI",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_15_CHI_BUF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 74.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Serious knee injury for Stephen Carlson",
+     "quote": "will miss the rest of the 2026 season because of a torn ACL",
+     "link": "https://sports.yahoo.com/nfl/articles/serious-knee-injury-stephen-carlson-181248322.html",
+     "player": "Stephen Carlson",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Bears suffer two major injuries: How will Devin Bush Jr., Stephen Carlson ACL tears impact postseason hopes?",
+     "quote": "Two Bears saw their seasons end in Week 14",
+     "link": "https://www.cbssports.com/nfl/news/bears-suffer-two-major-injuries-devin-bush-jr-stephen-carlson-acl-tears-impact/",
+     "player": "Stephen Carlson",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "Ben Johnson says safety Cam Lewis is \"week-to-week\" after injuring his ankle against the Dolphins. He confirms that TE Stephen Carlson and L",
+     "quote": "TE Stephen Carlson and LB Devin Bush are done for the season",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n4ntnbj4nc2f",
+     "player": "Stephen Carlson",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:kfishbain.bsky.social (CHI)",
+     "title": "Bears head coach Ben Johnson confirms that LB Devin Bush and TE Stephen Carlson are out for the rest of the season.",
+     "quote": "LB Devin Bush and TE Stephen Carlson are out for the rest of the season",
+     "link": "https://bsky.app/profile/kfishbain.bsky.social/post/3n4nth4b67s2v",
+     "player": "Stephen Carlson",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T18:23+00:00",
+   "player": "Stephen Carlson",
+   "team": "CHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_CHI_BUF",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 74.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Bears TE Stephen Carlson tore his ACL Sunday",
+     "quote": "tore his ACL Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-te-stephen-carlson-tore-his-acl-sunday",
+     "player": "Stephen Carlson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Bears TE Stephen Carlson tore his ACL Sunday",
+     "quote": "tore his ACL Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/bears-te-stephen-carlson-tore-173405154.html",
+     "player": "Stephen Carlson",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T17:23+00:00",
+   "player": "Brandon Cisse",
+   "team": "GB",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_MIA_GB",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": 99.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T17:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Brandon Cisse suffered high ankle sprain on Sunday",
+     "quote": "suffered high ankle sprain on Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-brandon-cisse-suffered-high-ankle-sprain-on-sunday",
+     "player": "Brandon Cisse",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Report: Brandon Cisse suffered high ankle sprain on Sunday",
+     "quote": "suffered high ankle sprain on Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/report-brandon-cisse-suffered-high-171439425.html",
+     "player": "Brandon Cisse",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-14T16:23+00:00",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_15_NE_KC",
+   "roster": "match",
+   "certainty": 0.5,
+   "lead_vs_report_h": 124.6,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-14T16:23+00:00",
+     "source": "google_injury",
+     "outlet": "UPI.com",
+     "title": "Patrick Mahomes, Tucker Kraft among players injured in NFL's Week 14 - UPI.com",
+     "quote": "Patrick Mahomes, Tucker Kraft among players injured in NFL's Week 14",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1cweTl3VXNqdHV5aFVacnUwWWlUQm9QX1pXMDdiYzNjWU1aWjIyS3FmYk9iRm9vUnp4LUUzdUIxekZXN2VCem1LenM2MlZ4eFlZU19CdC0yR01fTEtxbWgwR0VVTUFBaVdJRlctQmZpNzNqRzc4OS1BeVFLVnl3ZEFaTjg3am45a3dsY0thek9TNnE3YzAtQkU0d1hUVTd1ckxDaWZVVG5peHExcGJr?oc=5",
+     "player": "Patrick Mahomes",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-14T14:24+00:00",
    "player": "Caleb Lomu",
@@ -121,6 +721,16 @@
      "title": "Caleb Lomu to miss time with knee injury, per report",
      "quote": "to miss time with knee injury",
      "link": "https://sports.yahoo.com/nfl/articles/caleb-lomu-miss-time-knee-135001710.html",
+     "player": "Caleb Lomu",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Caleb Lomu to miss time with knee injury, per report - Yahoo Sports",
+     "quote": "to miss time with knee injury",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSnU3STRLQmFNTEw1ZHJJOXJLSmxpUWQ5aGJ1QUtiQUhTYVpRU05rUDhuT0dSemJaVW5BTTl0dHhvSVpQUjV1dDFGa18yNi1SN1FmWDlNa1RWMWtaWDZjV2t3NURzMjcxU21uU0doaVpGYlhzWXV0bXU2UEVQYWNzcmFsTlQ?oc=5",
      "player": "Caleb Lomu",
      "signal": "out"
     }
@@ -273,6 +883,16 @@
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTGdOMV82dUtGZWtYdlFodEQ0OTljLVc4ZmlVd0pJaUlXODRBYkQ2bkYzOWRycnNaY2VNWHVUYnVlM2JBY3I0bEFyMlRjVDhxTW0xeklzSHpHNzE4cTN6c05BRnBzQVJCOUJCYndJV1Y0c3NEY0htSU1jaE5hZnd4WHhhYXpJajdKcW1mUQ?oc=5",
      "player": "Tucker Kraft",
      "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T16:23+00:00",
+     "source": "google_injury",
+     "outlet": "UPI.com",
+     "title": "Patrick Mahomes, Tucker Kraft among players injured in NFL's Week 14 - UPI.com",
+     "quote": "Patrick Mahomes, Tucker Kraft among players injured in NFL's Week 14",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1cweTl3VXNqdHV5aFVacnUwWWlUQm9QX1pXMDdiYzNjWU1aWjIyS3FmYk9iRm9vUnp4LUUzdUIxekZXN2VCem1LenM2MlZ4eFlZU19CdC0yR01fTEtxbWgwR0VVTUFBaVdJRlctQmZpNzNqRzc4OS1BeVFLVnl3ZEFaTjg3am45a3dsY0thek9TNnE3YzAtQkU0d1hUVTd1ckxDaWZVVG5peHExcGJr?oc=5",
+     "player": "Tucker Kraft",
+     "signal": "injured_reserve"
     }
    ]
   },
@@ -326,6 +946,46 @@
      "title": "Packers don't believe Tucker Kraft's injury is serious, but it reportedly could still end his season",
      "quote": "could still end his season",
      "link": "https://www.cbssports.com/nfl/news/packers-tucker-kraft-knee-injury-update-bills-week-14/",
+     "player": "Tucker Kraft",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Tucker Kraft&#39;s season may be over",
+     "quote": "his season may still be over, head coach Matt LaFleur said",
+     "link": "https://sports.yahoo.com/nfl/articles/tucker-krafts-season-may-over-165818365.html",
+     "player": "Tucker Kraft",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Packers TE Tucker Kraft reportedly suffers torn MCL, likely sidelined for the rest of the season",
+     "quote": "reportedly suffers torn MCL, likely sidelined for the rest of the season",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/packers-te-tucker-kraft-reportedly-suffers-torn-mcl-likely-sidelined-for-the-rest-of-the-season-181035875.html",
+     "player": "Tucker Kraft",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "How long is Tucker Kraft out? Packers TE injury update, return date",
+     "quote": "Tucker Kraft is going to miss time with a knee injury",
+     "link": "https://sports.yahoo.com/nfl/articles/long-tucker-kraft-packers-te-183906551.html",
+     "player": "Tucker Kraft",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Tucker Kraft expected to have surgery",
+     "quote": "Packers TE Tucker Kraft will likely need surgery on the medial collateral ligament injury",
+     "link": "https://sports.yahoo.com/nfl/articles/tucker-kraft-expected-surgery-182856998.html",
      "player": "Tucker Kraft",
      "signal": "out"
     }
@@ -411,6 +1071,16 @@
      "title": "NFL Week 14 inactives, injury tracker: Sauce Gardner ruled out, Devin Bush carted off - CBS Sports",
      "quote": "ruled out",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORUk2LWdjR01lUi05OG1Bb1BQWnJtTVZJVkVTVGQ2T0piWlExQ2JzSVZuZlVmNDN1dlFpRVktTE10NjhnRjk0TThQUEJMeWN5TDY2aWV4NFg3YmlHRG9hTWM3cGZ6NnZPVWpiNXE2WnZyajh3UlZ3am14Q2hrdzFRTDhaZ1J2bDJYQ1cyOXFFYW1HUXZJRkxCdXNnZF9Rdw?oc=5",
+     "player": "Sauce Gardner",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T22:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Sauce Gardner out for season with neck injury",
+     "quote": "played his final snap of the 2026 season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-sauce-gardner-out-for-season-with-neck-injury",
      "player": "Sauce Gardner",
      "signal": "out"
     }
@@ -720,6 +1390,26 @@
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IV3FtS1NKMDZEMkJNRkFmODdMeWw1eGw5ZW5ETXpfU2NfN0poRm1Pc1JZRHRxWlVCd3oyNThKazRFWWY0NGdpMGxjTndEbWM?oc=5",
      "player": "Matthew Stafford",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-14T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "DAZN",
+     "title": "Rams: Matthew Stafford playing through elbow injury - DAZN",
+     "quote": "playing through elbow injury",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZk5zeERMa2FFbXdfLTNKdkgzUmR4YUNZMU9OTkVTX0dCbGJVNk9lSTJyZWNsN2JrRlZuOWVuUTgtSXZRVGNhQlJnVDhzYzRNbVdaOThiQkw1enAzb2ltcE5FUDYzUjZqb0xHNmxSdjZrTFE2QjBOUFUtRkdIc2Y3NkpkM201UFdnV1RXR2MwX1JRUXFYaWQtR2ZUMWk1WnEzak5tSzBBd2lxZjFHcmFSQ282WkNMd3IybTJjWA?oc=5",
+     "player": "Matthew Stafford",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "DAZN",
+     "title": "Rams: Matthew Stafford playing through elbow injury - DAZN",
+     "quote": "Matthew Stafford playing through elbow injury",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQencxNXM3anhXUVlIZ3NlNUxDd2ZxR1huVXhQbmdiSVI5MzBycHNab3BsRHZPU195STN5bXNDa1hHY1plM3ZQajlXbTNWVEwyamZoWThQMm0wdlZTYW5rRnR6ZEgxYVo5NHExWjJ0ZVc4aTBPUjd6cDNiSTlManltLW9fa2g1VFlPenJDUi1kVUVyeGZYZHJMUk95MzRNRjQxOGpnNW5sV1BYNWNuOWJFd1BkX2YzWTgzanh1MQ?oc=5",
+     "player": "Matthew Stafford",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -837,6 +1527,16 @@
      "title": "Chiefs QB Patrick Mahomes nursing hamstring injury ahead of Patriots game",
      "quote": "nursing hamstring injury ahead of Patriots game",
      "link": "https://sports.yahoo.com/nfl/articles/chiefs-qb-patrick-mahomes-nursing-100000905.html",
+     "player": "Patrick Mahomes",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Fulton Sun",
+     "title": "NFL Injury Roundup: Mahomes downplays hurt hamstring - Fulton Sun",
+     "quote": "downplays hurt hamstring",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaXFWRExBSjAxdFFZWUQxQ1hZZXgzeFVldXNSTktFNUF4WHVYRlhEaGZLQlUycWxyVVNIdklvTmNJbjRjZmROM0swVGNrNFR3cTFkbno1M2NGVHl4bWhjOFk2YWxyT28zTlJrMDJvYzExSURGVUhmR0RXbTl4cmRweFROV1RoTkFHMVVhWl9JY21GUWZ0eHE5N21fcw?oc=5",
      "player": "Patrick Mahomes",
      "signal": "expected_to_play"
     }
@@ -987,6 +1687,76 @@
      "title": "Bears LB Devin Bush on crutches after Sunday's win, S Cam Lewis in a boot",
      "quote": "Bears LB Devin Bush on crutches after Sunday's win",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-on-crutches-after-sundays-win-s-cam-lewis-in-a-boot",
+     "player": "Devin Bush",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T17:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Bears LB Devin Bush out for season with torn ACL",
+     "quote": "out for season with torn ACL",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lb-devin-bush-out-for-season-with-torn-acl",
+     "player": "Devin Bush",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Bears LB Devin Bush out for season with torn ACL",
+     "quote": "out for season with torn ACL",
+     "link": "https://sports.yahoo.com/nfl/articles/bears-lb-devin-bush-season-163151017.html",
+     "player": "Devin Bush",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Bears suffer two major injuries: How will Devin Bush Jr., Stephen Carlson ACL tears impact postseason hopes?",
+     "quote": "Two Bears saw their seasons end in Week 14",
+     "link": "https://www.cbssports.com/nfl/news/bears-suffer-two-major-injuries-devin-bush-jr-stephen-carlson-acl-tears-impact/",
+     "player": "Devin Bush Jr.",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Devin Bush\u2019s worst-case injury scenario confirmed with torn ACL, more knee damage - Yahoo Sports",
+     "quote": "torn ACL, more knee damage",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ1FITkRLcU1fM0N5c2tBUmd5TUVHSWl2MXc1WE42UWlZS2RiR1FIc1RmMFRXN180TTc4Nk1zRU5XZE5ZNU9PVUEzc3d2bnpWaTJrUjA3R3N2UTFndHVUTl9CQ2N4R1hLaXQzTmZ4RHdsRkdScHlGZk9KejBEWlVOa3p2RGRudWZ1?oc=5",
+     "player": "Devin Bush",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Devin Bush Injury Update: Bears LB Out for Season With Torn ACL - Yahoo Sports",
+     "quote": "Out for Season With Torn ACL",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNW5TRFU5dFdMNHUyS3pPVVh5NTI4R09kWk9HeHBVOHRYeUhGckxEZGRIWkZyckhaUmJ5cEJqTWVPRE01bmFjQ0pLbFR1akJLSEkxUGFzVkVTNGVDa24xcW91UEw0SVZfMEtOTXdIUnctYVBwY1kyZHRIS1BCMDQxR1pnZHNLZw?oc=5",
+     "player": "Devin Bush",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Devin Bush suffers serious knee injury",
+     "quote": "Bears LB Devin Bush will miss the rest of the 2026 season after suffering a serious knee injury",
+     "link": "https://sports.yahoo.com/nfl/articles/devin-bush-suffers-serious-knee-210604866.html",
+     "player": "Devin Bush",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "Ben Johnson says safety Cam Lewis is \"week-to-week\" after injuring his ankle against the Dolphins. He confirms that TE Stephen Carlson and L",
+     "quote": "LB Devin Bush are done for the season",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n4ntnbj4nc2f",
      "player": "Devin Bush",
      "signal": "injured_reserve"
     }
@@ -1183,6 +1953,46 @@
      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcC1aWm4yaXg2TmZjUlFpTUV6OW0yZWJxNEtwYTdfSTJMcVV6WklNVUVVYW83VWo4bXlYVnJFdDhXYjZmWEdKS2JhNkZJVEo2MGdPQU14cFc4cWdxaE5RTmZSbmF3MWN3cm9YRENSRDhqazlTUUd3bVRhX3E0Y3VmY0xCNW9YS3E5b2NKcUNXMHo5SUdXQ284YnBrdHl3R2lVWnN2X1JOdzdmYk1hNVI2ejV3NA?oc=5",
      "player": "Devin Lloyd",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikekayefootball.bsky.social (CAR)",
+     "title": "The #Panthers will be without LB Devin Lloyd (groin) on Sunday against the Bengals. But CB Jaycee Horn (quad) will return to practice this w",
+     "quote": "Panthers rule out top LB Devin Lloyd (groin) for Sunday's game vs. Bengals",
+     "link": "https://bsky.app/profile/mikekayefootball.bsky.social/post/3n4nnury6rk2f",
+     "player": "Devin Lloyd",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T19:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Panthers LB Devin Lloyd to miss time with groin injury - Yahoo Sports",
+     "quote": "Panthers LB Devin Lloyd to miss time with groin injury",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeE93WVpTS2dSaHpnbUsyTTdia21XWWNLMDYwdEI2d2k1Wnh2Wm1mU1RkMkxLd1pfWHZISDRnOTktM1EwN3UtWTJqTzJ3ckNnRVhPTUphc2o3SVFLT3FrSkFGLWx3dW9kOFV4bWdCVjNvaVUwcEdHdm1aTmQyQkl4ZFU0RUlDTGNt?oc=5",
+     "player": "Devin Lloyd",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Panthers LB Devin Lloyd won't play in Week 15",
+     "quote": "won't play in Week 15",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lb-devin-lloyd-wont-play-in-week-15",
+     "player": "Devin Lloyd",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "team_sites_1",
+     "outlet": "Carolina Panthers",
+     "title": "Monday Brew: Devin Lloyd to miss this week, plus Jaycee Horn's return, and more - Carolina Panthers",
+     "quote": "Devin Lloyd to miss this week",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFpZY2F0NGp4U3lpNlA0b1JIenRuZ2Ixb1RmcXJwR21tQ0ZKSHN6ZEhuYWdXdWdjWUp1QU9NemUwbERTYWRsRUg4cDJCRmVwNFZDbC1VZ2ZPXzVuYkFVVnlOVm1ROGJwODdlWnZIdER0QTVUTGhtWVVxRVA3Y1MyTGZOVnR5eHotaFNCb1lqTHZKLVRMNnhYei1PZWRRTU5sVlBMUnNFQWktQQ?oc=5",
+     "player": "Devin Lloyd",
+     "signal": "out"
     }
    ]
   },
@@ -1262,6 +2072,16 @@
      "title": "Bears LB Devin Bush Out With Knee Injury - NFLTradeRumors.co",
      "quote": "Bears LB Devin Bush Out With Knee Injury",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50TUU0SzRvVGRCMnMxUEk5dTR2XzJ1RXhRNEEwV25VRkN6MEhWVEZWQ042SXpiT0VUZmdudk1QZlFUbmNUU0UyM0Y5azYycGJXOUZEYXJqOUNhUWJZY1hoeFdtZWNEQmhOeklNZzJfSEVUVlZhQXc?oc=5",
+     "player": "Devin Bush",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Illustrated",
+     "title": "MRI Confirms Season-Ending Injury for Bears' Devin Bush - Sports Illustrated",
+     "quote": "MRI Confirms Season-Ending Injury",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1UxQS1yRmZDaDY3VVl5eHNxNmdycXp3OGhsZUp5VnNxQ0lQRzBhWXg1cTFWWmVBZF93NEhNSWJmZG9rRGlLa1ZKOU1wN29IZEFoSzZWY1E5U1lmVzh3RmxOdk9zZ3cwUXA2akZQSldLeDFsV05vQWVrVkVWNGtNSk1OVU95VU04ZjhfZHZYbkJTZw?oc=5",
      "player": "Devin Bush",
      "signal": "out"
     }
@@ -1632,6 +2452,36 @@
      "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n4l4ndg2js2q",
      "player": "Chuck Clark",
      "signal": "suspended"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Lions&#39; Chuck Clark suspended for one game after punching Titans&#39; JC Latham",
+     "quote": "Lions' Chuck Clark has been suspended for one game",
+     "link": "https://sports.yahoo.com/nfl/articles/lions-chuck-clark-suspended-one-210315325.html",
+     "player": "Chuck Clark",
+     "signal": "suspended"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "NFL suspends Lions\u2019 Chuck Clark for punching Titans\u2019 JC Latham",
+     "quote": "The 31-year-old will miss Sunday night's game against the rival Vikings",
+     "link": "https://sports.yahoo.com/nfl/articles/nfl-suspends-lions-chuck-clark-204607843.html",
+     "player": "Chuck Clark",
+     "signal": "suspended"
+    },
+    {
+     "seen_at": "2026-12-14T21:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Lions S Chuck Clark suspended one game",
+     "quote": "suspended one game",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-s-chuck-clark-suspended-one-game",
+     "player": "Chuck Clark",
+     "signal": "suspended"
     }
    ]
   },
@@ -1859,6 +2709,16 @@
      "title": "Falcons plan to stick with Andy Dalton as QB in Week 15",
      "quote": "The Falcons aren't planning another quarterback change in Week 15",
      "link": "https://sports.yahoo.com/nfl/articles/falcons-plan-stick-andy-dalton-233202111.html",
+     "player": "Andy Dalton",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-14T18:23+00:00",
+     "source": "google_qb",
+     "outlet": "Picks and Parlays",
+     "title": "Falcons Will Start Andy Dalton at Quarterback in Week 15 - Picks and Parlays",
+     "quote": "Will Start Andy Dalton at Quarterback in Week 15",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTHBXYzRQRXhzVmRXS1lzZXQ3LXMxemlHdVVSb0E2NklhRWVMdlNSMzR4WVliWUp2bFNtTHJ3eHJ1TEpwTXgyS2hjSk1OQnJicG5JdlJfaHJNRjZ5OFRyay16UVVkTnBIRkdmTGloRkZIRFhwQnFLTW45bE1vb1Jfb1VGa29lLWVpbzBCWWZGVXFURjA?oc=5",
      "player": "Andy Dalton",
      "signal": "will_start"
     }
