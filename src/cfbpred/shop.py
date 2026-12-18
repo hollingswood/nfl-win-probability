@@ -15,7 +15,7 @@ from pathlib import Path
 from . import data as D
 from . import dist as DI
 from .pipeline import team_matcher
-from .tracks import HIST, dec, load, snap_time, snapshots
+from .tracks import HIST, dec, feed_scores, find_final, load, snap_time, snapshots
 
 ROOT = Path(__file__).resolve().parents[2]
 RULES = ROOT / "cfb_shop_rules.json"
@@ -217,11 +217,12 @@ def grade(ledger: list[dict], files: list[Path]) -> list[dict]:
     for b in ledger:
         if b.get("status") != "open":
             out.append(b); continue
-        gg = idx.get((match(b["home"]), match(b["away"])))
+        gg, flip = find_final(idx, match, b)
         if gg is None or abs((gg.start - datetime.fromisoformat(b["kickoff_utc"])).total_seconds()) > 36 * 3600:
             out.append(b); continue
-        x = settle(b, float(gg.margin), float(gg.total))
-        nb = dict(b, status="graded", final=f"{int(gg.away_pts)}-{int(gg.home_pts)}",
+        hp, ap = feed_scores(gg, flip)
+        x = settle(b, hp - ap, hp + ap)
+        nb = dict(b, status="graded", final=f"{int(ap)}-{int(hp)}",
                   result="push" if x == 0 else ("win" if x > 0 else "loss"))
         nb["profit_units"] = 0.0 if x == 0 else round(b["units"] * (dec(b["price"]) - 1) if x > 0 else -b["units"], 3)
         pr = closing_probs(b, files, cache)

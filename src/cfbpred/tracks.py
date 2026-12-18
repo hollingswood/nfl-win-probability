@@ -117,6 +117,22 @@ def closing_fair(bet: dict, files: list[Path], cache: dict) -> float | None:
     return None
 
 
+def find_final(idx: dict, match, b: dict):
+    """CFBD row for a bet in the odds feed's orientation -> (row, flipped). Bowl games are neutral-site and CFBD can
+    list the teams the other way round (2026-12-17: Buffalo @ North Texas in CFBD was North Texas @ Buffalo in the
+    feed, so two college shop bets stayed open for days). flipped=True means CFBD home = the bet's away team."""
+    gg = idx.get((match(b["home"]), match(b["away"])))
+    if gg is not None:
+        return gg, False
+    gg = idx.get((match(b["away"]), match(b["home"])))
+    return (gg, True) if gg is not None else (None, False)
+
+
+def feed_scores(gg, flipped: bool) -> tuple[float, float]:
+    """(home_pts, away_pts) in the bet's orientation."""
+    return (float(gg.away_pts), float(gg.home_pts)) if flipped else (float(gg.home_pts), float(gg.away_pts))
+
+
 def grade(ledger: list[dict], files: list[Path]) -> list[dict]:
     open_ = [b for b in ledger if b.get("status") == "open"]
     if not open_:
@@ -131,12 +147,13 @@ def grade(ledger: list[dict], files: list[Path]) -> list[dict]:
     for b in ledger:
         if b.get("status") != "open":
             out.append(b); continue
-        gg = idx.get((match(b["home"]), match(b["away"])))
+        gg, flip = find_final(idx, match, b)
         if gg is None or abs((gg.start - datetime.fromisoformat(b["kickoff_utc"])).total_seconds()) > 36 * 3600:
             out.append(b); continue
-        m = float(gg.margin)
+        hp, ap = feed_scores(gg, flip)
+        m = hp - ap
         won = m > 0 if b["side"] == "home" else m < 0
-        nb = dict(b, status="graded", final=f"{int(gg.away_pts)}-{int(gg.home_pts)}",
+        nb = dict(b, status="graded", final=f"{int(ap)}-{int(hp)}",
                   result="push" if m == 0 else ("win" if won else "loss"))
         nb["profit_units"] = 0.0 if m == 0 else round(b["units"] * (dec(b["price"]) - 1) if won else -b["units"], 3)
         cf = closing_fair(b, files, cache)
