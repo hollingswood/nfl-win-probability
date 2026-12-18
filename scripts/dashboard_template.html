@@ -557,6 +557,16 @@ section[id]{scroll-margin-top:12px}
 <script id="data" type="application/json">__DATA__</script>
 <script>
 const D = JSON.parse(document.getElementById('data').textContent);
+(function stuckBanner(X){   // stuck-bet watchdog (nflpred.stuck_bets): bets still open a day after their game
+  const s=(X.stuck_bets||{}).stuck||[]; if(!s.length) return;
+  const e=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const d=document.createElement('div');
+  d.style.cssText='background:#5a1d1d;color:#fff;padding:10px 14px;border-radius:8px;margin:10px;font-size:14px;line-height:1.4';
+  d.innerHTML=`<b>⚠ ${s.length} bet${s.length>1?'s':''} not grading</b> — still open a day after the game started, so a grader can't find the result (nothing is lost; it needs a fix):<br>`+
+    s.slice(0,8).map(x=>`• ${e(x.what)} <span style="opacity:.7">(${e(x.ledger)}, ${Math.round(x.hours_since)} h)</span>`).join('<br>')+(s.length>8?`<br>…and ${s.length-8} more`:'');
+  document.body.prepend(d);
+})(D);
+
 const P = D.predictions, B = D.backtest;
 const pct = x => Math.round(x*100) + '%';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

@@ -132,6 +132,17 @@ jobs:
         env:
           PYTHONPATH: src
           CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+      - name: Stuck-bet watchdog (any bet still open a day after its game -> banner + one phone alert)
+        if: always()
+        run: python -m nflpred.stuck_bets
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          PUSHOVER_USER: ${{ secrets.PUSHOVER_USER }}
+          PUSHOVER_TOKEN: ${{ secrets.PUSHOVER_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Build dashboard
         run: python scripts/build_dashboard.py
         env:

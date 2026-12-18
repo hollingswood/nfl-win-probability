@@ -196,7 +196,8 @@ def build_payload(predictions: dict, backtest: dict, vs_vegas: dict | None,
             "news_context": context_by_game(news_context or [], predictions.get("upcoming", []), now),
             "rules": load_rule_limits() if rules is None else rules,
             "placed": load_placed(), "placed_index": load_placed_index(), "log_urls": log_urls(predictions), "slip_urls": slip_urls(predictions), "claude_budget": claude_budget_view(), "my_books": load_my_books(),
-            "picks": picks_view("nfl"), "picks_audit": _json_or_none(ROOT / "history" / "picks_audit.json")}
+            "picks": picks_view("nfl"), "picks_audit": _json_or_none(ROOT / "history" / "picks_audit.json"),
+            "stuck_bets": _json_or_none(ROOT / "history" / "stuck_bets.json")}
 
 
 def load_my_books() -> list:
@@ -437,6 +438,7 @@ def build_cfb(site: Path) -> Path | None:
         print("cfb placed bets skipped:", e)
     data["picks"] = picks_view("cfb")
     data["picks_audit"] = _json_or_none(ROOT / "history" / "picks_audit.json")
+    data["stuck_bets"] = _json_or_none(ROOT / "history" / "stuck_bets.json")
     try:  # pre-filled "I placed it" forms for open college paper bets
         from nflpred.placed import log_url
         data["log_urls"] = {b["id"]: log_url(b) for k in ("cfb_shop_bets", "cfb_aplus_bets", "cfb_shop_v3_bets", "cfb_ml_bets", "cfb_body_clock_bets", "cfb_kalshi_maker_bets", "cfb_picker_follow_bets")
