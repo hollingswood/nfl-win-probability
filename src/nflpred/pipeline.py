@@ -665,6 +665,9 @@ def watch_results(history_dir: Path, now: dt.datetime, after_hours: float = 3.5,
         for b in led if isinstance(led, list) else []:
             if b.get("status") not in ("open", "filled"):
                 continue
+            if b.get("sport") == "cfb" or "NCAAF" in str(b.get("ticker", "")):
+                continue      # college orders in the Kalshi ledger are graded by the college run (2026-12-17: one stuck
+                              # college order made every hourly run refresh NFL results and re-grade, ~18 extra minutes)
             k = b.get("kickoff_utc")
             try:
                 t = dt.datetime.fromisoformat(str(k).replace("Z", "+00:00")) if k else None

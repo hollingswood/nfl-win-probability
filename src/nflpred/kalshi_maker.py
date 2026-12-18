@@ -185,9 +185,12 @@ def result_of(bet: dict) -> bool | None:
             G = G[G.completed & G.margin.notna()]
             match = team_matcher(sorted(set(G.home) | set(G.away)))
             g = G[(G.home == match(bet["home"])) & (G.away == match(bet["away"]))]
+            sign = 1.0
+            if g.empty:   # neutral-site bowls: CFBD can list the teams the other way round (2026-12-17)
+                g, sign = G[(G.home == match(bet["away"])) & (G.away == match(bet["home"]))], -1.0
             if g.empty:
                 return None
-            m = float(g.iloc[0].margin)
+            m = sign * float(g.iloc[0].margin)
         if m == 0:
             return None
         return (m > 0) == (bet["side"] == "home")
