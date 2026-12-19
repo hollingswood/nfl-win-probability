@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-18T22:14+00:00",
- "signals": 25679,
- "units": 6249,
+ "generated_at": "2026-12-19T15:06+00:00",
+ "signals": 25770,
+ "units": 6283,
  "skipped": {
-  "team_unclear": 584,
+  "team_unclear": 586,
   "no_game": 592,
   "not_game_week": 1927
  },
  "roster_check": {
-  "match": 24119,
-  "team_mismatch": 938,
-  "not_found": 619,
+  "match": 24198,
+  "team_mismatch": 948,
+  "not_found": 621,
   "ambiguous": 3
  },
  "graded": 2923,
- "pending": 159,
+ "pending": 175,
  "overall": {
   "n": 2923,
   "correct": 2403,
@@ -80,17 +80,437 @@
   "pct": 72.9
  },
  "lead_vs_report_hours": {
-  "n": 3082,
-  "median": 21.7,
-  "share_before_report": 63.6
+  "n": 3098,
+  "median": 21.2,
+  "share_before_report": 63.2
  },
  "qb_line_move_6h": {
-  "n": 576,
-  "avg_abs_after": 0.55,
+  "n": 582,
+  "avg_abs_after": 0.54,
   "avg_abs_before": 0.34,
   "avg_after_negative_signals": -0.27
  },
  "rows": [
+  {
+   "seen_at": "2026-12-19T12:23+00:00",
+   "player": "Hunt",
+   "team": "PHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_SEA_PHI",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -39.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-19T12:23+00:00",
+     "source": "yahoo",
+     "outlet": "NBC Sports Philadelphia",
+     "title": "With Hunt and Greenard out, Eagles will turn to rookie edge rushers vs. Seahawks",
+     "quote": "With Hunt and Greenard out",
+     "link": "https://sports.yahoo.com/nfl/articles/hunt-greenard-eagles-turn-rookie-070000977.html",
+     "player": "Hunt",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-19T12:23+00:00",
+   "player": "Greenard",
+   "team": "PHI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_SEA_PHI",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -39.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-19T12:23+00:00",
+     "source": "yahoo",
+     "outlet": "NBC Sports Philadelphia",
+     "title": "With Hunt and Greenard out, Eagles will turn to rookie edge rushers vs. Seahawks",
+     "quote": "With Hunt and Greenard out",
+     "link": "https://sports.yahoo.com/nfl/articles/hunt-greenard-eagles-turn-rookie-070000977.html",
+     "player": "Greenard",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-19T05:23+00:00",
+   "player": "Greg Rousseau",
+   "team": "BUF",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_15_CHI_BUF",
+   "roster": "match",
+   "certainty": 0.5,
+   "lead_vs_report_h": -32.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-19T05:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Bills Week 15 injury report vs. Bears: Is Greg Rousseau returning for blockbuster clash? - Yahoo Sports",
+     "quote": "Is Greg Rousseau returning for blockbuster clash?",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYnpxR054bEgyS2V1NmJrY1AwSDAzS0doaV9JX1E3YS1JSG9zMnpxcG1lQk9rREpqTk52dHd3YlVQdXdHLVI0SWxTc1BKZGpEb1pxcnE2V3RCSmpFUXlFYUk4UEZ2WlNuV1NxSk43WmhWRGg4MkpYd1Jrdm4wd0VVYnJnR1JqSU0?oc=5",
+     "player": "Greg Rousseau",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-19T03:23+00:00",
+   "player": "Rachaad White",
+   "team": "WAS",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_ATL_WAS",
+   "roster": "team_mismatch",
+   "certainty": 0.9,
+   "lead_vs_report_h": -6.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-19T03:23+00:00",
+     "source": "google_context",
+     "outlet": "NBC Sports",
+     "title": "Rachaad White (illness) to be active for Week 15 - NBC Sports",
+     "quote": "Rachaad White (illness) to be active for Week 15",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVpyNnFKRnc1Z0s0UjFLZVhUS0VOYUxwWl9lTTdzQmFiM0l2N3M5NklCR0NQSUlPd29Ib0tGaW4tcmdlZl9wZFRGaGZMaC1pNS1HLXhYX1AwSU9qUUE0SE1YWFdKS0FhWjFHdUI1LW9ZeGFFNFRoRW10V29tdF9DNTJkN1RIQ2FYSlppY1RtRzZlakhNMnVKemhfRmRwblNCU3ZXNkFmZXNtdHVmVEdObkpR?oc=5",
+     "player": "Rachaad White",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-19T02:19+00:00",
+   "player": "Antoine Winfield Jr.",
+   "team": "TB",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_NO_TB",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -5.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-19T02:19+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Buccaneers vs. Saints final injury report: Bucky Irving, Antoine Winfield Jr. among three ruled out",
+     "quote": "Antoine Winfield Jr. among three ruled out",
+     "link": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-saints-final-injury-014201098.html",
+     "player": "Antoine Winfield Jr.",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-19T02:19+00:00",
+   "player": "Trent McDuffie",
+   "team": "LA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_DAL_LA",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": -5.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-19T02:19+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Rams Final Injury Report: Trent McDuffie Good to Go as Myles Garrett Remains Questionable - Yahoo Sports",
+     "quote": "Trent McDuffie Good to Go",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMU1IdGtwWEJCdDRmYnRyOVBCaFFrc1VRWjBnTndCY0tpenVtWTBOcjZMdzNlUGhETkZ4Z3FpcnpQZTdxR2pvT1J3Q1JUeGY3cEZIc29xemt3N090LS1Pa2drRHltUHZxTmNpemVJN0FkenpWSXV2Z01Ra0pINU0zUUVadms4b3ZvZHFj?oc=5",
+     "player": "Trent McDuffie",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-19T00:23+00:00",
+   "player": "Caleb Douglas",
+   "team": "MIA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_MIA_GB",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": -3.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-19T00:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Caleb Douglas cleared for Week 15 against the Packers",
+     "quote": "Caleb Douglas cleared for Week 15 against the Packers",
+     "link": "https://sports.yahoo.com/nfl/articles/caleb-douglas-cleared-week-15-234312730.html",
+     "player": "Caleb Douglas",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-19T00:23+00:00",
+   "player": "Nate Wiggins",
+   "team": "BAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_BAL_PIT",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -3.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-19T00:23+00:00",
+     "source": "team_sites_1",
+     "outlet": "Baltimore Ravens",
+     "title": "Nate Wiggins Among Four Ravens Ruled Out vs. Steelers - Baltimore Ravens",
+     "quote": "Ruled Out vs. Steelers",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY0FuVFlRakY4c050eV81Sk5XZ200ZjFDVUNRMHpoamk2b2ZTRE9KbTJ4eHVvQktIU3NKRTdwbTh0RzdvVWh3MHRmdV92M1h2WFdSX1l2azg1VXR1MEphbXRWMlh4Q2p0dWgyX19rUGpNQU5BN2NWYVFSSU9oQlJidTJmUnB0TElMZjM3RnRpWUtRN21yNHJCcVZxdHBpQjRLMTZQLXNBWkVpeFpXa0ZLcHZxV1dNc0JZY2IzQ00tY2l6NTRYaUxLUG92UlE?oc=5",
+     "player": "Nate Wiggins",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-18T23:23+00:00",
+   "player": "Kyren Williams",
+   "team": "LA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_DAL_LA",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": -2.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-18T23:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Kyren Williams set to face the Cowboys in Week 15",
+     "quote": "Kyren Williams set to face the Cowboys in Week 15",
+     "link": "https://sports.yahoo.com/nfl/articles/kyren-williams-set-face-cowboys-231029883.html",
+     "player": "Kyren Williams",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-18T23:23+00:00",
+   "player": "Konata Mumpfield",
+   "team": "LA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_DAL_LA",
+   "roster": "team_mismatch",
+   "certainty": 0.85,
+   "lead_vs_report_h": -2.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-18T23:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Konata Mumpfield set to play in Week 15",
+     "quote": "Konata Mumpfield all set for Week 15 against the Rams",
+     "link": "https://sports.yahoo.com/nfl/articles/konata-mumpfield-set-play-week-230214496.html",
+     "player": "Konata Mumpfield",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-18T22:53+00:00",
+   "player": "Tyler Loop",
+   "team": "BAL",
+   "signal": "will_start",
+   "qb": false,
+   "game_id": "2026_15_BAL_PIT",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -1.9,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-18T22:53+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
+     "quote": "Tyler Loop will kick Sunday vs. Steelers",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
+     "player": "Tyler Loop",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-18T22:53+00:00",
+   "player": "Irving",
+   "team": "TB",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_NO_TB",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -1.9,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-18T22:53+00:00",
+     "source": "google_injury",
+     "outlet": "Pioneer Press",
+     "title": "The Loop Fantasy Football Update Week 15: Bucs\u2019 Irving ruled out - Pioneer Press",
+     "quote": "Bucs' Irving ruled out",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVVlRTZjekZOOWlkNTRudG1kTGhzYmhWZlozV1d6eDZYcmlCWWx0WUU0TFBnek9zRDRSdlQ1X2xVeUN5WTc5eHJaYi1PNFZQWXFDd01pUExXbHBsUmF1UWc3LUdoQkpteDl2UDhDU0JuUVBVQTlzTjN6aUNlYlVGb0U4N1hZU2l6?oc=5",
+     "player": "Irving",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-18T22:23+00:00",
+   "player": "Austin Jackson",
+   "team": "MIA",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_MIA_GB",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -1.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-18T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:ml-j.bsky.social (MIA)",
+     "title": "Game statuses for Dolphins \u2013 Packers: QB Malik Willis and RB Ollie Gordon both questionable Possible NFL debut for rookie LB Trey Moore, rem",
+     "quote": "No designation for Austin Jackson, as Jeff Hafley said this week \u2013 he's a full go",
+     "link": "https://bsky.app/profile/ml-j.bsky.social/post/3n4xzrw2uyg2n",
+     "player": "Austin Jackson",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-18T22:23+00:00",
+   "player": "Darnell Mooney",
+   "team": "NYG",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_CLE_NYG",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -1.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-18T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Giants Will Be Without Starting Right Guard, Key Receiver Against Browns https://www.si.com/nfl/giants/onsi/giants-francis-mauigoa-darnell-m",
+     "quote": "Giants Will Be Without Starting Right Guard, Key Receiver Against Browns",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n4xzefkcyf2b",
+     "player": "Darnell Mooney",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-18T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:spencito.bsky.social (CLE)",
+     "title": "Official injury designations for Browns, Giants. No Darnell Mooney for NY.",
+     "quote": "No Darnell Mooney for NY",
+     "link": "https://bsky.app/profile/spencito.bsky.social/post/3n4xz6hiapk2p",
+     "player": "Darnell Mooney",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-18T22:23+00:00",
+   "player": "Karl Brooks",
+   "team": "GB",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_MIA_GB",
+   "roster": "team_mismatch",
+   "certainty": 0.95,
+   "lead_vs_report_h": -1.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-18T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Packers-Dolphins Injury Report: QB Malik Willis listed as questionable for Sunday",
+     "quote": "DL Karl Brooks and CB Brandon Cisse are officially out for Sunday's game",
+     "link": "https://sports.yahoo.com/nfl/articles/packers-dolphins-injury-report-qb-220831767.html",
+     "player": "Karl Brooks",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-18T22:23+00:00",
+   "player": "Jonathon Cooper",
+   "team": "DEN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_DEN_LV",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -1.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-18T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "Denver Gazette",
+     "title": "OLB Jonathon Cooper ruled out against Raiders | Broncos notebook - Denver Gazette",
+     "quote": "OLB Jonathon Cooper ruled out against Raiders",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQel9tTnZzT1hFVktjVHd0NmxMSmhGb09xbGh6SjQ0NFlld3l1X3B3OUxEbC1sajZiNnQ3NjNVVzJDRFdueXVnMDVhT0ZYUjQxYkpqa2d0VlMwb0xuNmxqUzcxY1NEYzdTSXVPbHFVMXJId1F3V1JnREpLeTRtbV85Y0hnRjdQNjI3dUVaWGtOazQ?oc=5",
+     "player": "Jonathon Cooper",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-18T22:53+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Broncos vs. Raiders practice participation report: Friday",
+     "quote": "will be without Jonathon Cooper in Week 15",
+     "link": "https://sports.yahoo.com/nfl/articles/broncos-vs-raiders-practice-participation-224054656.html",
+     "player": "Jonathon Cooper",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-18T21:23+00:00",
    "player": "Isiah Pacheco",
@@ -186,6 +606,16 @@
      "title": "Rams DE Myles Garrett will be listed as questionable but is expected to play vs the Cowboys, per Sean McVay",
      "quote": "Rams DE Myles Garrett will be listed as questionable but is expected to play vs the Cowboys",
      "link": "https://bsky.app/profile/adamgrosbard.bsky.social/post/3n4xpvlprwc2l",
+     "player": "Myles Garrett",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-19T01:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Myles Garrett looking forward to \u2018mean mugging\u2019 with a win over Cowboys",
+     "quote": "Myles Garrett, despite being listed as questionable, is expected to suit up against the Cowboys on Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/myles-garrett-looking-forward-mean-001624585.html",
      "player": "Myles Garrett",
      "signal": "expected_to_play"
     }
@@ -296,6 +726,16 @@
      "title": "Ravens place Trey Hendrickson on injured reserve, ending star pass rusher's disappointing 2026 season",
      "quote": "Ravens place Trey Hendrickson on injured reserve, ending star pass rusher's disappointing 2026 season",
      "link": "https://www.cbssports.com/nfl/news/ravens-place-trey-hendrickson-on-injured-reserve-2026-season/",
+     "player": "Trey Hendrickson",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-18T22:53+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Ravens\u2019 $112 million risk couldn\u2019t have backfired more after Maxx Crosby drama",
+     "quote": "Ravens placed star pass rusher Trey Hendrickson on season-ending IR with an elbow injury",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-112-million-risk-couldn-221226197.html",
      "player": "Trey Hendrickson",
      "signal": "injured_reserve"
     }
@@ -413,6 +853,26 @@
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVFCaURFdm1GYnd2NzRtNlpRbjRZRUJQVkZXc09HTS1EM2lGUE9VOGtTTVFlbGlJa2VzT2RGdkNxZV9UV3BXeUpOS29sSm43d0l0eTlVQXM0WTRNa2pnYTU4WGVhZnhtV1dMWWVUc0RqMW95RlE5Z2R5SVFoQl9RbXJWYXgyZ3RYanhR?oc=5",
      "player": "Quinshon Judkins",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-19T01:23+00:00",
+     "source": "google_injury",
+     "outlet": "RotoBaller",
+     "title": "Quinshon Judkins Ruled Out for Week 15 - NFL News | Fantasy Football - RotoBaller",
+     "quote": "Quinshon Judkins Ruled Out for Week 15",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNN1doNXFfakpGNzJ0cmRmNFJHdTlQWlhVMkRqT1ZkVkpnVmRaQkVaSnFOOFRoRlVtSUlhSUdldVRjTlZvRjBfYUkzNkMxMGc2M0ZoOHZnLVh4dGNTYnRzR2lIeENycE5ZXzI0Wi16ZEtnM2dUdF9jd182SmxDVEF3eC1QWkZneTVuQ2VGU3NR?oc=5",
+     "player": "Quinshon Judkins",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-19T02:19+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Browns Week 15 injury report: Quinshon Judkins out, Denzel Boston still in play - Yahoo Sports",
+     "quote": "Quinshon Judkins out",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanJ5bWREVjZPZHV2XzRUYjhCeldIYjM3TFM3a1JBaFhhbW1CeHZNUExOUGhvUkFvZWVFSjVUZTNTWFpBQlZoSDNsZ0phNnVhMDZmLVRCOEFpc08zTXc5R3F3VnVmQ3lHc0NLZnB6eXhWY1ZHQmJzOWVsRXpJX2RscXNOVVVUWGdV?oc=5",
+     "player": "Quinshon Judkins",
+     "signal": "out"
     }
    ]
   },
@@ -461,7 +921,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 2.6,
-   "line_move": null,
+   "line_move": {
+    "after": -0.0,
+    "before": -0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -594,6 +1057,46 @@
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeW9MaTBYTkVXOU81b1pVbHN0RkJ4b3V2MWFCT2JyRkY3dEJCWm81RzF0UGE1QUhLXzFPWWV1S05rMGdNb1lNWmw2TzVSWmw3eDJFeVM3MERVeXBfRWdaaG1xc1FYT2V1Z2RSTkdOelRTS2xhaHJQNDFqMDduRm9uN1I2OFFVeDloSkl6YmNBUnpES3FIbFkzbWRZYUQ?oc=5",
      "player": "Bucky Irving",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-19T01:23+00:00",
+     "source": "google_injury",
+     "outlet": "Fantasy Footballers Podcast",
+     "title": "Bucky Irving Ruled out for Sunday's game - Fantasy Footballers Podcast",
+     "quote": "Bucky Irving Ruled out for Sunday's game",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeVhlXzhlSm5mTlVPTEdrZjh0ZkRPYUoyLVJkTEtQcmxTaTUzWVh5emJ2QTBTTFdhVWZDZi1kcDFtNlBDd005WWRJWk92Wks2QnZ2V0RCZkdWVG1oS2dkbEZSQnJkSFUtQ05xbVBqNHlGZmJuZ2NUeHBwblBJa3B1LXVfQ19oLVZNQ1FBeGE0TUtPeEdU?oc=5",
+     "player": "Bucky Irving",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-19T02:19+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Buccaneers vs. Saints final injury report: Bucky Irving, Antoine Winfield Jr. among three ruled out",
+     "quote": "running back Bucky Irving (ankle/personal) will not play Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-saints-final-injury-014201098.html",
+     "player": "Bucky Irving",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-19T14:19+00:00",
+     "source": "google_injury",
+     "outlet": "DAZN",
+     "title": "Bucky Irving ruled out for Week 15 game against the Saints as his \"Well-Being\" is the priority right now - DAZN",
+     "quote": "ruled out for Week 15 game against the Saints",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcjVsNnowYW56X1kySFhLWDktSFRaSFYxVjlKN0hXWHdNTC1hME1FcEpsTEcyWktpWHFVNl9Od185NFhDbjk0YnZ3UFVNdWxnUGkyMzE2V2VjMG1ZdkZYMGdPVm9qY2lXTjFWTmdEbUJ6eXo2dXJuOXkxSzR6VVd5Qm1sSnBoTFlFOTFfWF9aNDV6bW9zZFlwU2xNbWhjdmZKVmJHRks1RmlDUEpvQkVoX1lLVFczc0ppMUlVRl9iSVRHTnNldlhTb3BZb1hWMnBIamVEYUdqREFwNlpFQzhETURHdGR6VWZtRTlUOFh0R1BIOXBPeXJtREgyN0pLWEE?oc=5",
+     "player": "Bucky Irving",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-19T14:29+00:00",
+     "source": "google_injury",
+     "outlet": "DAZN",
+     "title": "Bucky Irving ruled out for Week 15 game against the Saints as his \"Well-Being\" is the priority right now - DAZN",
+     "quote": "ruled out for Week 15 game against the Saints",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRTdUZmxYcTRqMjY0UTRJaFJULXJDUnFWTV8wdUtIM2ZIeExsMVdFZFhKeWpOSWY5dFdPTDVwRHRYdlZXN19SWks5S3FyZVUzNzdRbXlNdHpCeXdLNXVLeVBLdE9MR0c5RHU4OHIxMWdaNkJheVhLRTAtWFlpTTFUT051ZmxRVDJud3VRRTUyQmlDSmtPZkxCYU9VcDZfaHR5Zm9LWWtZR3Zhdkczbm1JNTF5bVRLcTVhbm1rYjR6NXBDSVpHY09fMk5Pb1pzazR1RDVmQThtMG1QLUh1RHhrRkQxS0hRYzh5c3lURW9OYjVRdUxNQWUtUlEzSGU0Z0E?oc=5",
+     "player": "Bucky Irving",
+     "signal": "out"
     }
    ]
   },
@@ -607,7 +1110,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 4.6,
-   "line_move": null,
+   "line_move": {
+    "after": -0.5,
+    "before": -0.5
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -773,6 +1279,16 @@
      "title": "Dan Quinn: Brandon Aiyuk won\u2019t play vs Falcons, has high standards for his NFL return - Yahoo Sports",
      "quote": "Brandon Aiyuk won't play vs Falcons",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFR5N2RqamlNMnlYbzN5YzRNX3U5MVVuaHVDLU9iX3d5blBSWi1kdUFaSm5EdDkyUzctLWszTGVHcElQazYtSlpJR0xjN0tpYjQxUEw5Zk9ub1BJSHk5U3ppLWF2T20ySUxVTjc2bUxiUzBHeXhaZVBjSGhSR2x4dEhKczIxenM?oc=5",
+     "player": "Brandon Aiyuk",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-18T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "Hogs Haven",
+     "title": "Dan Quinn: Brandon Aiyuk won\u2019t play vs Falcons, has high standards for his NFL return - Hogs Haven",
+     "quote": "Brandon Aiyuk won't play vs Falcons",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdEFIeVp6MmZQWl9nVnNKc1BCaGlnaFpqcXA2SUZydUdDb3ZzcGEtZVlRckRkYVRjNkE5aFJZSUpMaHVNN1piNUtBTWtBemwzMEkyYkV5aE5RcDZ6ejVMV25LWGRBaEVpUTV1XzBhNi1INUlHTUdJcmFiTmpSakN4OGpQbWVoWFo5ZlFDSmZmWW1TZS1vRlluSnFZUmpjR1BjeWM2Y2FEY0RDZjBGVlZiZlVXc0dWVEVnY1FVMg?oc=5",
      "player": "Brandon Aiyuk",
      "signal": "out"
     }
@@ -1157,6 +1673,16 @@
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/parker-washington-off-injury-report-set-to-return-vs-texans-on-sunday",
      "player": "Parker Washington",
      "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-19T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jaguars Week 15 injury report vs. Texans: Parker Washington is back, but is Trevor Lawrence playing? - Yahoo Sports",
+     "quote": "Parker Washington is back",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVG5VZHkwR0FVZk94TzdqQUtyeVBSU1oxQTFpNE9vdVQzU3Yyd3RMQnVMRVcyRHMzdlVpX1ZLLThIZjZqQ2lBdzJSRWpPVHRzc2trQ1V6Z2Z2RzFaRVVLNkxXZkFha1YwS1pVT1NBS2pJS2E2NGhvTFZQaWlYN0NhQnZSSDRxVUhNUUE?oc=5",
+     "player": "Parker Washington",
+     "signal": "returning"
     }
    ]
   },
@@ -1250,6 +1776,26 @@
      "title": "Steelers Sign Kicker after Chris Boswell Injury - Yahoo Sports",
      "quote": "Steelers Sign Kicker after Chris Boswell Injury",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnFiRURIUFFlZUMzNE16OEdnYXBTM0NRNUtpb2FtRkdWTVRvb0JfM3lJVTQwQUVUejE0d0RzQkVVdHJZbFhubG5DQU5LSzcwdVZKNkF5WXdzUzVpT3RxcjNjcUtKQzF2VlRxQ1FidFdqU0FlOWZrRERuQTZWSkZIR09iQVVxQ3VhUGhlb0UtX0o?oc=5",
+     "player": "Chris Boswell",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-19T04:23+00:00",
+     "source": "google_context",
+     "outlet": "WTRF",
+     "title": "Steelers sign kicker as Chris Boswell deals with back injury - WTRF",
+     "quote": "Chris Boswell deals with back injury",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbWxWMmlLblphbWFwQ3VONzlaNDZKUHJoYjE1bWU4VnpabjlkcXMtMXI2ZjdCLTVyT09uZkNSNHYwazdtT0Z5UkF4bW1ZUUJYbGVWY3lKXzl6R0h5QzJIM1VWTlI5VmFBZmdLTVRKOFBnYUl3M1EtMk9oa2xxVGl1d2NrSW1UYXFSS29vV3ktSmZ3b1JUTjNyXzRFQkdJdGRKSWR0NjdnallCMzI00gGyAUFVX3lxTE5vYkpPRkpEWkVpQnpEcWVla21DWnhRVUUwbGtmQk9salAwUnBNbkh1enpQdWkxdGc4MHFSOHk0ZVlOUWJ1bG1wcWZ5UFdhMDl3enU2WlJLZXFpQVBrbWxTTDNUUHl3dXJzWFpYbWQxb2pmS0F0MFRkbGRxWV9HUHZxd0Ezb0NNblU2X1pxZ0N6QTVPOW5CMWpmSEx5RWIxdk9MOWxTM2dGajRwdEIya2NyLXc?oc=5",
+     "player": "Chris Boswell",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-19T11:23+00:00",
+     "source": "google_context",
+     "outlet": "EssentiallySports",
+     "title": "Steelers Sign a New Kicker Ahead of Ravens Game Amid Chris Boswell\u2019s Injury - EssentiallySports",
+     "quote": "Chris Boswell's Injury",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVDFCcXF0a1JycDB5QmJCM3ItWmJ3LW9OT01kT0ktMldhcjViNDZhQnFxTlh6cDR5MW5EakhxQWZjUEhXVFlTRWpMYndzNFdRam5mUGh3WkZ5b3lEQkphdzRVYkVsWDdZSW10ZEptM1RrbjNLbm1xcEtDcURBaDhidDNuaTNiWHhTOE5IejhBbEtfLUxYeEZ5cjY5eTFOSWhfZDh3OEhnd2JMMG5TSzZrc3gwbjdqUzJ4WW40eXhJX2FDcXc?oc=5",
      "player": "Chris Boswell",
      "signal": "injured_reserve"
     }
@@ -1611,6 +2157,16 @@
      "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n4vjbttu7q2l",
      "player": "Francis Mauigoa",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-18T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Giants Will Be Without Starting Right Guard, Key Receiver Against Browns https://www.si.com/nfl/giants/onsi/giants-francis-mauigoa-darnell-m",
+     "quote": "Giants Will Be Without Starting Right Guard, Key Receiver Against Browns",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n4xzefkcyf2b",
+     "player": "Francis Mauigoa",
+     "signal": "out"
     }
    ]
   },
@@ -1782,6 +2338,16 @@
      "title": "Dallas Goedert Ruled Out vs. Seahawks - NFL News | Fantasy Football - RotoBaller",
      "quote": "Ruled Out vs. Seahawks",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUGl3R0Y4aHZmSXNkOXRDRGkxZGRnQi00MFVsRzZ4VG1vNXpld1c4ZXB6WGRwQndLQmpHcllWSUNrb3FVXzE5Q3VTQUQyX25Wak1oY0ExSTRkOGUzZzlWNzcybk1GZzJGUE9jcGdjZ2tKb1VsUlRadVlzVlpXaWw4Ukx4RGQ0YTBYdDRF?oc=5",
+     "player": "Dallas Goedert",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-19T05:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Eagles Week 15 injury report vs. Seahawks: Dallas Goedert out for Saturday tilt - Yahoo Sports",
+     "quote": "Dallas Goedert out for Saturday tilt",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNzU2d3BzX09obFdvalRCNm1hS0lRNlI3RjBnaklDR1hhYU8yanh2dHlNZFliT09VbmxLSzdfSlV3UHdIbG9rWEppMzdELUhqRzVTdElDaXMtNGs4ZUFhY2l1TFZpdWFEWUFpUW1NU3RmcThQWTFaRUhpc1oyQk80dVl0UlozdUp1?oc=5",
      "player": "Dallas Goedert",
      "signal": "out"
     }
@@ -4518,6 +5084,16 @@
      "link": "https://bsky.app/profile/nateatkins.bsky.social/post/3n4nwrm2cic2e",
      "player": "Warren McClendon Jr.",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-19T01:23+00:00",
+     "source": "team_sites_3",
+     "outlet": "Rams",
+     "title": "Injury Updates: Warren McClendon Jr. out for remainder of 2026 season after sustaining ruptured tricep; latest on Davante Adams entering Week 15 - Rams",
+     "quote": "Warren McClendon Jr. out for remainder of 2026 season after sustaining ruptured tricep",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOSlQyNHNkRDk0QjRYWS1INmthMnZhemh3T2FmWEZrWVdUNHlHVmM0d000QmtKeVhKVDRwNUM4eE5MVkxGTG5Bak1VbWc0S08yUi1jNHZlMHNsc1hXb2VFNk5lZG42cVF3UzlzUUowQWN3ME9fb0t4Zlh2QlpsYmowNlhTV0dZd21kNXlfYkFCcmw1LTZGQzItOUlscTRSYzF0cURtUHhBS2ZsZnBUOVBrM1BzdnlBNXZrR1Z0Q2FEcU5mT2RFR0FZSnhOeVdFT3YwdmY5YWNCLWR2NWdaakxLa0pQM0x2RG90SHc0Sm1wMjA2V0FYSW96RVoxRzRYdkZLR3NpYlJHS3E5QQ?oc=5",
+     "player": "Warren McClendon Jr.",
+     "signal": "out"
     }
    ]
   },
@@ -5227,6 +5803,16 @@
      "link": "https://sports.yahoo.com/nfl/articles/report-brandon-cisse-suffered-high-171439425.html",
      "player": "Brandon Cisse",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-18T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Packers-Dolphins Injury Report: QB Malik Willis listed as questionable for Sunday",
+     "quote": "DL Karl Brooks and CB Brandon Cisse are officially out for Sunday's game",
+     "link": "https://sports.yahoo.com/nfl/articles/packers-dolphins-injury-report-qb-220831767.html",
+     "player": "Brandon Cisse",
+     "signal": "out"
     }
    ]
   },
@@ -5737,6 +6323,16 @@
      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQLTh2ZU9LZ2JmaFlGZXBmWk1NVzFPUHlNSncyakRYQTNOS1NLNDhEeEJlZDMydjJqSTJSdG9BMkpzOWRBYlV4ZUFQUjNONmMzOHNPM1NkZmY2ZXA1M0p2RE9LTE1oZEROckdOaXRLeXZFR0JoM1V0YzB4U1R0dUgySjEyZEFuVFA3RnFoZHJvTkxRRl9kWHQxcTF1NHRWcW02dlFxUWhjZDNjdXlNSUY4TEJhUWhGaWpxal9wSVRnY21wOUNDelA4eFMyY01nMm93eXlJN2ZwVTZjaGFFYmNBdzd1TTUtZDdGT0xwNHdwN1NQWnU0ZjFtOUJwbi1sQnRJZGl2QjlrdkRQYl82?oc=5",
      "player": "Josh Jacobs",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-19T00:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Josh Jacobs off the injury report for Week 15",
+     "quote": "Josh Jacobs off the injury report for Week 15",
+     "link": "https://sports.yahoo.com/nfl/articles/josh-jacobs-off-injury-report-232811397.html",
+     "player": "Josh Jacobs",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -6212,6 +6808,16 @@
      "title": "Matthew Stafford on elbow injury: \"I can still make all the throws I need to make\"",
      "quote": "I can still make all the throws I need to make",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-on-elbow-injury-i-can-still-make-all-the-throws-i-need-to-make",
+     "player": "Matthew Stafford",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-18T23:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Matthew Stafford off the injury report for Week 15",
+     "quote": "Matthew Stafford off the injury report for Week 15",
+     "link": "https://sports.yahoo.com/nfl/articles/matthew-stafford-off-injury-report-230744448.html",
      "player": "Matthew Stafford",
      "signal": "expected_to_play"
     }
