@@ -1,0 +1,105 @@
+{
+ "study": "postseason",
+ "version": 1,
+ "registered_at": "2026-12-20T22:13+00:00",
+ "requested_by": "Tyler 2026-12-20: post-season models for NFL and college (seeding, what each team plays for, AI news in/out) + a CFP-specific model",
+ "status": "registered BEFORE any of these results were computed. Lines: NFL = nflverse closing spread_line (2012-2025; 2002-2011 is the sealed blind vault and is never read); college = CFBD closing spread (DraftKings/ESPN Bet/Bovada/consensus preference, data.lines) 2014-2025.",
+ "bet_unit": "1 unit ATS at the closing line at -110 (break-even 52.38%); pushes dropped. Graded on cover rate (one-sided binomial) and ROI at -110.",
+ "periods": {
+  "nfl": {
+   "dev": "2012-2019",
+   "holdout": "2020-2025 (run once)"
+  },
+  "cfb": {
+   "dev": "2014-2019",
+   "holdout": "2020-2025 (run once)"
+  }
+ },
+ "pass": "holdout n >= 60, cover rate > 52.38% with one-sided p < 0.05, and the dev period cover rate >= 50% (dev may only DROP a hypothesis). A pass -> a new frozen paper track; never a live recommendation by itself.",
+ "nfl_stakes_engine": {
+  "what": "before each week, simulate the rest of the regular season 4,000 times with walk-forward team ratings (ridge on point margin of games to date, home 1.5 pts, shrunk to 0; previous season regressed 50% as the prior), NFL seeding: division winners 1-4, 3 wild cards (2020+; 2 before), tiebreakers approximated: win pct, head-to-head (2-team ties), division record (division ties), conference record, then random",
+  "per team per game": "p_playoffs, p_bye (seed 1; seeds 1-2 before 2020), p_division, clinched (p_playoffs == 1), eliminated (p_playoffs == 0), leverage = P(playoffs | win) - P(playoffs | loss) estimated from the same simulations, seed_leverage = P(bye | win) - P(bye | loss), seed_locked (the team's seed is the same in >= 99% of simulations)"
+ },
+ "hypotheses": [
+  {
+   "id": "N1_motivation_mismatch",
+   "league": "nfl",
+   "games": "regular season weeks 15+ (last 4 weeks)",
+   "rule": "one team has leverage + seed_leverage >= 0.20 and the opponent has leverage + seed_leverage <= 0.02 -> bet the motivated team ATS"
+  },
+  {
+   "id": "N2_locked_seed_fade",
+   "league": "nfl",
+   "games": "final regular-season week",
+   "rule": "bet AGAINST a team whose seed is locked (seed_locked and clinched) when the opponent is not locked"
+  },
+  {
+   "id": "N3_eliminated_vs_alive",
+   "league": "nfl",
+   "games": "weeks 15+",
+   "rule": "eliminated team vs a team with p_playoffs between 0.05 and 0.95 -> bet the alive team ATS"
+  },
+  {
+   "id": "N4_playoff_bye_rest",
+   "league": "nfl",
+   "games": "divisional round",
+   "rule": "bet the team coming off the wild-card bye ATS"
+  },
+  {
+   "id": "N5_playoff_model_edge",
+   "league": "nfl",
+   "games": "all playoff games",
+   "rule": "production MarginModel rebuilt walk-forward (backtest predictions) differs from the close by >= 3 points -> bet the model side ATS",
+   "note": "n ~ 15/season; reported, needs n >= 60 to pass"
+  },
+  {
+   "id": "B1_bowl_line_move",
+   "league": "cfb",
+   "games": "bowl games (postseason, excluding CFP)",
+   "rule": "opener -> close spread moved >= 3 points -> bet the side the line moved TOWARD, at the close (tests whether opt-out/news moves are under-adjusted)"
+  },
+  {
+   "id": "B1r_bowl_line_move_fade",
+   "league": "cfb",
+   "games": "same",
+   "rule": "the opposite side of B1 (over-reaction); only one of B1/B1r can pass"
+  },
+  {
+   "id": "B2_g5_vs_p4",
+   "league": "cfb",
+   "games": "bowls between a Group of 5 team and a Power 4/5 team",
+   "rule": "bet the Group of 5 team ATS (motivation)"
+  },
+  {
+   "id": "B3_bowl_unders",
+   "league": "cfb",
+   "games": "bowls",
+   "rule": "bet the UNDER at the closing total (opt-outs, rust)",
+   "bar": "same pass bar on under rate"
+  },
+  {
+   "id": "B4_bowl_rating_edge",
+   "league": "cfb",
+   "games": "bowls",
+   "rule": "CFBD pregame Elo margin (home_elo - away_elo converted at 25 Elo per point, neutral site) differs from the close by >= 4 points -> bet the Elo side"
+  }
+ ],
+ "cfp": {
+  "note": "The 12-team CFP has 2 completed seasons (2024-25, 2025-26, ~22 games) and the 4-team era 2014-2023 (~30 games): too few to validate anything. CFP rules are therefore frozen as a PAPER TRACK only, chosen from football reasoning before looking at CFP results, and reported descriptively:",
+  "rules": [
+   {
+    "id": "C1_bye_rust",
+    "rule": "quarterfinal: bet AGAINST the team coming off the first-round bye"
+   },
+   {
+    "id": "C2_campus_home",
+    "rule": "first round (campus games): bet the home team"
+   },
+   {
+    "id": "C3_follow_move",
+    "rule": "any CFP game whose line moved >= 2 points opener -> close: the side it moved toward (news)"
+   }
+  ]
+ },
+ "live_only": "AI news on who is in/out (news_llm signals, roster-verified; qb_out heads-up) and the stakes table feed the live postseason view and the paper tracks; they cannot be back-tested because the news log only exists from 2026."
+}
