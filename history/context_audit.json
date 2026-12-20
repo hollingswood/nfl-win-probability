@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T15:07+00:00",
+ "generated_at": "2026-12-20T14:54+00:00",
  "rules_version": 1,
- "items": 705,
+ "items": 707,
  "categories": {
   "coach_fired_or_hired": {
    "items": 4,
@@ -45,32 +45,32 @@
   },
   "motivation_or_locker_room": {
    "items": 46,
-   "graded": 42,
-   "cover_rate_vs_close": 0.5,
-   "cover_p": 0.5,
-   "with_line_move": 40,
-   "avg_line_move_toward": 0.19,
-   "move_p": 0.0933,
+   "graded": 43,
+   "cover_rate_vs_close": 0.512,
+   "cover_p": 0.4394,
+   "with_line_move": 41,
+   "avg_line_move_toward": 0.2,
+   "move_p": 0.0801,
    "candidate": false
   },
   "offensive_line_shuffle": {
    "items": 162,
-   "graded": 140,
-   "cover_rate_vs_close": 0.521,
-   "cover_p": 0.306,
-   "with_line_move": 141,
-   "avg_line_move_toward": 0.2,
-   "move_p": 0.1143,
+   "graded": 144,
+   "cover_rate_vs_close": 0.514,
+   "cover_p": 0.3694,
+   "with_line_move": 145,
+   "avg_line_move_toward": 0.19,
+   "move_p": 0.1188,
    "candidate": false
   },
   "other": {
-   "items": 247,
-   "graded": 218,
+   "items": 249,
+   "graded": 220,
    "cover_rate_vs_close": 0.514,
-   "cover_p": 0.3422,
-   "with_line_move": 217,
-   "avg_line_move_toward": 0.29,
-   "move_p": 0.004,
+   "cover_p": 0.3429,
+   "with_line_move": 219,
+   "avg_line_move_toward": 0.28,
+   "move_p": 0.0041,
    "candidate": false
   },
   "play_caller_change": {
@@ -115,34 +115,16 @@
   },
   "travel_or_weather_disruption": {
    "items": 43,
-   "graded": 37,
-   "cover_rate_vs_close": 0.351,
-   "cover_p": 0.9647,
-   "with_line_move": 39,
+   "graded": 38,
+   "cover_rate_vs_close": 0.368,
+   "cover_p": 0.9476,
+   "with_line_move": 40,
    "avg_line_move_toward": 0.05,
-   "move_p": 0.3959,
+   "move_p": 0.3958,
    "candidate": false
   }
  },
  "recent": [
-  {
-   "game_id": "2026_15_IND_TEN",
-   "team": "IND",
-   "category": "offensive_line_shuffle",
-   "direction": "hurts",
-   "seen": "2026-12-15T18:01+00:00",
-   "summary": "Indiana will not receive offensive line reinforcements for its CFP playoff game.",
-   "implied_side": "home"
-  },
-  {
-   "game_id": "2026_15_NO_TB",
-   "team": "NO",
-   "category": "snap_limit",
-   "direction": "hurts",
-   "seen": "2026-12-16T15:00+00:00",
-   "summary": "Alvin Kamara's workload has been reduced to a season low since the bye week.",
-   "implied_side": "home"
-  },
   {
    "game_id": "2026_15_JAX_HOU",
    "team": "HOU",
@@ -222,7 +204,9 @@
    "direction": "helps",
    "seen": "2026-12-16T16:45+00:00",
    "summary": "Bills defense motivated to bounce back after not meeting their standard in prior performance.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.5,
+   "result_vs_close": "win"
   },
   {
    "game_id": "2026_15_NO_TB",
@@ -269,7 +253,9 @@
    "direction": "helps",
    "seen": "2026-12-17T15:05+00:00",
    "summary": "Seahawks offensive line has looked much improved recently.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.0,
+   "result_vs_close": "loss"
   },
   {
    "game_id": "2026_15_MIA_GB",
@@ -296,7 +282,9 @@
    "direction": "hurts",
    "seen": "2026-12-17T19:25+00:00",
    "summary": "Multiple offensive line/blocking eligible players out: Colston Loveland, Cam Lewis, Ozzy Trapilo.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.5,
+   "result_vs_close": "win"
   },
   {
    "game_id": "2026_15_NE_KC",
@@ -359,7 +347,9 @@
    "direction": "hurts",
    "seen": "2026-12-18T03:23+00:00",
    "summary": "Eagles are thin at cornerback for Week 15 game vs SEA.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.0,
+   "result_vs_close": "loss"
   },
   {
    "game_id": "2026_16_LAC_MIA",
@@ -395,7 +385,27 @@
    "direction": "hurts",
    "seen": "2026-12-18T23:00+00:00",
    "summary": "Seattle faces a short week and cross-country flight against Philadelphia.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.0,
+   "result_vs_close": "win"
+  },
+  {
+   "game_id": "2026_15_NYJ_ARI",
+   "team": "NYJ",
+   "category": "other",
+   "direction": "helps",
+   "seen": "2026-12-18T16:58+00:00",
+   "summary": "Jets received clean bill of health prior to travel to Arizona.",
+   "implied_side": "away"
+  },
+  {
+   "game_id": "2026_16_LA_SEA",
+   "team": "SEA",
+   "category": "other",
+   "direction": "hurts",
+   "seen": "2026-12-20T06:36+00:00",
+   "summary": "Seattle is losing depth at cornerback during a critical playoff push.",
+   "implied_side": "away"
   }
  ]
 }
