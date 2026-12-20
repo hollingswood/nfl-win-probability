@@ -387,6 +387,12 @@ def run(now: datetime | None = None, force: bool = False) -> dict:
     except Exception as e:
         res["cfb_body_clock_bets"] = {"error": str(e)}
         print("cfb body clock failed:", e)
+    try:   # College Football Playoff paper track (cfp_rules.json, 2026-12-20; unvalidated by design)
+        from . import cfp
+        res["cfb_cfp_bets"] = cfp.process(now)
+    except Exception as e:
+        res["cfb_cfp_bets"] = {"error": str(e)}
+        print("cfb cfp failed:", e)
     try:   # follow-a-picker paper track (v1: Brandon Marcello; picker_follow_rules.json)
         from . import picker_follow
         res["cfb_picker_follow_bets"] = picker_follow.process(now)

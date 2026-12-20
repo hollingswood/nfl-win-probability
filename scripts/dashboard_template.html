@@ -656,6 +656,15 @@ const rangeTxt = k => { const r=RULES[k==='ml_v23'?'ml_v2':k]; return r&&r.min_o
 const fmtWhen = ms => new Date(ms).toLocaleString('en-US',{timeZone:'America/Phoenix',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' AZ';
 const kickAZ = g => g.kickoff_utc ? new Date(g.kickoff_utc).toLocaleString('en-US',{timeZone:'America/Phoenix',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' AZ' : fmtDay(g.gameday);
 // per-game warnings (heads_up.py): QB reported out in the news, US books vs sharp books split
+// playoff stakes (stakes.py, last 4 regular-season weeks; display only: the stakes rules failed their test)
+const stakesBox = g => { const S=g.stakes; if(!S) return '';
+  const pc=x=>`${Math.round(x*100)}%`;
+  const one=(t,x)=>{ if(!x) return '';
+    if(x.clinched && x.seed_locked) return `<b>${esc(t)}</b> clinched, seed locked`;
+    if(x.eliminated) return `<b>${esc(t)}</b> eliminated`;
+    const lev=x.leverage+x.seed_leverage;
+    return `<b>${esc(t)}</b> playoffs ${pc(x.p_playoffs)}${x.p_bye>0.005?` · #1 seed ${pc(x.p_bye)}`:''}${lev>=0.05?` · this game swings it ${pc(lev)}`:''}${x.clinched&&!x.seed_locked?' (clinched, seeding open)':''}`; };
+  return `<div class="gmeta" title="Simulated rest of the season with NFL tiebreakers (approximate). Display only: betting on motivation alone failed its test (output/research/postseason).">🏆 ${one(g.away_team,S.away)} · ${one(g.home_team,S.home)}</div>`; };
 const huBox = g => (g.heads_up||[]).length ? `<div class="hu">${g.heads_up.map(h=>`<div>⚠ ${esc(h.text)}${h.link&&/^https?:/.test(h.link)?` · <a href="${esc(h.link)}" target="_blank" rel="noopener noreferrer">${esc(h.source||'source')}</a>`:''}${h.seen_at?` · seen ${ago(h.seen_at)}`:''}</div>`).join('')}</div>` : '';
 const cap1 = s => s ? s[0].toUpperCase()+s.slice(1) : s;
 // plain-English version of a rule's reason string
@@ -975,7 +984,7 @@ document.getElementById('games').innerHTML = P.upcoming.map(g => {
       : `Model line <b>${line(g.model_home_margin)}</b> vs Vegas <b>${line(g.vegas_home_margin)}</b>: the model is <b>${Math.abs(d).toFixed(1)} pts higher on ${esc(who)}</b>. The original model's bet math trusts Vegas more (spreads use about ⅓ model, ⅔ Vegas; moneylines keep about half of the gap), so a big gap becomes a much smaller edge. On 2020–25 games Vegas alone predicted better than any blend, so treat this gap as context, not an edge; the newer tracks use prices only.`;
   }
   return `<article class="game" data-gid="${esc(g.game_id)}" data-week="${g.week}">
-    <div class="gmeta"><span>${kickAZ(g)} · WK ${g.week}</span>${g.neutral_site?'<span class="tag">NEUTRAL</span>':''}</div>${huBox(g)}
+    <div class="gmeta"><span>${kickAZ(g)} · WK ${g.week}</span>${g.neutral_site?'<span class="tag">NEUTRAL</span>':''}</div>${stakesBox(g)}${huBox(g)}
     <div class="teams">
       <div class="team ${homeFav?'':'fav'}"><span class="ab">${esc(g.away_team)}</span><span class="qb">${esc(g.away_qb||'')}</span><span class="pct">${pct(1-hp)}</span></div>
       <span class="at">@</span>

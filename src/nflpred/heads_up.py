@@ -90,12 +90,34 @@ def split(g: dict, pts: float = SPLIT_PTS) -> list[dict]:
                      f"prices that beat the sharp line here may be an illusion"}]
 
 
+def rest_risk(g: dict) -> list[dict]:
+    """Final regular-season week: a team that has clinched and whose seed is locked may rest starters; the model and
+    the price-rule tracks don't know that (stakes.annotate; display only)."""
+    st = g.get("stakes") or {}
+    if not st.get("final_week"):
+        return []
+    out = []
+    for side in ("home", "away"):
+        x = st.get(side) or {}
+        if x.get("clinched") and x.get("seed_locked"):
+            team = g.get(f"{side}_team")
+            out.append({"kind": "rest_risk", "team": team,
+                        "text": f"{team} has clinched and its playoff seed is locked: starters may rest. Model numbers and "
+                                f"paper bets on this game don't know who will play; check the news before betting."})
+    return out
+
+
 def annotate(pred: dict, history_dir: Path = ROOT / "history", now: datetime | None = None) -> dict:
     now = now or datetime.now(timezone.utc)
     sig = _signals(history_dir, now)
+    try:   # playoff stakes for the last 4 regular-season weeks (display only)
+        from . import stakes
+        stakes.annotate(pred)
+    except Exception as e:
+        print("stakes failed:", e)
     for g in pred.get("upcoming", []):
         try:
-            g["heads_up"] = qb_out(g, sig) + split(g)
+            g["heads_up"] = qb_out(g, sig) + split(g) + rest_risk(g)
         except Exception as e:  # display only
             print("heads_up failed for", g.get("game_id"), e)
             g["heads_up"] = []

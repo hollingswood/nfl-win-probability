@@ -213,3 +213,31 @@ def week_states(games: pd.DataFrame, season: int, last_n_weeks: int = 4, n_sims:
         for x in st["games"]:
             rows.append({"season": season, "week": w, "final_week": w == maxw, **x})
     return rows
+
+
+def annotate(pred: dict, games: pd.DataFrame | None = None, now: pd.Timestamp | None = None, n_sims: int = 4000) -> dict:
+    """Live view: g['stakes'] for upcoming games in the last 4 regular-season weeks (display + heads-up only; never a
+    track input — the pre-registered stakes rules all failed, output/research/postseason/report.md)."""
+    from pathlib import Path
+    now = now or pd.Timestamp.now(tz="UTC").tz_localize(None)
+    if games is None:
+        games = pd.read_parquet(Path(__file__).resolve().parents[2] / "data" / "raw" / "games.parquet")
+    season = int(now.year if now.month >= 3 else now.year - 1)
+    g = season_frame(games, season)
+    if g.empty:
+        return pred
+    maxw = int(g.week.max())
+    up = g[(g.gameday >= now.normalize()) & g.result.isna()]
+    if up.empty or int(up.week.min()) < maxw - 3:
+        return pred
+    st = simulate(g, now.normalize(), n_sims, prior_for(games, season))
+    by_id = {x["game_id"]: x for x in st["games"]}
+    final = int(up.week.min()) == maxw
+    for gm in pred.get("upcoming", []):
+        x = by_id.get(gm.get("game_id"))
+        if not x:
+            continue
+        gm["stakes"] = {"final_week": final, **{side: {k: round(x[f"{side}_{k}"], 3) for k in (
+            "p_playoffs", "p_bye", "p_division", "leverage", "seed_leverage", "clinched", "eliminated", "seed_locked")}
+            for side in ("home", "away")}}
+    return pred

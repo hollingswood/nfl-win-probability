@@ -1,0 +1,18 @@
+{
+  "track": "cfb_cfp",
+  "version": 1,
+  "frozen_on": "2026-12-20",
+  "note": "College Football Playoff paper track (Tyler 2026-12-20: 'a CFP playoff specific model'). The 12-team CFP has two completed seasons, so nothing here can be validated on history; the rules were registered in output/research/postseason/prereg.json before the CFP results were tabulated. Honest caveat: C1 was also suggested by the widely reported 2024 result (all four bye teams lost their quarterfinals). Descriptive 2024-25: bye teams 2-6 ATS and 1-7 straight up in quarterfinals; favorites 29-23 ATS across 52 CFP games 2014-25; first-round home teams 5-3 ATS. Paper only, no alerts. Do not edit to fit results; bump version.",
+  "rules": {
+    "C1_bye_rust": "quarterfinal: bet AGAINST the team coming off the first-round bye",
+    "C2_campus_home": "first round (campus games): bet the home team",
+    "C3_follow_move": "any CFP game whose consensus spread moved >= 2 points from our first saved odds snapshot of the game to the bet snapshot: bet the side it moved toward"
+  },
+  "identify": "CFBD postseason games whose notes mention the College Football Playoff; round from the notes (First Round / Quarterfinal / Semifinal / National Championship); bye team = a quarterfinal team that did not play in the first round",
+  "bet": {"window_hours_before_kickoff": [0.17, 4.0], "snapshot": "the first college odds snapshot inside the window",
+          "books": "my_books", "price": "best number, then best price, at your books for the rule's side (spread)", "units": 1.0,
+          "one_bet_per_game_per_rule": true},
+  "grading": "cfbpred.shop.grade (bowl orientation handled by tracks.find_final); CLV vs Pinnacle's last pre-kickoff quote (shop.closing_probs)",
+  "validation": {"min_bets": 40, "cover_rate_p_below": 0.05, "note": "~7 CFP games a season: judged over several seasons"},
+  "ledger": "paper_bets_cfb_cfp.json"
+}
