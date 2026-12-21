@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-20T23:36+00:00",
- "signals": 26156,
- "units": 6411,
+ "generated_at": "2026-12-21T00:30+00:00",
+ "signals": 26173,
+ "units": 6414,
  "skipped": {
   "team_unclear": 593,
   "no_game": 592,
-  "not_game_week": 1998
+  "not_game_week": 2010
  },
  "roster_check": {
-  "match": 24557,
+  "match": 24574,
   "team_mismatch": 968,
   "not_found": 628,
   "ambiguous": 3
  },
  "graded": 3027,
- "pending": 156,
+ "pending": 158,
  "overall": {
   "n": 3027,
   "correct": 2484,
@@ -66,13 +66,13 @@
   "n": 360,
   "correct": 239,
   "pct": 66.4,
-  "pending": 14
+  "pending": 15
  },
  "rule_population": {
   "n": 293,
   "correct": 216,
   "pct": 73.7,
-  "pending": 10
+  "pending": 11
  },
  "official_report_agreement": {
   "n": 2616,
@@ -80,17 +80,78 @@
   "pct": 72.9
  },
  "lead_vs_report_hours": {
-  "n": 3183,
+  "n": 3185,
   "median": 20.4,
   "share_before_report": 62.4
  },
  "qb_line_move_6h": {
-  "n": 591,
+  "n": 593,
   "avg_abs_after": 0.54,
   "avg_abs_before": 0.33,
   "avg_after_negative_signals": -0.27
  },
  "rows": [
+  {
+   "seen_at": "2026-12-20T23:40+00:00",
+   "player": "L.J. Collier",
+   "team": "ARI",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_ARI_NO",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 117.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-20T23:40+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:darrenurban.bsky.social (ARI)",
+     "title": "DL L.J. Collier is out with a knee injury.",
+     "quote": "is out with a knee injury",
+     "link": "https://bsky.app/profile/darrenurban.bsky.social/post/3n556wj4df22m",
+     "player": "L.J. Collier",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-20T23:40+00:00",
+   "player": "Joe Milton",
+   "team": "PHI",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_16_HOU_PHI",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 69.3,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-20T23:40+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: MRI shows Joe Milton suffered a high-ankle sprain",
+     "quote": "MRI shows Joe Milton suffered a high-ankle sprain. Milton's season could be over due to Saturday's injury.",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mri-shows-joe-milton-suffered-a-high-ankle-sprain",
+     "player": "Joe Milton",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-20T23:40+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Report: MRI shows Joe Milton suffered a high-ankle sprain",
+     "quote": "MRI shows Joe Milton suffered a high-ankle sprain. Milton's season could be over due to Saturday's injury.",
+     "link": "https://sports.yahoo.com/nfl/articles/report-mri-shows-joe-milton-230930656.html",
+     "player": "Joe Milton",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-20T23:00+00:00",
    "player": "Lawrence",
@@ -158,6 +219,16 @@
      "title": "Carson Wentz ruled out for Sunday night due to back spasms",
      "quote": "Carson Wentz ruled out for Sunday night due to back spasms",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-wentz-ruled-out-for-sunday-night-due-to-back-spasms",
+     "player": "Carson Wentz",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-20T23:40+00:00",
+     "source": "google_injury",
+     "outlet": "Lions Wire",
+     "title": "Minnesota Vikings QB Carson Wentz ruled out vs. Detroit Lions - Lions Wire",
+     "quote": "ruled out vs. Detroit Lions",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbWZ1WXJNYkQwY2Z1TUhlNGM2OWJ3R2lWTHZpdElQVk1RRVY5MEVPaU11RDZpNEpxbVdxM0JJRU16QzBUZFhYdmtFb3dtNzFnU2Uwb1gzaWRMMURfYWRqWkJvQ0JpVkRuQzFfb2JZS1NycFlmZzZDb2RWTnVaYnVuRk9jQmZ6QmZOY0poWWozMldMX2ZVWGdfZlVMNC1aZHhRaE5IaGZlZGxJSVA3aTRCdWtPWGFhOUEwQm9HWVc5eXZQOFZKRUQ2M2drdzVTcTYxTkNYZw?oc=5",
      "player": "Carson Wentz",
      "signal": "out"
     }
@@ -738,7 +809,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 122.6,
-   "line_move": null,
+   "line_move": {
+    "after": -0.75,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -774,7 +848,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 122.6,
-   "line_move": null,
+   "line_move": {
+    "after": -0.0,
+    "before": -0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
