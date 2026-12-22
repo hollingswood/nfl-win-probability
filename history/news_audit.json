@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-22T00:23+00:00",
- "signals": 26416,
- "units": 6487,
+ "generated_at": "2026-12-22T15:02+00:00",
+ "signals": 26500,
+ "units": 6515,
  "skipped": {
-  "team_unclear": 595,
+  "team_unclear": 597,
   "no_game": 592,
-  "not_game_week": 2072
+  "not_game_week": 2079
  },
  "roster_check": {
-  "match": 24812,
-  "team_mismatch": 971,
-  "not_found": 630,
+  "match": 24893,
+  "team_mismatch": 972,
+  "not_found": 632,
   "ambiguous": 3
  },
- "graded": 3133,
- "pending": 90,
+ "graded": 3154,
+ "pending": 85,
  "overall": {
-  "n": 3133,
-  "correct": 2580,
+  "n": 3154,
+  "correct": 2595,
   "pct": 82.3
  },
  "by_signal": {
@@ -32,24 +32,24 @@
    "pct": 89.8
   },
   "expected_to_play": {
-   "n": 840,
-   "correct": 649,
-   "pct": 77.3
+   "n": 846,
+   "correct": 653,
+   "pct": 77.2
   },
   "injured_reserve": {
-   "n": 400,
-   "correct": 338,
-   "pct": 84.5
+   "n": 404,
+   "correct": 341,
+   "pct": 84.4
   },
   "out": {
-   "n": 1103,
-   "correct": 1000,
+   "n": 1110,
+   "correct": 1007,
    "pct": 90.7
   },
   "returning": {
-   "n": 481,
-   "correct": 352,
-   "pct": 73.2
+   "n": 484,
+   "correct": 353,
+   "pct": 72.9
   },
   "suspended": {
    "n": 11,
@@ -57,40 +57,508 @@
    "pct": 63.6
   },
   "will_start": {
-   "n": 233,
+   "n": 234,
    "correct": 181,
-   "pct": 77.7
+   "pct": 77.4
   }
  },
  "qb": {
-  "n": 365,
-  "correct": 242,
-  "pct": 66.3,
-  "pending": 21
+  "n": 371,
+  "correct": 245,
+  "pct": 66.0,
+  "pending": 18
  },
  "rule_population": {
-  "n": 297,
-  "correct": 219,
-  "pct": 73.7,
+  "n": 300,
+  "correct": 222,
+  "pct": 74.0,
   "pending": 17
  },
  "official_report_agreement": {
-  "n": 2698,
-  "agree": 1962,
+  "n": 2715,
+  "agree": 1973,
   "pct": 72.7
  },
  "lead_vs_report_hours": {
-  "n": 3223,
-  "median": 21.3,
-  "share_before_report": 62.8
+  "n": 3239,
+  "median": 21.6,
+  "share_before_report": 62.9
  },
  "qb_line_move_6h": {
-  "n": 608,
+  "n": 617,
   "avg_abs_after": 0.54,
   "avg_abs_before": 0.34,
-  "avg_after_negative_signals": -0.3
+  "avg_after_negative_signals": -0.31
  },
  "rows": [
+  {
+   "seen_at": "2026-12-22T14:24+00:00",
+   "player": "Sione Vaki",
+   "team": "DET",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 102.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T14:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Dan Campbell said on 97.1 this morning, Sione Vaki cleared concussion protocol, will be good to go vs. the Giants. Not sure on Isiah Pacheco",
+     "quote": "Sione Vaki cleared concussion protocol, will be good to go vs. the Giants",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n5b7qvplxs2r",
+     "player": "Sione Vaki",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T12:23+00:00",
+   "player": "CJ Allen",
+   "team": "IND",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_CIN_IND",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 56.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T12:23+00:00",
+     "source": "team_sites_2",
+     "outlet": "Colts.com",
+     "title": "5 Colts Things: Titans take away Anthony Richardson Sr.'s deep ball, CJ Allen & Grover Stewart will 'miss some time,' why Spencer Shrader's contract extension happened - Colts.com",
+     "quote": "CJ Allen & Grover Stewart will 'miss some time'",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRUtacFA1SmpqSUwwQ09sZ3E3by1wZGNGdVY0dVRPWVNtTnZMMkRRaGtJaEdtYTQ5SHY5emtUdS1NVEJJdnNya0gzRS04alZMTDJ3RUVEUS1ya2ZQOWRRbVhiV1d2LS1CN1NDaHpoQW9DbnphazJYUjc1SEM2V1dOaXVBc3JQektQNmVXbE56T1c1QUdKRWlhb2d5WHBuVlNEY2o5cUJoLUZyaHJ4VGtrRVpzQy04emNHY0FJMURxWVVoTWJkNlBGWG5ySGpPYWV6NTFEa2kteXFrci1mdHpTT2ZKVXhnMVpEM3J1S2RaNlFScWxUemVmWjdKUTZ3bk16Z25SYVd4TGdhbXUwN2hWN2t6RDA?oc=5",
+     "player": "CJ Allen",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T12:23+00:00",
+   "player": "Grover Stewart",
+   "team": "IND",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_CIN_IND",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 56.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T12:23+00:00",
+     "source": "team_sites_2",
+     "outlet": "Colts.com",
+     "title": "5 Colts Things: Titans take away Anthony Richardson Sr.'s deep ball, CJ Allen & Grover Stewart will 'miss some time,' why Spencer Shrader's contract extension happened - Colts.com",
+     "quote": "CJ Allen & Grover Stewart will 'miss some time'",
+     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRUtacFA1SmpqSUwwQ09sZ3E3by1wZGNGdVY0dVRPWVNtTnZMMkRRaGtJaEdtYTQ5SHY5emtUdS1NVEJJdnNya0gzRS04alZMTDJ3RUVEUS1ya2ZQOWRRbVhiV1d2LS1CN1NDaHpoQW9DbnphazJYUjc1SEM2V1dOaXVBc3JQektQNmVXbE56T1c1QUdKRWlhb2d5WHBuVlNEY2o5cUJoLUZyaHJ4VGtrRVpzQy04emNHY0FJMURxWVVoTWJkNlBGWG5ySGpPYWV6NTFEa2kteXFrci1mdHpTT2ZKVXhnMVpEM3J1S2RaNlFScWxUemVmWjdKUTZ3bk16Z25SYVd4TGdhbXUwN2hWN2t6RDA?oc=5",
+     "player": "Grover Stewart",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T06:23+00:00",
+   "player": "Blake Miller",
+   "team": "DET",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 110.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T06:23+00:00",
+     "source": "google_injury",
+     "outlet": "Facebook",
+     "title": "Detroit Lions right tackle Blake Miller was expected to miss 6 weeks with the knee injury he suffered against the Tennessee Titans on Dec. 13. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 Junfu Han, Detroit Free Press - Facebook",
+     "quote": "Detroit Lions right tackle Blake Miller was expected to miss 6 weeks with the knee injury he suffered against the Tennessee Titans on Dec. 13",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUl6bGZMVkpCamdDV29ySE1SdFcyNFRoZmdxcjdscTZpS0dXQlFEQUhyM0c5Snd5dmNCMFNUQ2dIZTFDcTZUdjEwbjBFeWpDcnEtMHFMV0JLOGM3RWhOVk5GZVVtUVFnVmZrRVZjSFNkQm40RjVJd01tLXhGeERpV3VTNmxZS05MaVFoWEJQeXpzWWdoUzlkSU1tUnF4YjV6cUdIM1VuRkpUM3Y3N1Z1X3hvSnhZZjNvY3hlUVhWdUJVSXdhYWs0Q1VXdWR5YVVZeVdwSFB4Tkp2RktuR3Nn?oc=5",
+     "player": "Blake Miller",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T05:23+00:00",
+   "player": "Felix Anudike-Uzomah",
+   "team": "KC",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_SF_KC",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 87.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T05:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "DE Felix Anudike-Uzomah dislocated his elbow in Monday night loss",
+     "quote": "dislocated his elbow in Monday night loss",
+     "link": "https://sports.yahoo.com/nfl/articles/felix-anudike-uzomah-dislocated-elbow-050003640.html",
+     "player": "Felix Anudike-Uzomah",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T04:23+00:00",
+   "player": "Caleb Lomu",
+   "team": "NE",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_NE_NYJ",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 88.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve - ESPN",
+     "quote": "Patriots place 1st-round pick OT Caleb Lomu (knee) on injured reserve",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMVRVOVJiT2VUb3UyRGVDcGJWaEJCVy1FQlQwUXRkOWc0UXZqajVQRmV1REZQRmdPaUZfbTZDejZmbjZsVWRzbWJRak9IM0Fubl9YWHJmS2NGcjBfYlRTdkpzaF9vS3djdnFNamdJMl9pa3BkLWVBanllUG50a056WlhHa2QydC1WWm80SHJVNWUxUXJDTUlSMDRubXUxSG12c3NV?oc=5",
+     "player": "Caleb Lomu",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T03:23+00:00",
+   "player": "Davante Adams",
+   "team": "LA",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_16_LA_SEA",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 41.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T03:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Rams&#39; Davante Adams could return on Christmas Day vs. Seahawks, Sean McVay says",
+     "quote": "could return as soon as this week",
+     "link": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-could-return-030529879.html",
+     "player": "Davante Adams",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T01:36+00:00",
+   "player": "Henry To'oTo'o",
+   "team": "HOU",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_HOU_PHI",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 43.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T01:36+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Texans estimate CB Derek Stingley, DE Will Anderson Jr. as limited practice participants",
+     "quote": "The Texans lost several players during Sunday's loss to the Jaguars, including linebacker Henry To'oTo'o",
+     "link": "https://sports.yahoo.com/nfl/articles/texans-estimate-cb-derek-stingley-011752421.html",
+     "player": "Henry To'oTo'o",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T01:36+00:00",
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_16_NE_NYJ",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 91.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T01:36+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Sports",
+     "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs - NBC Sports",
+     "quote": "Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTGZSTWZNNUwyNHVaNDFPMzF5YjUwMThWc1ExY1lIMGhiRlRaSTd3a1NGbEdvZDBYV2NuWFpISC1BNkdSTUJnQWJrOHEweHdlckVZOGJPUlF5UVVYY1lXcVBmNm8yRnZjWDNLUnAzemx6QTU2N1M0Ri1RcVc2dF9SQ0JKWmtNejg3Ym9jVi1RWmJqLXJxZmdva0R2UmlPNTRVeHlhSEIyV3RaWmxYcmpaZ0hzX3FZVGZmbjdXV2RUaXVULWtEMXlsYjRMbWN5cDUtckpnQ05IbHkyTHkwVVh2cFRwWUNtWkRQMmdF?oc=5",
+     "player": "DeMario Douglas",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T01:36+00:00",
+   "player": "Patrick Mahomes",
+   "team": "KC",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_16_SF_KC",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 91.4,
+   "line_move": {
+    "after": -0.5,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T01:36+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Patriots vs Chiefs injury report: Tommy DeVito questionable, Patrick Mahomes cleared before 8:15 PM ET kickoff - Yahoo Sports",
+     "quote": "Patrick Mahomes cleared before 8:15 PM ET kickoff",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWlQVnNscTVzaVJqU19sZGtNckg1RmpGWWxuUTd6ZFduX09hNkliWlg3YzdNVVJXT0Z1cllFQ3EzYmpLd1NRWGxVNFIwN3F2ZHRZV0I3ejlGZzFLMEd6eWwxcDFpVlhfOVh4YnV3d3BZOGJSY2xQVFRDd0d3WmtGQjE4cU93WnI2T0R0ODhn?oc=5",
+     "player": "Patrick Mahomes",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T01:23+00:00",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_16_NE_NYJ",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 91.6,
+   "line_move": {
+    "after": 0.5,
+    "before": -0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T01:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikereiss.bsky.social (NE)",
+     "title": "Patriots offensive starters: LT: Will Campbell LG: Alijah Vera-Tucker C: Jared Wilson RG: Matt Pryor RT: Morgan Moses TE: Hunter Henry QB: T",
+     "quote": "QB: Tommy DeVito",
+     "link": "https://bsky.app/profile/mikereiss.bsky.social/post/3n57vadp4ac23",
+     "player": "Tommy DeVito",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T01:36+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Sports",
+     "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs - NBC Sports",
+     "quote": "Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNTGZSTWZNNUwyNHVaNDFPMzF5YjUwMThWc1ExY1lIMGhiRlRaSTd3a1NGbEdvZDBYV2NuWFpISC1BNkdSTUJnQWJrOHEweHdlckVZOGJPUlF5UVVYY1lXcVBmNm8yRnZjWDNLUnAzemx6QTU2N1M0Ri1RcVc2dF9SQ0JKWmtNejg3Ym9jVi1RWmJqLXJxZmdva0R2UmlPNTRVeHlhSEIyV3RaWmxYcmpaZ0hzX3FZVGZmbjdXV2RUaXVULWtEMXlsYjRMbWN5cDUtckpnQ05IbHkyTHkwVVh2cFRwWUNtWkRQMmdF?oc=5",
+     "player": "Tommy DeVito",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T01:23+00:00",
+   "player": "Kyle Williams",
+   "team": "NE",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_16_NE_NYJ",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 91.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T01:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Patriots game day roster: Kyle Williams returns vs. Chiefs",
+     "quote": "Kyle Williams returns vs. Chiefs",
+     "link": "https://sports.yahoo.com/nfl/articles/patriots-game-day-roster-kyle-004955999.html",
+     "player": "Kyle Williams",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T01:23+00:00",
+   "player": "Tommy DeVito",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_16_NE_NYJ",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 91.6,
+   "line_move": {
+    "after": 0.5,
+    "before": -0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T01:23+00:00",
+     "source": "team_sites_3",
+     "outlet": "New England Patriots",
+     "title": "Inactives Analysis: Patriots QB Tommy DeVito officially active for Monday Night Football vs. the Chiefs - New England Patriots",
+     "quote": "Patriots QB Tommy DeVito officially active for Monday Night Football vs. the Chiefs",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUWY2dTJ6dnZLYS1rOFhDaTVpXzRfdzNuR1I1NjhnNnhXV2lDa1ZabFB0a3MwckpVdTR5RVlhUm9SeGdNd2htYy1jZlRycDBpc1ZFZE11a1A5cGwxa3ZjV0F1ajNSTGJnYURtVFpJRWx4cjA0S3ZJeHU4cUwyTTVZSTZMR2VmaHBMNzV6aHVZdTV2N0ZPZXpfazlOcThsbTVlMzRpMkwtTkJicDZSX09aRjh5VXlxazZJQllUREVjbGp6R0hmVGJMTkx1UQ?oc=5",
+     "player": "Tommy DeVito",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-22T01:23+00:00",
+     "source": "google_qb",
+     "outlet": "NFL.com",
+     "title": "Patriots QB Tommy DeVito (chest) active for Monday night vs. Chiefs - NFL.com",
+     "quote": "Patriots QB Tommy DeVito (chest) active for Monday night vs. Chiefs",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYXloeU1jU3hNNEpiTnNvYVNaNEJzRFFZcnB1REh4cXhWaV9mN1JZczhSR0Z6RFphQjRfYnhjNzM4eWFvLVJZeVNNc0NuZ0k0YVZhSzM4M2ZHRk1PbWhEV05maGRjWXpuMUQxYVhlaTFuOWZLNlY4LUk0XzJvSDkwRV9B?oc=5",
+     "player": "Tommy DeVito",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-22T03:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Patriots QB Tommy DeVito active for Monday night vs the Chiefs after a week of sore ribs - Yahoo Sports",
+     "quote": "active for Monday night vs the Chiefs after a week of sore ribs",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjJmZWZzdmpUUk9TaEU0MVZrZW53U3MzM045V2NVdDg2NFIwTm1GYlJxUWFFNkE0OXNvV2IteVFZZU9xVkduZGlIMDVkd2xwV0d6ZmtGM0kwZi12NUFudHBXcy1fdWFXR3NNNkpQVVV5eU1naFZacGl4X2tiV0oxV2x2QjRRTlR3UU9wNQ?oc=5",
+     "player": "Tommy DeVito",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T00:26+00:00",
+   "player": "Jaylon Moore",
+   "team": "KC",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_15_NE_KC",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -51.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Chiefs-Patriots Inactives: Tackle Jaylon Moore will not play",
+     "quote": "Tackle Jaylon Moore will not play",
+     "link": "https://sports.yahoo.com/nfl/articles/chiefs-patriots-inactives-tackle-jaylon-000000699.html",
+     "player": "Jaylon Moore",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T00:26+00:00",
+   "player": "DeMario Douglas",
+   "team": "NE",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_15_NE_KC",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -51.4,
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "quote": "Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-patriots-qb-tommy-devito-wr-demario-douglas-officially-active-vs-chiefs",
+     "player": "DeMario Douglas",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "quote": "Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "link": "https://sports.yahoo.com/nfl/articles/monday-night-football-patriots-qb-235857971.html",
+     "player": "DeMario Douglas",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T00:26+00:00",
+   "player": "Drake London",
+   "team": "ATL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_TB_ATL",
+   "roster": "team_mismatch",
+   "certainty": 0.9,
+   "lead_vs_report_h": 92.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Illustrated",
+     "title": "Fantasy Football Injury Update: Drake London\u2019s Concussion Makes Jahan Dotson a Week 16 Waiver Target - Sports Illustrated",
+     "quote": "Drake London's Concussion Makes Jahan Dotson a Week 16 Waiver Target",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUWI0VXZPVGdhUzVFU1pkUHVUeGE4ZFQtYWZHakRuczkzTmdOTEdUa3JoLWRmTjJORFN5UXR6Y09oaVBwX0FaMHNhVWNfc3ZfUXI3N2ZjazRYUG9DSGVNNmtudGQ2Z19FSjR4OEM5OWR1WnBpejZXZEp5OHoyVUpvdVRzNkZpOGswZTBBWU1peEdmREJJaFdrVGt1d251eXFCdVIzM3pxSUVNME9fOV9UOERDQzlZQjhhZXJNTmNxQ2NoR3M2LXNEdEJ1Q1o3WDRUOEYtOFpPWQ?oc=5",
+     "player": "Drake London",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-22T13:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Fantasy Football Injury Update: Drake London's Concussion Makes Jahan Dotson a Week 16 Waiver Target - Yahoo Sports",
+     "quote": "Drake London's Concussion",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdERzSHRaNEh6VDJCNlF1R2xqZkt0VVc4VWdiZERTQjYwZ0RjYVN2NFotdnFiZ2pPQjB0OXJwZVc1ejJFOTBWN0FadXc5bEZjZDM0YlM1M1lKOXVoeXNUZ1dVNXRNd0dJbzQ2dHJCaVVZbTRrOVVoc1cwZGF2VE82MDF1MldZcF9wX0hiWFNR?oc=5",
+     "player": "Drake London",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-21T22:23+00:00",
    "player": "Drew Stevens",
@@ -141,6 +609,16 @@
      "title": "Stevens has been placed on injured reserve, ending his season. The Commanders signed K Riley Patterson.",
      "quote": "Stevens has been placed on injured reserve, ending his season",
      "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n57jcqwzos2z",
+     "player": "Drew Stevens",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "team_sites_4",
+     "outlet": "Washington Commanders",
+     "title": "Commanders place Drew Stevens on IR, sign K Riley Patterson - Washington Commanders",
+     "quote": "Commanders place Drew Stevens on IR",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3NSV21hNzBpMDc0UXhFZlE4ek9iSk43bkpualVBQXBXTGJjZ1lFWWdubmRoc3R0dmFyX0kwdXBnSi0ySURzUnRFRFpfX2RETTdOWUJVV0E0bU1zcUdKLWtKcVlSV3lCRHkxX3NpZjhWU1Y5eEQ2Ym8tZWFyaEc4dEJIRVVkNk9BbVVqVFZHdzR5VWc?oc=5",
      "player": "Drew Stevens",
      "signal": "injured_reserve"
     }
@@ -226,7 +704,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -49.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -251,7 +732,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -48.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -426,7 +910,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 96.6,
-   "line_move": null,
+   "line_move": {
+    "after": -1.0,
+    "before": -0.5
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -499,6 +986,16 @@
      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdWZTR0UtRVROYmQyTXYzNnV6MjVDNk5LdzlCbHFVN0pPclQwNHJQeGtlYVduWDVyeUdHQldiUTV5a1ZTSkhwNHlzSVkyNjhKVjA5X0ZHSkxid2ZnM3dZbll4ZXRyX241cHhvRUptUHZmNGtuR2MxRjdJR3F0VUc2TEVua20zSFhwTC1henJCdlpQdXJUMXpIZGlGcFd4dXVldFZVcW5SN3o4NGtYeHN0eThfTzgyOHdaTFkxOFZwaFdvYk95cHRFY0tDdG1hSjdn?oc=5",
      "player": "Mason Rudolph",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-22T02:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Mason Rudolph has \"extensive\" hamstring injury, could miss rest of regular season",
+     "quote": "extensive hamstring injury, could miss rest of regular season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season",
+     "player": "Mason Rudolph",
+     "signal": "out"
     }
    ]
   },
@@ -512,7 +1009,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 96.6,
-   "line_move": null,
+   "line_move": {
+    "after": -1.0,
+    "before": -0.5
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -708,7 +1208,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 97.8,
-   "line_move": null,
+   "line_move": {
+    "after": -0.5,
+    "before": 0.5
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -1035,6 +1538,46 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV2hSdklHT01PUTBTMW0zVkpVUjBLRGpiLVV4cU9KeFRTbDU3VWlxV0hCRmF0dzNMdFZlRGZUdWZvWHNCVkZHakJRSnJ6am9jZllseXA4YWZicnRCSGZJbGFHS3Nrc21UR05CRGlta21kYVhuMVZ4YkZoWExzV3lBRW0ycmplZw?oc=5",
      "player": "Mason Rudolph",
      "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T03:23+00:00",
+     "source": "google_injury",
+     "outlet": "WETM",
+     "title": "Steelers turning to Will Howard at QB after injury to Mason Rudolph - WETM",
+     "quote": "turning to Will Howard at QB after injury to Mason Rudolph",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeGt0T1pYaExRaXV6TzFydmE4YmhuT0lCMTM3U1BXcVBQLXd1UUhGcEZmcUV2SGNMdjRJY3MxdlFOR29yMWFNUEpfN1BXc09fUER6c0hwR20tXzRVU2cwdEQtUm5xemRLNXp0TEk0azVRdGJjc3lkYjduQW92bTVZb05yVEVIc2xfWHNvZDhyV2JlU25mdXpVMkwxSXRmdnUtdnU2V2l3U3dud9IBrwFBVV95cUxOZE9xQ29qOVl2OW5leURPQjVRWm1pclJOUFlHS1pPR2taVmM5emV6UF9KMEhzbXJVcHJzdmpINDdpSXJVX1lrSGdCaGJxSDdDUzVoNGthMXhObS1hVklDdDREbV9LcmdLX2JPNzVXN1lyMUtXT1BuV0lfcWtzY3hnZFRiNjBlMmdpY1hLYmk0NGJjQmcxSzNMa0dMYUpRVEY2MjB2VUJfOGptU2JNSHBV?oc=5",
+     "player": "Mason Rudolph",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T10:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Mike McCarthy Names Will Howard Steelers' Starting QB, Provides Mason Rudolph Injury Update - Yahoo Sports",
+     "quote": "Provides Mason Rudolph Injury Update",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlBFR2pSZjlvak5Ga1pkRFBEYXVad29yaFZ3a3FqejZVR3pta2diZ1FsdXV3bjJSYmV0aE40ckxZSGc1TlgteHhjUFAySnN6M3B0WjMxYndVV0lpLUhIbWcwN1RwX0NjTjlBRURvbUlzS000SzU0SG5LZ0tOM2Z4WmRvZ2E5QUVDUmh2bHR1a1hRdw?oc=5",
+     "player": "Mason Rudolph",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T12:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Steelers will start former Ohio State QB Will Howard after Mason Rudolph injury",
+     "quote": "after Mason Rudolph injury",
+     "link": "https://sports.yahoo.com/nfl/articles/steelers-start-former-ohio-state-113000391.html",
+     "player": "Mason Rudolph",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T12:23+00:00",
+     "source": "google_injury",
+     "outlet": "WSYR",
+     "title": "Steelers turning to Will Howard at QB after injury to Mason Rudolph - WSYR",
+     "quote": "Steelers turning to Will Howard at QB after injury to Mason Rudolph",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZXdKS2ZlVzZHdGhKWmM5MlFoUkFqX1hzS3ZRb0pxRzhSMzM2N21fc3BydDNteTktblBrU0Z6TGtwUFlWd0RoUHVTVHlSSkNrSTktYjhwSVYyeHpFaXV6ZlFaOVZvRXFKdi1GSVppUEQyTmdZVDNGa25NbXh1QmV5V2I5WHBEWE1fM3A4WUJVbm1nY3dLdUh5TVBGTnZGaThuR29PbUt3bHFMdHZ60gGyAUFVX3lxTE9hMkRlM2M5MFpkRVJSeHVkeldsQjMyYVhiWjhnTkVKZ3hzY0d0d29QN0R6QkxyT2dJLTZBSWtNMGZWb09KWE1zUmJYTkthUzAwMlB3NlNxcFd2dlhMODhKbW1oUk1XRVN5cHViRWFTS1A1QWVOd3JDVjZ3Njk0dmVVamwzTERCVVlwb2g3X1JLaDN4X19zbjNSSUhiNEpNYkJSQXlSY1V2MkRvZFNWTVBheGc?oc=5",
+     "player": "Mason Rudolph",
+     "signal": "injured_reserve"
     }
    ]
   },
@@ -1151,6 +1694,16 @@
      "title": "Cardinals turn to rookie QB Carson Beck after Kedon Slovis suffers injury - USA Today",
      "quote": "Kedon Slovis suffers injury",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYjR6ZGlmNlZRMWw5andPa1d5UmNDME80czV5aE9yT3d1ZzlTQU1zMVVzM01rNWJlT1IxUlh6UmE4WnEtcHVMQWs5MFlVUjl0MTlwUEpyX1QwQ2tKRXZfaW43MlE3NHlneDM2Yk41VkFKdlltb2NERmpNeVQ1Z1BDTEIydllYeUpkMV9La01ZaFc1WjgtelE0THhiZmVYTU5YNERTZEs2ZDJXWENrUGQ3RzlzMDhGNWV1czRyVFo2dlVGMGNzWXJOWA?oc=5",
+     "player": "Kedon Slovis",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T13:24+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "Cardinals\u2019 Mike LaFleur reveals true reason why Carson Beck will start vs. Saints amid Kedon Slovis injury - ClutchPoints",
+     "quote": "amid Kedon Slovis injury",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbmJuWmtDWHYxblBTemtBdVNpV3d6bnRvWTNkeGQ2SHo0T3lqOGUxLVFWeVZmdmVfMFgzUE03WVU3dTFkM1NJaG82OFc4M2NTT2RmbE1VX3B2d3J0NHN3cUoybjhEb0pCcHM4eEhfR19FQmRkMmFCSTFvZHNGV0tsc2Rsb1h3Nzkwb3ZtTUN4d2tfT2lHVFhYWkxQNC1XbENWS2VUd3VGZ1dmbUlXS0hlejRFXzFrbTlkSnY5SklwRVlISVktTURuRTNjaw?oc=5",
      "player": "Kedon Slovis",
      "signal": "injured_reserve"
     }
@@ -1420,6 +1973,16 @@
      "link": "https://sports.yahoo.com/nfl/breaking-news/article/lions-wr-amon-ra-st-brown-reportedly-has-a-chance-to-play-next-week-after-injuring-ribs-vs-vikings-225852186.html",
      "player": "Amon-Ra St. Brown",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-22T05:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants - ESPN",
+     "quote": "gets good news on injury, has chance to face Giants",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXJzeWwySGFwbXNXOVlvYWlYMW1KMXFDNzNIUzJ3am9wbDVxRUJLdXFMS1M3UFh1RDhrbGx4LVFsalktMUVKZVpJaVJCVklOWWNFUXVXdVhieE83eTA1NE43WnZjYjhkY0V1ZThqUmNxcWU4NWNPNmtMMURqMzdaT3VpYnZsb3RGVWc5U1JNbHd4TFNIU3lQTw?oc=5",
+     "player": "Amon-Ra St. Brown",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -1606,6 +2169,16 @@
      "title": "Eagles QB Joe Milton Suffers High Ankle Sprain, Tanner McKee Expected to Start vs. Texans - Yahoo Sports",
      "quote": "Tanner McKee Expected to Start vs. Texans",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWNIenlaUUdsWVM3bWlreFZqelFINlRCSjhuUktGOVJ5cVQtX2JNSlNoSmY0V2M2ZFhOaEZ2TlBZc3BzVElJMk0weWpqNG9yR2VRMEFWMnBjWDM1MkFyYUl3SndGOTRGR3lDaHJjSV96YWxpR2tPZ29fR3dESkRRM2gxOTdOZEp4?oc=5",
+     "player": "Tanner McKee",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T14:24+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Tanner McKee to start for Eagles in Week 16 with Joe Milton dealing with high ankle sprain",
+     "quote": "Tanner McKee to start for Eagles in Week 16",
+     "link": "https://sports.yahoo.com/nfl/article/tanner-mckee-to-start-for-eagles-in-week-16-with-joe-milton-dealing-with-high-ankle-sprain-141443399.html",
      "player": "Tanner McKee",
      "signal": "will_start"
     }
@@ -1900,6 +2473,16 @@
      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHVSdVRtbXZBb2w2NlBqbkdDNlNBYk9PemplZnBBdk5ncndLQ0NScFpUa3JDa0lvbEJRTGtBT3hkaTROY0JTdVdoQ21BcW1MNUlGd2doTk9LSE9xRWVtelozRDdSblVaMUk5T1Y3eDdXamU4MTd2WktlYllHanhCNldpSmhHazZ4ZUxySjRMeGVlMERNTllZd3F6dzRmZ2Q5TG1TQw?oc=5",
      "player": "Carnell Tate",
      "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T13:24+00:00",
+     "source": "google_injury",
+     "outlet": "roundtable.io",
+     "title": "Robert Saleh Shares Titans Plans for Carnell Tate After Injury - roundtable.io",
+     "quote": "Robert Saleh Shares Titans Plans for Carnell Tate After Injury",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZTB6S056aS1Ha0tGRWotNklkc3BIdC1mVmFsQ3BIVVpLdGRoLW81U3huYmNqQXlZcEpDUFBnNXVTYldHSVJBTVl3NE5wVUl3Z1pnTU01NmFLMFFmdi1HQTlhUjZPSS1PcHF4VjN6N052WTlPOTV1aTU0czF1Z1J6anNEb3dLd3FBVk85VzRkNWtwcmR1Wl9KdEh3TUpGYjZNdHNNamkzYUkxRG1hVmRJ?oc=5",
+     "player": "Carnell Tate",
+     "signal": "injured_reserve"
     }
    ]
   },
@@ -2183,7 +2766,10 @@
    "roster": "team_mismatch",
    "certainty": 1.0,
    "lead_vs_report_h": -22.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2258,7 +2844,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -21.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4252,7 +4841,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4277,7 +4869,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -0.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4378,7 +4973,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 0.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6222,7 +6820,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8074,7 +8675,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -8114,6 +8718,26 @@
      "title": "Patriots Week 15 injury report vs. Chiefs: Is Tommy DeVito playing on MNF with Drake Maye still out? - ClutchPoints",
      "quote": "Drake Maye still out",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeVJWWkhDR1BrV3hQbzZScHVfSmp5WXJ3RHZ6TFAwVEUwVTJ5UEtWdXUxQm1FUUR3bEhROUFMNmNZaGowOEJ4QUhNTUVnS2lZVFNrR0xnVFJJa1NibVNpb2FlSk9aWi1zN2dWXzJTLVZRWGFNX1ZyWVplN01SNUw3ZWdJS28wZkxDWUJlV1I1VDk1aXpIVHpCM0pZRW80SmpicTUtY3J1czJWc1BYa0dUaC12ek0yN2NBbTQ0aGVKLWhRb2dyTnc?oc=5",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikereiss.bsky.social (NE)",
+     "title": "Patriots inactives: \ud83c\udfc8 CB Karon Prunty \ud83c\udfc8 OT Dametrious Crownover \ud83c\udfc8 CB Channing Canada \ud83c\udfc8 QB Drake Maye (fibula) NOTES: With roster at 52, and ",
+     "quote": "QB Drake Maye (fibula)",
+     "link": "https://bsky.app/profile/mikereiss.bsky.social/post/3n57q2fzkrc2n",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:christopherprice.bsky.social (NE)",
+     "title": "Patriots inactives QB Drake Maye CB Karon Prunty CB Channing Canada OT Dametrious Crownover",
+     "quote": "Patriots inactives QB Drake Maye",
+     "link": "https://bsky.app/profile/christopherprice.bsky.social/post/3n57pwhzck22k",
      "player": "Drake Maye",
      "signal": "out"
     }
@@ -8329,7 +8953,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "wrong",
+   "official_status": "Out",
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8918,7 +9545,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 76.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9299,7 +9929,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 93.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9570,7 +10203,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 96.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9725,7 +10361,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -9775,6 +10414,26 @@
      "title": "Patriots receive Tommy DeVito boost for Chiefs MNF game - Yahoo Sports",
      "quote": "Patriots receive Tommy DeVito boost for Chiefs MNF game",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRFhpa0JGYlF4aUNoYmhpcThlOUN3bmhjS0I4ZVJLTmZZQXQwVHRnNDIyakx5RUlGQzB1bkVSRm1JdlFaMXhnRlg3Mml2LTFwSmpsYlUyTFpFam43bXpDR042Mkw5U0NlZndOVDhlRVUySDRtaW41TGZUamFLT1Fydl9HTkUxLW1vUlJWVEpOaW80Zw?oc=5",
+     "player": "Tommy DeVito",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "quote": "Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-patriots-qb-tommy-devito-wr-demario-douglas-officially-active-vs-chiefs",
+     "player": "Tommy DeVito",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-22T00:26+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Monday Night Football: Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "quote": "Patriots QB Tommy DeVito, WR DeMario Douglas officially active vs. Chiefs",
+     "link": "https://sports.yahoo.com/nfl/articles/monday-night-football-patriots-qb-235857971.html",
      "player": "Tommy DeVito",
      "signal": "expected_to_play"
     }
@@ -10046,7 +10705,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 106.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11269,7 +11931,10 @@
     "after": 0.0,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11294,7 +11959,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 126.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12461,7 +13129,10 @@
     "after": 0.0,
     "before": 1.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -15755,7 +16426,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 176.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -140313,9 +140987,9 @@
   "reasons": [
    "precision 74% (needs >= 95%)"
   ],
-  "n": 297,
-  "correct": 219,
-  "precision": 0.7374,
+  "n": 300,
+  "correct": 222,
+  "precision": 0.74,
   "rules_version": 1,
   "min_n": 25,
   "min_precision": 0.95
