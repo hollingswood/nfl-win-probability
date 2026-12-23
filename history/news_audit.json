@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-22T15:02+00:00",
- "signals": 26500,
- "units": 6515,
+ "generated_at": "2026-12-23T15:04+00:00",
+ "signals": 26698,
+ "units": 6597,
  "skipped": {
-  "team_unclear": 597,
+  "team_unclear": 598,
   "no_game": 592,
-  "not_game_week": 2079
+  "not_game_week": 2084
  },
  "roster_check": {
-  "match": 24893,
-  "team_mismatch": 972,
-  "not_found": 632,
+  "match": 25083,
+  "team_mismatch": 979,
+  "not_found": 633,
   "ambiguous": 3
  },
  "graded": 3154,
- "pending": 85,
+ "pending": 105,
  "overall": {
   "n": 3154,
   "correct": 2595,
@@ -66,13 +66,13 @@
   "n": 371,
   "correct": 245,
   "pct": 66.0,
-  "pending": 18
+  "pending": 22
  },
  "rule_population": {
   "n": 300,
   "correct": 222,
   "pct": 74.0,
-  "pending": 17
+  "pending": 20
  },
  "official_report_agreement": {
   "n": 2715,
@@ -80,17 +80,673 @@
   "pct": 72.7
  },
  "lead_vs_report_hours": {
-  "n": 3239,
-  "median": 21.6,
-  "share_before_report": 62.9
+  "n": 3259,
+  "median": 22.2,
+  "share_before_report": 63.1
  },
  "qb_line_move_6h": {
-  "n": 617,
+  "n": 624,
   "avg_abs_after": 0.54,
-  "avg_abs_before": 0.34,
+  "avg_abs_before": 0.33,
   "avg_after_negative_signals": -0.31
  },
  "rows": [
+  {
+   "seen_at": "2026-12-23T12:23+00:00",
+   "player": "Cole Van Lanen",
+   "team": "JAX",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_JAX_DAL",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 56.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-23T12:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Jaguars officially place Cole Van Lanen on IR, shuffle OL depth chart",
+     "quote": "officially place Cole Van Lanen on IR",
+     "link": "https://sports.yahoo.com/nfl/articles/jaguars-officially-place-cole-van-120000596.html",
+     "player": "Cole Van Lanen",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-23T10:23+00:00",
+   "player": "Tyler Shough",
+   "team": "NO",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_ARI_NO",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 58.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-23T10:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Tuesday\u2019s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out",
+     "quote": "Tyler Shough and Barion Brown ruled out",
+     "link": "https://sports.yahoo.com/nfl/articles/tuesday-walkthrough-saints-vs-cardinals-092724322.html",
+     "player": "Tyler Shough",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-23T10:34+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Tuesday\u2019s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out - Yahoo Sports",
+     "quote": "ruled out",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdNMEdXNzFEdkpUaG9vVnpBY1FtVEp3SnpqV0ZXNF8wVWNXQ0FjbFBXNHRoTzNSNU9QcDRndE9wTXdQS2hoa0lhb1duOXotd0FUNVBVdnhpdElid2xneXh1Tl9pdVVDNkV0VTZSWUlLeDdSWElXcmFCM29BS3AzdDM3Ml9KZW1CZVFJRXJkVlNENE1LaS1r?oc=5",
+     "player": "Tyler Shough",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-23T08:23+00:00",
+   "player": "Tytus Howard",
+   "team": "CLE",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_CLE_BAL",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 60.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-23T08:23+00:00",
+     "source": "team_sites_1",
+     "outlet": "Cleveland Browns",
+     "title": "Tytus Howard downgraded to out against the Giants with knee injury - Cleveland Browns",
+     "quote": "Tytus Howard downgraded to out against the Giants with knee injury",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQXh5OUZkQWVmNWVjRkZQNGMtSk5pQkhBQ2FxZlVkR3JFajQ5ZnRRWkY2RGdFNTFGa04yVm4yNXYxZ21wLVhzSnJxcE51bm4tc19tLTM1clNTcmtiTENWVmNtdDRSR1RUZHh5a0g0Z1lJWF9kN19YT01EcXdaa19CRjNCZkZNUGc0VlNFZG5tcWliUEQzMHZPaGl3b3dGYkhzanpPTlNEU1NNMlRk?oc=5",
+     "player": "Tytus Howard",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-23T05:23+00:00",
+   "player": "Malik Nabers",
+   "team": "NYG",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 87.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-23T05:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "The Giants\u2019 turnaround wasn\u2019t luck. Draft development, John Harbaugh\u2019s flexibility, and Malik Nabers\u2019 comeback are driving a team chasing it",
+     "quote": "Malik Nabers' comeback are driving a team chasing it",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n5crvrygvg2z",
+     "player": "Malik Nabers",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-23T01:23+00:00",
+   "player": "Bo Nix",
+   "team": "DEN",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_16_BUF_DEN",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 19.6,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-23T01:23+00:00",
+     "source": "google_injury",
+     "outlet": "RotoBaller",
+     "title": "Bo Nix's Ankle Injury is Fully Behind him - NFL News | Fantasy Football - RotoBaller",
+     "quote": "Ankle Injury is Fully Behind him",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQjgzaHpuY3I2VHVrYlZkb0ZFMmhYb25va1VWRThvcExVM2Zaa3BPRnpobkRseEJfSzNVbUhkVGFyaEMtYWJHSGd3SUN5a0ozdlBLS2ZPSUpxLVVUalVLam1LZTNDTWZxZmduNE43R21EcjBxLW1WdDJwVVFJLXh1dDBaaGxxMzk2MGlVcWZmb0kxMFVhTEs5djEzTjhOME1HNG8xa3ZSbw?oc=5",
+     "player": "Bo Nix",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-23T00:24+00:00",
+   "player": "Jonathon Cooper",
+   "team": "DEN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_BUF_DEN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 20.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-23T00:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Broncos Injury Report: Jonathon Cooper Out vs Raiders as Garett Bolles Cleared and Brock Bowers Ramps Up - Yahoo Sports",
+     "quote": "Jonathon Cooper Out vs Raiders",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGNLcmktNDREdGFJNnNlRGx3dnlmNG5FZm9sejRDeG9BZkU1bmt2dFJBM1dQODJwYTRnYzZONF95VzZpM0FRRkVsdjNibE84UmZpSUJ0UkhDWFhBVWtZQWZpNDdMeEJieUtfLVF4Q1JYR3d6ZC1nNWhJOG5kNWdTNmVMYlJZMXlFdEZvNE1qNzdXNDdfREVKVkxtQ0w2SXRVMzFKaw?oc=5",
+     "player": "Jonathon Cooper",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-23T00:24+00:00",
+   "player": "Garett Bolles",
+   "team": "DEN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_16_BUF_DEN",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 20.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-23T00:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Broncos Injury Report: Jonathon Cooper Out vs Raiders as Garett Bolles Cleared and Brock Bowers Ramps Up - Yahoo Sports",
+     "quote": "Garett Bolles Cleared",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGNLcmktNDREdGFJNnNlRGx3dnlmNG5FZm9sejRDeG9BZkU1bmt2dFJBM1dQODJwYTRnYzZONF95VzZpM0FRRkVsdjNibE84UmZpSUJ0UkhDWFhBVWtZQWZpNDdMeEJieUtfLVF4Q1JYR3d6ZC1nNWhJOG5kNWdTNmVMYlJZMXlFdEZvNE1qNzdXNDdfREVKVkxtQ0w2SXRVMzFKaw?oc=5",
+     "player": "Garett Bolles",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T23:24+00:00",
+   "player": "C.J. Allen",
+   "team": "IND",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_CIN_IND",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 45.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T23:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Colts put LB C.J. Allen, DL Grover Stewart on IR",
+     "quote": "Colts announced on Tuesday that a pair of defensive players will miss the rest of the season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-put-lb-c-j-allen-dl-grover-stewart-on-ir",
+     "player": "C.J. Allen",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T23:24+00:00",
+   "player": "Grover Stewart",
+   "team": "IND",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_CIN_IND",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 45.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T23:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Colts put LB C.J. Allen, DL Grover Stewart on IR",
+     "quote": "Colts announced on Tuesday that a pair of defensive players will miss the rest of the season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-put-lb-c-j-allen-dl-grover-stewart-on-ir",
+     "player": "Grover Stewart",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T22:23+00:00",
+   "player": "Sauce Gardner",
+   "team": "IND",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_CIN_IND",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 46.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T22:23+00:00",
+     "source": "team_sites_2",
+     "outlet": "Colts.com",
+     "title": "Colts place CB Sauce Gardner on injured reserve, sign TE Harrison Bryant to 53-man roster from practice squad, sign CB Anthony Kendall to practice squad - Colts.com",
+     "quote": "place CB Sauce Gardner on injured reserve",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPczdQaC1ETjE4ODVETGxRZnhIbEViT3RVcmRqcU9QclF6ZmlOYzdMWU1uMW9zZmRoU0RzN2ZsMnUza0ZNenlJOXZmSkpWMHNOaFlvUzBNYzNzcUJicXc2TW8tUmxxUDZTVDJhcHZIWXdlbXc5ODFJcnJZX1VBa2tYZDRlS0pIdno4TGFxa2VTaU5oWXRkakwzdkNTX3liaEhNZUw1MElFSWtVMmlERUgyRGZ1Rm9GVFQwWVpoUlZTLWM2MWVKMjVJSUVEZHk1cUV5bVJ3S2JvZDNOVXRJUHZTdm1Xd0ZaSUt4eS1SZU1XaHlMRkR0dW14bUp1R1hoVlQtUlJIc1JOZDA?oc=5",
+     "player": "Sauce Gardner",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T22:09+00:00",
+   "player": "Alex Singleton",
+   "team": "DEN",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_BUF_DEN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 22.9,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T22:09+00:00",
+     "source": "google_injury",
+     "outlet": "Broncos Wire",
+     "title": "Broncos sign LB Jack Dingle to practice squad after Alex Singleton injury - Broncos Wire",
+     "quote": "Broncos sign LB Jack Dingle to practice squad after Alex Singleton injury",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSDFLa3RQdTVQa3lOVlBQbGVjVFdQUnA1bVVQMlpIYXpaaThUNUZjaUNxejFvV3Vna3BQdWFtcnNFWW9HelYzTmVDRjh1RTVkQ3FMbi1HQTJiWVlRcGN5YmZpaXlsNEVrblplWUo0ZnphU3p2WGg4ZFhWOEp0ZzJjR2xUTnc3NGEzcC0xamJfQm5KQWVpTDN6N2wxMHJsRGE4dENILUJnRnBGYm9aWXpVVm5WTkVwc0RJM1M1REdDVVFVX3ZhNlhsQzZTNDZMNS1EVnBObF9WWUtHMnc?oc=5",
+     "player": "Alex Singleton",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T22:09+00:00",
+   "player": "Teagan Quitoriano",
+   "team": "ARI",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_ARI_NO",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 70.8,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T22:09+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:darrenurban.bsky.social (ARI)",
+     "title": "#AZCardinals place TE Teagan Quitoriano on IR after he hurt hamstring last week, ending his season. Does open a roster spot. Jeremiyah Love?",
+     "quote": "place TE Teagan Quitoriano on IR after he hurt hamstring last week, ending his season",
+     "link": "https://bsky.app/profile/darrenurban.bsky.social/post/3n5byuc4df22i",
+     "player": "Teagan Quitoriano",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T23:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Cardinals place TE Teagan Quitoriano on IR",
+     "quote": "placed tight end Teagan Quitoriano on injured reserve Tuesday, ending his season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-te-teagan-quitoriano-on-ir",
+     "player": "Teagan Quitoriano",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-23T00:24+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Cardinals place TE Teagan Quitoriano on IR",
+     "quote": "placed tight end Teagan Quitoriano on injured reserve Tuesday, ending his season",
+     "link": "https://sports.yahoo.com/nfl/articles/cardinals-place-te-teagan-quitoriano-231826512.html",
+     "player": "Teagan Quitoriano",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T19:23+00:00",
+   "player": "Paulson Adebo",
+   "team": "NYG",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 97.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T19:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "The Giants have a growing concern at cornerback ahead of Monday night's game in Detroit. Here is the situation and who could be next up. #NY",
+     "quote": "Giants have a growing concern at cornerback ahead of Monday night's game in Detroit",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n5brfdvxt42g",
+     "player": "Paulson Adebo",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T19:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Paulson Adebo injury another concern for Giants\u2019 battered secondary",
+     "quote": "Paulson Adebo apparently dealing with shoulder injury",
+     "link": "https://sports.yahoo.com/nfl/articles/paulson-adebo-injury-another-concern-184923124.html",
+     "player": "Paulson Adebo",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T19:23+00:00",
+   "player": "Zavier Scott",
+   "team": "CHI",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_16_GB_CHI",
+   "roster": "match",
+   "certainty": 0.5,
+   "lead_vs_report_h": 25.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T19:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "The Bears have signed OL Jacob Rizy to the practice squad and opened up the 21-day practice window for RB Zavier Scott.",
+     "quote": "opened up the 21-day practice window for RB Zavier Scott",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n5bqhdvknc2l",
+     "player": "Zavier Scott",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T19:23+00:00",
+   "player": "Joe Burrow",
+   "team": "CIN",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_16_CIN_IND",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 49.6,
+   "line_move": {
+    "after": -0.0,
+    "before": -0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T19:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Zac Taylor: Joe Burrow will be limited with \"soreness,\" but will play Saturday vs. Colts",
+     "quote": "will be limited with \"soreness,\" but will play Saturday vs. Colts",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-joe-burrow-will-be-limited-with-soreness-but-will-play-saturday-vs-colts",
+     "player": "Joe Burrow",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-22T19:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Zac Taylor: Joe Burrow will be limited with &quot;soreness,&quot; but will play Saturday vs. Colts",
+     "quote": "will be limited with \"soreness,\" but will play Saturday vs. Colts",
+     "link": "https://sports.yahoo.com/nfl/articles/zac-taylor-joe-burrow-limited-182316693.html",
+     "player": "Joe Burrow",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T18:23+00:00",
+   "player": "Chase Brown",
+   "team": "CIN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_16_CIN_IND",
+   "roster": "match",
+   "certainty": 0.65,
+   "lead_vs_report_h": 50.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "Fantasy Footballers Podcast",
+     "title": "Chase Brown Not being ruled out for Saturday - Fantasy Footballers Podcast",
+     "quote": "Chase Brown Not being ruled out for Saturday",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVTlnSERob1ZOd2NETkN0aklaWnNqbkhrQmVXT2ZVYVVKRlMzbmhvN1BHVEYyS0hKNjFYNkhfOW9fdFN6QXdnSXRrWWtDMXc5OGYyYWdPc3h1RzV4U0dwTk40aTNlOHJHRU5rOWJZdTNWNlpFTXQ3dmRmckNQS0JBY2k3c3FlLW52TEdVYVc1QUVlS3VyVWMxTmJiWQ?oc=5",
+     "player": "Chase Brown",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T17:23+00:00",
+   "player": "Rashod Bateman",
+   "team": "BAL",
+   "signal": "suspended",
+   "qb": false,
+   "game_id": "2026_16_CLE_BAL",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 75.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Rashod Bateman placed on Commissioner Exempt List",
+     "quote": "placed on the Commissioner Exempt List",
+     "link": "https://sports.yahoo.com/nfl/articles/rashod-bateman-placed-commissioner-exempt-164919114.html",
+     "player": "Rashod Bateman",
+     "signal": "suspended"
+    },
+    {
+     "seen_at": "2026-12-22T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens WR Rashod Bateman placed on commissioner\u2019s exempt list after Georgia DV indictment",
+     "quote": "Ravens wide receiver Rashod Bateman placed on the commissioner's exempt list",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-wr-rashod-bateman-placed-202519338.html",
+     "player": "Rashod Bateman",
+     "signal": "suspended"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T16:57+00:00",
+   "player": "Daniel Jones",
+   "team": "ATL",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_16_TB_ATL",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 76.0,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T16:57+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Falcons to start Daniel Jones at QB in Week 16 vs. Buccaneers, bench Andy Dalton - Yahoo Sports",
+     "quote": "Falcons to start Daniel Jones at QB in Week 16 vs. Buccaneers",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlJfLWoxUzJwelNMQVpSZV9LV2ItcVY0VUdLSzd1MEdHdHFtZG00NEVjcUN6QlRoMUlHTTFwVmxDQ0lJUi1CLUV3d1V4bnlvR05NZDV4WnJYUUsyQzdPQXJ0dURRTVE0RGZ5YkpBcTd1aG9sS1BnZXdOd3JEOEtFOUJNRElSSE91ZU82SXMtcTZCRnk0TlF4MzVNMmM3N3RvMVFTam1qMTFWSHFIMUt3eWh5TzNQMlhJM1hYdkNkN0dLOEdNeGtZZzFBMWJiSlRPNkNybjMtQXJCU2d1?oc=5",
+     "player": "Daniel Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Falcons plan to start Daniel Jones at quarterback against Buccaneers - Yahoo Sports",
+     "quote": "Falcons plan to start Daniel Jones at quarterback against Buccaneers",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1M1OE9KZlZIQzN2b0h1UTViMzZKUHdUY2llZ3B1bXVSX2pETDlLUGVCZjhlbWt2d0xqbVRIVGdiMUFZUGE1bVNjd294Zm9IY1FydVNLYXN0c2luUzBSRWxJV1Y2VzBSWTh5di1WZUpkdW1oWlJJOWhwZGVZcFBtMWNXWFpKY1VnVHJvOQ?oc=5",
+     "player": "Daniel Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T17:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Daniel Jones gets another NFL chance as Falcons make surprising QB switch",
+     "quote": "Jones will become Atlanta's fourth starting quarterback this season, replacing Andy Dalton",
+     "link": "https://www.cbssports.com/nfl/news/daniel-jones-falcons-starting-qb-switch-2026/",
+     "player": "Daniel Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "IndyStar",
+     "title": "Daniel Jones, waived by the Indianapolis Colts, named starting quarterback for Atlanta Falcons - IndyStar",
+     "quote": "named starting quarterback for Atlanta Falcons",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYk45UzZqam1Na21kbnM3QXhZb3JfTTh6MnREX1hOcE9lZ1BYeVJWQUpHNTdYZzJ0UGxyeW53VE01TVdUOUtzMl9KM3BHZy10eEctU18yUW9iYmh2cFVJYjJ0WnhpLVNMR1ozbkpwZGFVVUhoeE81WXBoSUpYeUY0eUNGWHpCYUQtb0VWX21HVExqdGVBWXZ1eDZJM3pDRXgyOVlGdlVPdVJ1SUlMeG9RTzVrZFZkckdpX19NZ1N1dy1VTlhKWk9zdlBiQTBtbzZodHBiSFZRWnNWa1k4cmNCX0ZuTTdsNjRiNlNoZw?oc=5",
+     "player": "Daniel Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Daniel Jones is QB1 again, will start for Falcons after veteran is benched",
+     "quote": "will start for Falcons after veteran is benched",
+     "link": "https://sports.yahoo.com/nfl/articles/daniel-jones-qb1-again-start-165717439.html",
+     "player": "Daniel Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Sports",
+     "title": "Danny Dimes to start in Week 16 vs. Bucs - NBC Sports",
+     "quote": "Danny Dimes to start in Week 16 vs. Bucs",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSGo3aFhkRU9waDE0VVN0eEFQLVR0bzV1cUV6c0M5dU5LNDE0clBpOEJ6Mk1LRDZ4Zkw5YXBVbW9XNURVeFpYS2tTalVZTXNSdkZ0SmRBMnBINGNkbWllYmFOOHp2djVQajBvb1NTLXFRbDlwVXp2aXk3Qnl6M183NmVadFJ5RGJsYzVGVjhGY0dCNWM0Yi1mQ2czeXlRcVVBbENjQlFnZEM?oc=5",
+     "player": "Daniel Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T18:23+00:00",
+     "source": "google_qb",
+     "outlet": "Miami Herald",
+     "title": "Report: Falcons to start QB Daniel Jones vs. Buccaneers - Miami Herald",
+     "quote": "Falcons to start QB Daniel Jones vs. Buccaneers",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxZ3c1M1A3MFRNTXY5SHgzSkJxUjBsSHBqcmF5SVdod2JZM1FYNnFNRTB1dGQ4ckRjSmxRTW15eUNZRUw1Tm85eGI5TnR1Zm52eHNjSEhIWHMwS1l1SEdzckdOUXhLNGJGRUstMg?oc=5",
+     "player": "Daniel Jones",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "NFL.com",
+     "title": "Report: Falcons plan to start Daniel Jones at quarterback vs. Buccaneers in Week 16 - NFL.com",
+     "quote": "Falcons plan to start Daniel Jones at quarterback vs. Buccaneers in Week 16",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLW9qR1NtN1Nmd1lSVGcxQkhwb0JENVp3VnEtLXFXSlFsdlJEcUZsU3JDcEtKMVZQczhOOU5ZV2IwLWVaWkNtWGZNN3ZhdEszUnZlZ3RlXzUtRHo0ZVVMbjJFQzA5RC01aHFpUjVEalMxRlg2THNBUk1HVUF1TUd1UUVKYzRZQTdUckIzWlBvbGwtRUF3bURLc1hsZWFzUU1ramMyNnAxQm5Bdw?oc=5",
+     "player": "Daniel Jones",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T16:57+00:00",
+   "player": "Andy Dalton",
+   "team": "ATL",
+   "signal": "benched",
+   "qb": true,
+   "game_id": "2026_16_TB_ATL",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 76.0,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T16:57+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Falcons to start Daniel Jones at QB in Week 16 vs. Buccaneers, bench Andy Dalton - Yahoo Sports",
+     "quote": "bench Andy Dalton",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSlJfLWoxUzJwelNMQVpSZV9LV2ItcVY0VUdLSzd1MEdHdHFtZG00NEVjcUN6QlRoMUlHTTFwVmxDQ0lJUi1CLUV3d1V4bnlvR05NZDV4WnJYUUsyQzdPQXJ0dURRTVE0RGZ5YkpBcTd1aG9sS1BnZXdOd3JEOEtFOUJNRElSSE91ZU82SXMtcTZCRnk0TlF4MzVNMmM3N3RvMVFTam1qMTFWSHFIMUt3eWh5TzNQMlhJM1hYdkNkN0dLOEdNeGtZZzFBMWJiSlRPNkNybjMtQXJCU2d1?oc=5",
+     "player": "Andy Dalton",
+     "signal": "benched"
+    },
+    {
+     "seen_at": "2026-12-23T09:24+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Falcons Bench Andy Dalton after Comeback Win, Ready to Kick Tires on Daniel Jones - Yahoo Sports",
+     "quote": "Falcons Bench Andy Dalton after Comeback Win",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbV93VFZpNVJDdjJNYmgybHpGcEllM28tMGZDdERPa01UWHJld3V0Y2xwTTJOTkg1V1g3eUNKNTRWQVNVWnBfVXZvckRzbzQ5SjN0Ti1kcTN6UXpNODNSaUtEYWdydjVzaVV1ODdKOVlfZkQtRUlDTGhzcmhwdVhrMklUekxmQTE2SnVrMXR5bTY?oc=5",
+     "player": "Andy Dalton",
+     "signal": "benched"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-22T16:23+00:00",
+   "player": "C.J. Gardner-Johnson",
+   "team": "CHI",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_16_GB_CHI",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 28.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-22T16:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:seanhammond.bsky.social (CHI)",
+     "title": "C.J. Gardner-Johnson got the call from the Bears at 3 a.m. after the late-night Bears-Bills game. Here's more on the reunion with a mercuria",
+     "quote": "got the call from the Bears at 3 a.m. after the late-night Bears-Bills game",
+     "link": "https://bsky.app/profile/seanhammond.bsky.social/post/3n5bhmvq2qs2c",
+     "player": "C.J. Gardner-Johnson",
+     "signal": "returning"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-22T14:24+00:00",
    "player": "Sione Vaki",
@@ -261,6 +917,16 @@
      "title": "Rams&#39; Davante Adams could return on Christmas Day vs. Seahawks, Sean McVay says",
      "quote": "could return as soon as this week",
      "link": "https://sports.yahoo.com/nfl/articles/rams-davante-adams-could-return-030529879.html",
+     "player": "Davante Adams",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-22T23:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:nateatkins.bsky.social (LA)",
+     "title": "The Rams have officially opened the practice window for Davante Adams. He\u2019ll practice tomorrow (today was a walkthrough) and then they\u2019ll se",
+     "quote": "opened the practice window for Davante Adams. He'll practice tomorrow and then they'll see if he can play Friday in Seattle",
+     "link": "https://bsky.app/profile/nateatkins.bsky.social/post/3n5c65bxf6c2l",
      "player": "Davante Adams",
      "signal": "returning"
     }
@@ -1120,6 +1786,16 @@
      "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n57dhq4tlk2f",
      "player": "Treylon Burks",
      "signal": "doubtful"
+    },
+    {
+     "seen_at": "2026-12-22T20:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:tashanreed.bsky.social (WAS)",
+     "title": "Quinn said WR Treylon Burks won't practice today. Reiterated he's a longshot to play Saturday.",
+     "quote": "won't practice today. Reiterated he's a longshot to play Saturday",
+     "link": "https://bsky.app/profile/tashanreed.bsky.social/post/3n5buen4vss2y",
+     "player": "Treylon Burks",
+     "signal": "doubtful"
     }
    ]
   },
@@ -1509,6 +2185,16 @@
      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdVBHWUxTSnpjT2lvaXIzR3ViblUtV2hUdEY0SDJtOEprRnJkb1dmQkVmX1JCOWtaU0xoVWQwY3ByeEUwZ19TWktKdm5qenZYMjVVU2xDNG91U3lYOE1qZUpzUENHdm1jWnRMcDFMSjJCRDRzVEVEWmpCZVBncmhhMDJHMGFOazV2dDhqckZjLTd4TGFvZER5TjNGcFNOeVBSQTR4ZVpKdmZPY1VTVkQtdA?oc=5",
      "player": "Davante Adams",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-23T03:23+00:00",
+     "source": "yahoo",
+     "outlet": "LA Times",
+     "title": "Matthew Stafford excited about what Davante Adams might provide Rams vs. Seahawks",
+     "quote": "took part in a walk-through Tuesday in hopes of returning to the team for its critical game",
+     "link": "https://sports.yahoo.com/nfl/articles/matthew-stafford-excited-davante-adams-022550396.html",
+     "player": "Davante Adams",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -1576,6 +2262,16 @@
      "title": "Steelers turning to Will Howard at QB after injury to Mason Rudolph - WSYR",
      "quote": "Steelers turning to Will Howard at QB after injury to Mason Rudolph",
      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZXdKS2ZlVzZHdGhKWmM5MlFoUkFqX1hzS3ZRb0pxRzhSMzM2N21fc3BydDNteTktblBrU0Z6TGtwUFlWd0RoUHVTVHlSSkNrSTktYjhwSVYyeHpFaXV6ZlFaOVZvRXFKdi1GSVppUEQyTmdZVDNGa25NbXh1QmV5V2I5WHBEWE1fM3A4WUJVbm1nY3dLdUh5TVBGTnZGaThuR29PbUt3bHFMdHZ60gGyAUFVX3lxTE9hMkRlM2M5MFpkRVJSeHVkeldsQjMyYVhiWjhnTkVKZ3hzY0d0d29QN0R6QkxyT2dJLTZBSWtNMGZWb09KWE1zUmJYTkthUzAwMlB3NlNxcFd2dlhMODhKbW1oUk1XRVN5cHViRWFTS1A1QWVOd3JDVjZ3Njk0dmVVamwzTERCVVlwb2g3X1JLaDN4X19zbjNSSUhiNEpNYkJSQXlSY1V2MkRvZFNWTVBheGc?oc=5",
+     "player": "Mason Rudolph",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T15:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start",
+     "quote": "after Mason Rudolph's injury",
+     "link": "https://www.cbssports.com/nfl/news/steelers-starting-qb-will-howard-what-to-know-first-nfl-start/",
      "player": "Mason Rudolph",
      "signal": "injured_reserve"
     }
@@ -1983,6 +2679,16 @@
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXJzeWwySGFwbXNXOVlvYWlYMW1KMXFDNzNIUzJ3am9wbDVxRUJLdXFMS1M3UFh1RDhrbGx4LVFsalktMUVKZVpJaVJCVklOWWNFUXVXdVhieE83eTA1NE43WnZjYjhkY0V1ZThqUmNxcWU4NWNPNmtMMURqMzdaT3VpYnZsb3RGVWc5U1JNbHd4TFNIU3lQTw?oc=5",
      "player": "Amon-Ra St. Brown",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-22T22:09+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Sports",
+     "title": "Dan Campbell: Amon-Ra St. Brown received good news on rib injury, especially for playoffs - NBC Sports",
+     "quote": "Amon-Ra St. Brown received good news on rib injury, especially for playoffs",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPck1kYnp3TktyZU5ncEtMclI0dHlhV3NmVEFiQmR1UnNEbldVdmlwSlZlVDI4SDdQbW5uazVLQmdNOU02WURkZ1pwcDBhdG4yOWJlX243c0FfaURfQjQ4aTN3ZFRMeVdfRVkzYmhJZGVUNWZfcFEtUDBQdVNGUTVaaXVWUmtaM0VLb19XOENIbGJPOVV5amlsWjB0OE8wdTNCSUVsWDlnNk1NV1RzdGdEVzZlaldmYzZWVldjV2tEZ0ZKQ0VzMnlQRHcxb1NOWDVnUWpSQm1hWjFFVnV2TUg0SHZ3?oc=5",
+     "player": "Amon-Ra St. Brown",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -2055,6 +2761,56 @@
      "title": "Joe Milton Injured, Latest Rumors on Eagles QB's Timeline to Return Amid Ankle Issue - Bleacher Report",
      "quote": "Joe Milton Injured...Amid Ankle Issue",
      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVZVT2NfZmpzTkhlRURsaXBtMVdTTDlrRDlUWW9NNVUzSG85TU9Xb1JLU1VNTmZiamdpUUlzNXVBTjNjMDA2aVlHSzRydkpXT1dvWkpzNUwwV1loa3hJcU1vZTZBcXdxWmZWSk03dVpGOG9HSGtpMEp0QUxXRTRrYmxTWDZKWC1uQWNvXzd4d0lMcHdCbUlNQ2dUaUZLbldfRkNldmZ2RXdBWlVmZnpsNzdjSE56RzdmeW1tSU1R?oc=5",
+     "player": "Joe Milton",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T15:23+00:00",
+     "source": "google_qb",
+     "outlet": "ESPN",
+     "title": "Eagles to start McKee at QB vs. Texans with Milton injured - ESPN",
+     "quote": "Milton injured",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSG4wS1JaSHJTMjladWlrQ1dldUJhUWJFeHNoRm5XZVJxM295VlhmSUNEZnduQUMzdEhXUmFidXNWLVNvRFFZeGhHNkY3MzZLNVZoakNhYWpkV3FFY3dhRkg3RWFKdDJCVUttS1ktdWpfRFVKZkJ5MVVVaTBzVWFiaXdZUlljd0F3dVN4Y01hb3pCdzJmMkE?oc=5",
+     "player": "Joe Milton III",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T15:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Eagles to start Tanner McKee vs. Texans after Joe Milton III suffers ankle injury",
+     "quote": "Joe Milton III suffered an injury that could end his season",
+     "link": "https://www.cbssports.com/nfl/news/eagles-qb-tanner-mckee-texans-joe-milton-injury/",
+     "player": "Joe Milton III",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T16:23+00:00",
+     "source": "google_qb",
+     "outlet": "UPI.com",
+     "title": "Eagles to start QB Tanner McKee vs. Texans, replacing injured Milton - UPI.com",
+     "quote": "replacing injured Milton",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnhhU1A0dEtjVkJWRlpHeERYYjBDS0hlYTQyN2dPNlNmX24tdFUtYW1UbUpSS2NzVzR6Mmo3ekJmS2FhOUduYTdhSVkwaS10MFkwUHdxRXYtbVNLRkJ2bE1fWmgxMXNvandzRkxCUzljZlNzNU16Z3B2QWRRTHBJQWhtVXZmanRURHRscWd2aDJ6Y1dFa3FhU1Z3?oc=5",
+     "player": "Joe Milton",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T16:23+00:00",
+     "source": "google_injury",
+     "outlet": "Bleacher Report",
+     "title": "Tanner McKee Named Eagles' QB1 vs. Texans for NFL Week 16 Amid Joe Milton's Ankle Injury - Bleacher Report",
+     "quote": "Amid Joe Milton's Ankle Injury",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbVVWTUVOSTFvYkZlS2VlYzRSeW1UVFdmRm5ielk5NlRmeFdRaG5pcFFKa2RDYnJHcXZrQll6WDM2b3RtOGxBNHVBYzZmSVdwWF9lMGphN0RLdjVfckxINWVsMy1JQ2trWGVvSzdrV2hZYUxuT3V3cHliVkM5aHY1bTdpYzhNc1RJWW1qNXFleGhva0xiRFRJa0REZGJrY0NYRWtZbVFFVDgtWExvNjZLdUFmTjBWLV9mdmwwNEFYUDdGWXRY?oc=5",
+     "player": "Joe Milton",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-22T18:23+00:00",
+     "source": "google_injury",
+     "outlet": "PennLive.com",
+     "title": "Eagles make Christmas Eve QB decision after Joe Milton injury - PennLive.com",
+     "quote": "Eagles make Christmas Eve QB decision after Joe Milton injury",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcDJabmVGWXBCWDh0LXoyWkhwLTcySWRubjhkRW9ZcTAxSkFtUVUxXzJBbkU4M0xXdVgza0J1cnFqalJJd1dlRUNlb09oV1FRWWRVWEhXY2U0RW9lS2EzdW05Q2Y2Qk5LVUZySmFTdmQ1T1U0blJHVWd3M1ljVFRqSVdrLUNER3JBdmNmSi1NdFRaSXVOUUdPS2hpa2ZjTEszdThMRi00SzZCaDVKYXFMNFlwbTRna0tSVFE?oc=5",
      "player": "Joe Milton",
      "signal": "injured_reserve"
     }
@@ -2179,6 +2935,56 @@
      "title": "Tanner McKee to start for Eagles in Week 16 with Joe Milton dealing with high ankle sprain",
      "quote": "Tanner McKee to start for Eagles in Week 16",
      "link": "https://sports.yahoo.com/nfl/article/tanner-mckee-to-start-for-eagles-in-week-16-with-joe-milton-dealing-with-high-ankle-sprain-141443399.html",
+     "player": "Tanner McKee",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T15:23+00:00",
+     "source": "google_qb",
+     "outlet": "ESPN",
+     "title": "Eagles to start McKee at QB vs. Texans with Milton injured - ESPN",
+     "quote": "Eagles to start McKee at QB vs. Texans",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSG4wS1JaSHJTMjladWlrQ1dldUJhUWJFeHNoRm5XZVJxM295VlhmSUNEZnduQUMzdEhXUmFidXNWLVNvRFFZeGhHNkY3MzZLNVZoakNhYWpkV3FFY3dhRkg3RWFKdDJCVUttS1ktdWpfRFVKZkJ5MVVVaTBzVWFiaXdZUlljd0F3dVN4Y01hb3pCdzJmMkE?oc=5",
+     "player": "Tanner McKee",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T15:23+00:00",
+     "source": "google_qb",
+     "outlet": "The New York Times",
+     "title": "Eagles\u2019 Tanner McKee to start at QB vs. Texans on Thursday, Nick Sirianni says - The New York Times",
+     "quote": "Eagles' Tanner McKee to start at QB vs. Texans on Thursday",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGp5bTRfS2dOTk9qQ2pwRlRMcVphQ2RuLXpYY2VSanJBMDl2NURPTGhISWhhc1VWV1BqYks3U2xmUHZzWDZaUEU5ZFV2LWhpSTgzdmpkUWp2Q0RDbGZHMlBiV1pBcm1XZnN1SVZWTjRkcE84cW9aampUd3czUWVqdmE0NXpCRlIyTFNaRUZFRFByVmgzWlJqX2RlM29wd01vb2FwdEtLYlpoZXBDZHB6V0Fwa19sTjg?oc=5",
+     "player": "Tanner McKee",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T15:23+00:00",
+     "source": "google_qb",
+     "outlet": "NBC Sports",
+     "title": "Tanner McKee will start at quarterback for the Eagles on Thursday - NBC Sports",
+     "quote": "Tanner McKee will start at quarterback for the Eagles on Thursday",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOW5jVHJwN0F6QnBlOE5mM291aExsSld0b28xcGNDUlhLSTkzYXdYdHdKSXQwczVtR1ZLU2Z6MkNwSEh6UEtCZm0ycWtjVVh4Zm5qdjExLUVxU0hiZ09EMjhybFRIVEpyUFlWS1BwdUNNanlET1hZaE05d1BqcTM0Qkk2c1lSQkFTRm5WamJyU0lsYk5McVBUS1hMSG81T05hOWd0MDZYMjVPUWdwUnFPUlluSFFKc0paaVVfZ3F3ZGVUdElPZnc?oc=5",
+     "player": "Tanner McKee",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T15:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Tanner McKee will start at quarterback for the Eagles on Thursday",
+     "quote": "Tanner McKee will start at quarterback for the Eagles on Thursday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tanner-mckee-will-start-at-quarterback-for-the-eagles-on-thursday",
+     "player": "Tanner McKee",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-22T15:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Tanner McKee will start at quarterback for the Eagles on Thursday",
+     "quote": "Tanner McKee will start at quarterback for the Eagles on Thursday",
+     "link": "https://sports.yahoo.com/nfl/articles/tanner-mckee-start-quarterback-eagles-144609966.html",
      "player": "Tanner McKee",
      "signal": "will_start"
     }
@@ -3002,6 +3808,26 @@
      "title": "New Orleans Saints vs. Tampa Bay Buccaneers Game Day Inactives: WR\u2019s Barion Brown and Bryce Lance ruled out",
      "quote": "ruled out",
      "link": "https://sports.yahoo.com/nfl/articles/orleans-saints-vs-tampa-bay-174249972.html",
+     "player": "Barion Brown",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-23T10:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Tuesday\u2019s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out",
+     "quote": "Tyler Shough and Barion Brown ruled out",
+     "link": "https://sports.yahoo.com/nfl/articles/tuesday-walkthrough-saints-vs-cardinals-092724322.html",
+     "player": "Barion Brown",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-23T10:34+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Tuesday\u2019s Walkthrough Saints vs. Cardinals Injury Report: Tyler Shough and Barion Brown ruled out - Yahoo Sports",
+     "quote": "ruled out",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOUdNMEdXNzFEdkpUaG9vVnpBY1FtVEp3SnpqV0ZXNF8wVWNXQ0FjbFBXNHRoTzNSNU9QcDRndE9wTXdQS2hoa0lhb1duOXotd0FUNVBVdnhpdElid2xneXh1Tl9pdVVDNkV0VTZSWUlLeDdSWElXcmFCM29BS3AzdDM3Ml9KZW1CZVFJRXJkVlNENE1LaS1r?oc=5",
      "player": "Barion Brown",
      "signal": "out"
     }
