@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-25T00:30+00:00",
+ "generated_at": "2026-12-25T15:10+00:00",
  "rules_version": 1,
- "items": 757,
+ "items": 759,
  "categories": {
   "coach_fired_or_hired": {
    "items": 4,
@@ -24,7 +24,7 @@
    "candidate": false
   },
   "illness_outbreak": {
-   "items": 51,
+   "items": 52,
    "graded": 46,
    "cover_rate_vs_close": 0.478,
    "cover_p": 0.616,
@@ -65,36 +65,36 @@
   },
   "other": {
    "items": 267,
-   "graded": 238,
+   "graded": 240,
    "cover_rate_vs_close": 0.517,
-   "cover_p": 0.302,
-   "with_line_move": 236,
-   "avg_line_move_toward": 0.3,
-   "move_p": 0.0018,
+   "cover_p": 0.3028,
+   "with_line_move": 238,
+   "avg_line_move_toward": 0.29,
+   "move_p": 0.0023,
    "candidate": false
   },
   "play_caller_change": {
    "items": 41,
-   "graded": 37,
-   "cover_rate_vs_close": 0.622,
-   "cover_p": 0.0695,
-   "with_line_move": 38,
-   "avg_line_move_toward": 0.92,
-   "move_p": 0.0147,
+   "graded": 38,
+   "cover_rate_vs_close": 0.605,
+   "cover_p": 0.0972,
+   "with_line_move": 39,
+   "avg_line_move_toward": 0.88,
+   "move_p": 0.0162,
    "candidate": false
   },
   "resting_starters": {
    "items": 3,
-   "graded": 2,
-   "cover_rate_vs_close": 1.0,
-   "cover_p": 0.0786,
-   "with_line_move": 2,
-   "avg_line_move_toward": 0.5,
-   "move_p": 1.0,
+   "graded": 3,
+   "cover_rate_vs_close": 0.667,
+   "cover_p": 0.2819,
+   "with_line_move": 3,
+   "avg_line_move_toward": 0.17,
+   "move_p": 0.3085,
    "candidate": false
   },
   "scheme_or_role_change": {
-   "items": 34,
+   "items": 35,
    "graded": 34,
    "cover_rate_vs_close": 0.5,
    "cover_p": 0.5,
@@ -125,24 +125,6 @@
   }
  },
  "recent": [
-  {
-   "game_id": "2026_16_CAR_PIT",
-   "team": "PIT",
-   "category": "other",
-   "direction": "hurts",
-   "seen": "2026-12-21T20:30+00:00",
-   "summary": "Mason Rudolph will be sidelined for multiple weeks due to hamstring injury.",
-   "implied_side": "away"
-  },
-  {
-   "game_id": "2026_16_LA_SEA",
-   "team": "LA",
-   "category": "other",
-   "direction": "helps",
-   "seen": "2026-12-21T17:42+00:00",
-   "summary": "Rams opened practice window for Davante Adams with an anticipated return date amid playoff push.",
-   "implied_side": "away"
-  },
   {
    "game_id": "2026_16_ARI_NO",
    "team": "ARI",
@@ -330,7 +312,9 @@
    "direction": "hurts",
    "seen": "2026-12-23T21:17+00:00",
    "summary": "Backup QB Tanner McKee will start following starter Joe Milton's season-ending high ankle sprain.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": -0.5,
+   "result_vs_close": "loss"
   },
   {
    "game_id": "2026_16_CLE_BAL",
@@ -366,7 +350,9 @@
    "direction": "hurts",
    "seen": "2026-12-23T22:47+00:00",
    "summary": "Houston rules out 3 starters for Thursday night game vs. Philadelphia.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.5,
+   "result_vs_close": "win"
   },
   {
    "game_id": "2026_16_HOU_PHI",
@@ -375,7 +361,9 @@
    "direction": "hurts",
    "seen": "2026-12-23T21:14+00:00",
    "summary": "Eagles shut down Saquon Barkley for the rest of the 2026 season.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": -0.5,
+   "result_vs_close": "loss"
   },
   {
    "game_id": "2026_16_NE_NYJ",
@@ -394,6 +382,24 @@
    "seen": "2026-12-24T11:07+00:00",
    "summary": "Tyson Campbell injury could force Browns to make significant defensive changes.",
    "implied_side": "home"
+  },
+  {
+   "game_id": "2026_17_PHI_SF",
+   "team": "PHI",
+   "category": "scheme_or_role_change",
+   "direction": "hurts",
+   "seen": "2026-12-25T02:56+00:00",
+   "summary": "Eagles are no longer running the Tush Push short-yardage play.",
+   "implied_side": "home"
+  },
+  {
+   "game_id": "2026_16_CIN_IND",
+   "team": "IND",
+   "category": "illness_outbreak",
+   "direction": "hurts",
+   "seen": "2026-12-24T04:56+00:00",
+   "summary": "Braden Smith ruled out for Dec. 26 game due to illness.",
+   "implied_side": "away"
   }
  ]
 }
