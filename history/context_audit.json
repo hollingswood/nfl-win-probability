@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T17:07+00:00",
+ "generated_at": "2026-12-27T19:45+00:00",
  "rules_version": 1,
- "items": 774,
+ "items": 776,
  "categories": {
   "coach_fired_or_hired": {
    "items": 4,
@@ -28,7 +28,7 @@
    "graded": 49,
    "cover_rate_vs_close": 0.51,
    "cover_p": 0.4432,
-   "with_line_move": 49,
+   "with_line_move": 51,
    "avg_line_move_toward": 0.14,
    "move_p": 0.1011,
    "candidate": false
@@ -38,9 +38,9 @@
    "graded": 50,
    "cover_rate_vs_close": 0.5,
    "cover_p": 0.5,
-   "with_line_move": 48,
-   "avg_line_move_toward": 0.34,
-   "move_p": 0.0566,
+   "with_line_move": 49,
+   "avg_line_move_toward": 0.44,
+   "move_p": 0.0291,
    "candidate": false
   },
   "motivation_or_locker_room": {
@@ -48,29 +48,29 @@
    "graded": 46,
    "cover_rate_vs_close": 0.522,
    "cover_p": 0.384,
-   "with_line_move": 44,
-   "avg_line_move_toward": 0.13,
-   "move_p": 0.1808,
+   "with_line_move": 49,
+   "avg_line_move_toward": 0.25,
+   "move_p": 0.0483,
    "candidate": false
   },
   "offensive_line_shuffle": {
-   "items": 178,
+   "items": 179,
    "graded": 160,
    "cover_rate_vs_close": 0.512,
    "cover_p": 0.3759,
-   "with_line_move": 161,
+   "with_line_move": 167,
    "avg_line_move_toward": 0.18,
-   "move_p": 0.1125,
+   "move_p": 0.0974,
    "candidate": false
   },
   "other": {
-   "items": 273,
+   "items": 274,
    "graded": 248,
    "cover_rate_vs_close": 0.52,
    "cover_p": 0.2627,
-   "with_line_move": 246,
-   "avg_line_move_toward": 0.29,
-   "move_p": 0.0022,
+   "with_line_move": 255,
+   "avg_line_move_toward": 0.28,
+   "move_p": 0.0019,
    "candidate": false
   },
   "play_caller_change": {
@@ -78,9 +78,9 @@
    "graded": 38,
    "cover_rate_vs_close": 0.605,
    "cover_p": 0.0972,
-   "with_line_move": 39,
-   "avg_line_move_toward": 0.88,
-   "move_p": 0.0162,
+   "with_line_move": 41,
+   "avg_line_move_toward": 0.84,
+   "move_p": 0.0164,
    "candidate": false
   },
   "resting_starters": {
@@ -88,9 +88,9 @@
    "graded": 3,
    "cover_rate_vs_close": 0.667,
    "cover_p": 0.2819,
-   "with_line_move": 3,
-   "avg_line_move_toward": 0.17,
-   "move_p": 0.3085,
+   "with_line_move": 4,
+   "avg_line_move_toward": 0.12,
+   "move_p": 0.3008,
    "candidate": false
   },
   "scheme_or_role_change": {
@@ -108,9 +108,9 @@
    "graded": 30,
    "cover_rate_vs_close": 0.567,
    "cover_p": 0.2326,
-   "with_line_move": 30,
-   "avg_line_move_toward": -0.03,
-   "move_p": 0.5533,
+   "with_line_move": 31,
+   "avg_line_move_toward": 0.0,
+   "move_p": 0.5,
    "candidate": false
   },
   "travel_or_weather_disruption": {
@@ -118,7 +118,7 @@
    "graded": 42,
    "cover_rate_vs_close": 0.381,
    "cover_p": 0.9386,
-   "with_line_move": 44,
+   "with_line_move": 45,
    "avg_line_move_toward": 0.03,
    "move_p": 0.4223,
    "candidate": false
@@ -126,31 +126,14 @@
  },
  "recent": [
   {
-   "game_id": "2026_16_NE_NYJ",
-   "team": "NE",
-   "category": "offensive_line_shuffle",
-   "direction": "hurts",
-   "seen": "2026-12-23T17:36+00:00",
-   "summary": "Reggie Gilliam out, requiring fills for fullback role and three special teams units.",
-   "implied_side": "home"
-  },
-  {
-   "game_id": "2026_16_NE_NYJ",
-   "team": "NE",
-   "category": "motivation_or_locker_room",
-   "direction": "helps",
-   "seen": "2026-12-22T21:10+00:00",
-   "summary": "Patriots locker room is fired up after a win under Mike Vrabel.",
-   "implied_side": "away"
-  },
-  {
    "game_id": "2026_16_LAC_MIA",
    "team": "MIA",
    "category": "offensive_line_shuffle",
    "direction": "hurts",
    "seen": "2026-12-23T17:14+00:00",
    "summary": "Dolphins' offensive line took another hit ahead of Week 16 matchup.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_TEN_LV",
@@ -188,7 +171,8 @@
    "direction": "hurts",
    "seen": "2026-12-23T22:25+00:00",
    "summary": "Browns have large number of rostered players on Week 16 injury report, including 8 in concussion protocol.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_CLE_BAL",
@@ -197,7 +181,8 @@
    "direction": "hurts",
    "seen": "2026-12-23T22:25+00:00",
    "summary": "Ravens have large number of rostered players on Week 16 injury report, including 8 in concussion protocol.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_TB_ATL",
@@ -206,7 +191,8 @@
    "direction": "hurts",
    "seen": "2026-12-23T05:46+00:00",
    "summary": "Andy Dalton benched despite recent good performance.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_HOU_PHI",
@@ -237,7 +223,8 @@
    "direction": "hurts",
    "seen": "2026-12-23T20:53+00:00",
    "summary": "New York Jets have been eliminated from playoff contention.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_CLE_BAL",
@@ -246,7 +233,8 @@
    "direction": "hurts",
    "seen": "2026-12-24T11:07+00:00",
    "summary": "Tyson Campbell injury could force Browns to make significant defensive changes.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_17_PHI_SF",
@@ -304,7 +292,8 @@
    "direction": "hurts",
    "seen": "2026-12-25T19:42+00:00",
    "summary": "Jeremiyah Love will play but be on a snap count against the Saints.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 1.0
   },
   {
    "game_id": "2026_16_CAR_PIT",
@@ -313,7 +302,8 @@
    "direction": "hurts",
    "seen": "2026-12-25T21:50+00:00",
    "summary": "Steelers' top guard Mason McCormick remains on injured reserve.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_SF_KC",
@@ -349,7 +339,8 @@
    "direction": "hurts",
    "seen": "2026-12-26T13:25+00:00",
    "summary": "Bucky Irving remains away from the team amid uncertainty regarding his status.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_NE_NYJ",
@@ -358,7 +349,8 @@
    "direction": "hurts",
    "seen": "2026-12-26T21:42+00:00",
    "summary": "Patriots place fullback Reggie Gilliam on injured reserve after he was ruled out with a wrist injury.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_WAS_MIN",
@@ -378,7 +370,8 @@
    "direction": "helps",
    "seen": "2026-12-27T02:30+00:00",
    "summary": "Jets will likely face Bills backups in season finale due to Bills' victory over Broncos easing their remaining schedule.",
-   "implied_side": "home"
+   "implied_side": "home",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_16_CAR_PIT",
@@ -387,7 +380,8 @@
    "direction": "helps",
    "seen": "2026-12-27T03:57+00:00",
    "summary": "Panthers have no plans to rest starters this week.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.0
   },
   {
    "game_id": "2026_17_DEN_NE",
@@ -406,6 +400,24 @@
    "seen": "2026-12-27T15:12+00:00",
    "summary": "Vikings are out of NFC North title race and must travel on the road for their next game after poor home performance.",
    "implied_side": "home"
+  },
+  {
+   "game_id": "2026_17_IND_CLE",
+   "team": "IND",
+   "category": "other",
+   "direction": "hurts",
+   "seen": "2026-12-27T17:00+00:00",
+   "summary": "Colts facing mounting injury concerns that could significantly impact the team.",
+   "implied_side": "home"
+  },
+  {
+   "game_id": "2026_17_LV_ARI",
+   "team": "ARI",
+   "category": "offensive_line_shuffle",
+   "direction": "hurts",
+   "seen": "2026-12-27T18:14+00:00",
+   "summary": "Third-string center Hayden Conner enters the game after starter Jon Gaines sustains a serious injury requiring a cart.",
+   "implied_side": "away"
   }
  ]
 }
