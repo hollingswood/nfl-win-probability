@@ -21,7 +21,7 @@ AZ = timezone(timedelta(hours=-7))  # America/Phoenix, no DST
 TRACK_NAMES = {
     "bets": "Moneyline v1", "spread_bets": "Spread v1", "ml_v2_bets": "Moneyline v2", "ml_v3_bets": "Moneyline v3",
     "ml_v4_bets": "Moneyline v4", "night_west_bets": "Night west", "totals_wind_bets": "Wind under",
-    "totals_early_under_bets": "Early under", "props_receptions_bets": "Receptions prop", "props_unders_bets": "Tuesday under", "props_news_bets": "Props + news",
+    "totals_early_under_bets": "Early-week under", "props_receptions_bets": "Receptions prop", "props_unders_bets": "Tuesday under", "props_news_bets": "Props + news",
     "aplus_ml_bets": "A+ moneyline", "aplus_spread_bets": "A+ spread", "aplus_totals_bets": "A+ total",
     "exchange_value_bets": "Exchange value", "preseason_prior_bets": "Preseason prior", "tuesday_move_bets": "Tuesday move", "cfb_ml_bets": "College ML", "cfb_shop_bets": "College shop vs sharp", "cfb_shop_v3_bets": "College shop, stricter overs (test)", "cfb_aplus_bets": "College A+", "qb_news_bets": "QB news (speed)", "cfb_body_clock_bets": "College body clock (unvalidated)", "cfb_picker_follow_bets": "Following Brandon Marcello", "q1_over_bets": "1Q over (line shop)", "cfb_cfp_bets": "College Football Playoff (paper)", "q1_under_model_bets": "1Q under (model, shadow)",
 }
@@ -30,7 +30,7 @@ SILENT_TRACKS = {"q1_over_bets", "q1_under_model_bets", "cfb_cfp_bets"}   # pape
 # Email (2026-11-30, Tyler): these tracks' new picks also go out by email, one email per run. Needs GitHub secrets
 # GMAIL_USER + GMAIL_APP_PASSWORD (a Gmail app password, sent through smtp.gmail.com) and EMAIL_TO (comma-separated).
 # The address lives only in secrets: the repo is public.
-EMAIL_TRACKS = {"bets", "spread_bets", "totals_wind_bets"}
+EMAIL_TRACKS = {"bets", "spread_bets", "totals_wind_bets", "totals_early_under_bets"}   # + early-week unders (Tyler, 2026-12-27)
 PRIORITY_TRACKS = {"qb_news_bets", "cfb_shop_bets", "cfb_aplus_bets", "preseason_prior_bets", "tuesday_move_bets", "aplus_ml_bets", "aplus_spread_bets", "aplus_totals_bets", "ml_v4_bets", "props_receptions_bets"}
 
 
