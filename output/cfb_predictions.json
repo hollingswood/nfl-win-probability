@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T15:28+00:00",
+ "generated_at": "2026-12-28T16:26+00:00",
  "season": 2026,
- "odds_checked_at": "2026-12-28T15:27+00:00",
+ "odds_checked_at": "2026-12-28T16:25+00:00",
  "model": {
   "n_games_fit": 5278,
   "note": "Model spreads are display only (no model rule passed its holdout). College bets come only from price rules: shop-vs-sharp (spreads, totals, moneylines vs Pinnacle) and the moneyline price track."
@@ -27,46 +27,46 @@
    "model_total": 52.1,
    "model_home_prob": 0.555,
    "odds": {
-    "spread": 3.5,
+    "spread": 5.0,
     "total": 43.5,
-    "home_prob": 0.3724,
-    "n_books": 20,
+    "home_prob": 0.3358,
+    "n_books": 18,
     "pinnacle": {
-     "spread": 3.5,
-     "home_prob": 0.3764,
-     "total": 44.0
+     "spread": 5.5,
+     "home_prob": 0.3358,
+     "total": 43.5
     },
     "best_ml": {
      "home": {
-      "price": 160,
+      "price": 180,
       "book": "theScore Bet"
      },
      "away": {
-      "price": -184,
+      "price": -205,
       "book": "FanDuel"
      }
     },
     "best_spread": {
      "home": {
-      "point": 3.5,
-      "price": -105,
-      "book": "theScore Bet"
-     },
-     "away": {
-      "point": -3.5,
+      "point": 5.5,
       "price": -110,
       "book": "DraftKings"
+     },
+     "away": {
+      "point": -4.5,
+      "price": -110,
+      "book": "FanDuel"
      }
     },
     "best_total": {
      "Over": {
       "point": 43.5,
       "price": -110,
-      "book": "theScore Bet"
+      "book": "FanDuel"
      },
      "Under": {
       "point": 43.5,
-      "price": -106,
+      "price": -110,
       "book": "FanDuel"
      }
     },
@@ -74,45 +74,45 @@
     "mine": {
      "spread": {
       "home": {
-       "point": 3.5,
-       "price": -105,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0283,
-       "grade": "C",
-       "p_win": 0.4977,
-       "p_push": 0.0
-      },
-      "away": {
-       "point": -3.5,
+       "point": 5.5,
        "price": -110,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0411,
+       "edge": -0.0368,
        "grade": "C",
-       "p_win": 0.5023,
+       "p_win": 0.5045,
+       "p_push": 0.0
+      },
+      "away": {
+       "point": -4.5,
+       "price": -110,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0165,
+       "grade": "C",
+       "p_win": 0.5152,
        "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": 160,
+       "price": 180,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0214,
+       "edge": -0.0598,
        "grade": "C",
-       "p_win": 0.3764,
+       "p_win": 0.3358,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": -184,
+       "price": -205,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0374,
+       "edge": -0.0118,
        "grade": "C",
-       "p_win": 0.6236,
+       "p_win": 0.6642,
        "p_push": 0.0
       }
      },
@@ -120,37 +120,58 @@
       "over": {
        "point": 43.5,
        "price": -110,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0259,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0455,
        "grade": "C",
-       "p_win": 0.5102,
+       "p_win": 0.5,
        "p_push": 0.0
       },
       "under": {
        "point": 43.5,
-       "price": -106,
+       "price": -110,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0482,
+       "edge": -0.0455,
        "grade": "C",
-       "p_win": 0.4898,
+       "p_win": 0.5,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": -4.47,
-     "pin_spread": 3.5,
-     "mu_t": 43.35,
-     "pin_total": 44.0,
-     "q_ml": 0.38
+     "mu_m": -5.92,
+     "pin_spread": 5.5,
+     "mu_t": 42.94,
+     "pin_total": 43.5,
+     "q_ml": 0.34
     }
    },
-   "gap": 5.7,
+   "gap": 7.2,
    "total_gap": 8.6,
    "news": {
     "home": [
+     {
+      "seen_at": "2026-12-28T16:25+00:00",
+      "published": "2026-12-28T15:46+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/betting/articles/military-bowl-weather-report-forecasts-154657019.html",
+      "title": "Military Bowl weather report forecasts potential Army-Virginia Tech nightmare",
+      "team": "Virginia Tech",
+      "category": "weather_or_logistics",
+      "summary": "Military Bowl between Army and Virginia Tech expected to feature windy and damp weather.",
+      "player": null,
+      "direction": "unclear",
+      "game_week_relevant": true,
+      "certainty": 0.85,
+      "quote": "Military Bowl between Army and Virginia Tech is expected to feature windy and damp weather throughout the afternoon",
+      "line_move": null,
+      "verify": {
+       "roster": "no_player",
+       "team_verified": "Virginia Tech"
+      },
+      "kind": "cx"
+     },
      {
       "seen_at": "2026-12-28T15:27+00:00",
       "published": "2026-12-28T14:40+00:00",
@@ -165,27 +186,6 @@
       "game_week_relevant": true,
       "certainty": 0.75,
       "quote": "Virginia Tech's five absences",
-      "line_move": null,
-      "verify": {
-       "roster": "no_player",
-       "team_verified": "Virginia Tech"
-      },
-      "kind": "cx"
-     },
-     {
-      "seen_at": "2026-12-28T14:25+00:00",
-      "published": "2026-12-28T13:34+00:00",
-      "source": "yahoo_cfb",
-      "link": "https://sports.yahoo.com/college-football/articles/disastrous-military-bowl-weather-cancels-133436294.html",
-      "title": "Disastrous Military Bowl weather cancels parade before Army-Virginia Tech game",
-      "team": "Virginia Tech",
-      "category": "weather_or_logistics",
-      "summary": "Military Bowl facing major weather concerns with parade canceled before Army-Virginia Tech game.",
-      "player": null,
-      "direction": "unclear",
-      "game_week_relevant": true,
-      "certainty": 0.9,
-      "quote": "2026 Military Bowl is facing major weather concerns",
       "line_move": null,
       "verify": {
        "roster": "no_player",
@@ -283,19 +283,19 @@
     ],
     "away": [
      {
-      "seen_at": "2026-12-28T14:25+00:00",
-      "published": "2026-12-28T13:34+00:00",
+      "seen_at": "2026-12-28T16:25+00:00",
+      "published": "2026-12-28T15:46+00:00",
       "source": "yahoo_cfb",
-      "link": "https://sports.yahoo.com/college-football/articles/disastrous-military-bowl-weather-cancels-133436294.html",
-      "title": "Disastrous Military Bowl weather cancels parade before Army-Virginia Tech game",
+      "link": "https://sports.yahoo.com/betting/articles/military-bowl-weather-report-forecasts-154657019.html",
+      "title": "Military Bowl weather report forecasts potential Army-Virginia Tech nightmare",
       "team": "Army",
       "category": "weather_or_logistics",
-      "summary": "Military Bowl facing major weather concerns with parade canceled before Army-Virginia Tech game.",
+      "summary": "Military Bowl between Army and Virginia Tech expected to feature windy and damp weather.",
       "player": null,
       "direction": "unclear",
       "game_week_relevant": true,
-      "certainty": 0.9,
-      "quote": "2026 Military Bowl is facing major weather concerns",
+      "certainty": 0.85,
+      "quote": "Military Bowl between Army and Virginia Tech is expected to feature windy and damp weather throughout the afternoon",
       "line_move": null,
       "verify": {
        "roster": "no_player",
@@ -349,11 +349,11 @@
    "odds": {
     "spread": -10.0,
     "total": 50.5,
-    "home_prob": 0.7682,
-    "n_books": 20,
+    "home_prob": 0.7698,
+    "n_books": 18,
     "pinnacle": {
      "spread": -10.0,
-     "home_prob": 0.7634,
+     "home_prob": 0.763,
      "total": 51.0
     },
     "best_ml": {
@@ -362,7 +362,7 @@
       "book": "DraftKings"
      },
      "away": {
-      "price": 300,
+      "price": 310,
       "book": "FanDuel"
      }
     },
@@ -398,9 +398,9 @@
        "price": -104,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0392,
+       "edge": -0.0394,
        "grade": "C",
-       "p_win": 0.4898,
+       "p_win": 0.4897,
        "p_push": 0.0
       },
       "away": {
@@ -408,9 +408,9 @@
        "price": -105,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.036,
+       "edge": -0.0358,
        "grade": "C",
-       "p_win": 0.4765,
+       "p_win": 0.4766,
        "p_push": 0.0336
       }
      },
@@ -420,19 +420,19 @@
        "price": -375,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.033,
+       "edge": -0.0335,
        "grade": "C",
-       "p_win": 0.7634,
+       "p_win": 0.763,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": 300,
+       "price": 310,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0537,
+       "edge": -0.0285,
        "grade": "C",
-       "p_win": 0.2366,
+       "p_win": 0.237,
        "p_push": 0.0
       }
      },
@@ -442,9 +442,9 @@
        "price": -110,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0321,
+       "edge": -0.0381,
        "grade": "C",
-       "p_win": 0.507,
+       "p_win": 0.5039,
        "p_push": 0.0
       },
       "under": {
@@ -452,9 +452,9 @@
        "price": -108,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0505,
+       "edge": -0.0445,
        "grade": "C",
-       "p_win": 0.493,
+       "p_win": 0.4961,
        "p_push": 0.0
       }
      }
@@ -462,7 +462,7 @@
     "sharp": {
      "mu_m": 11.52,
      "pin_spread": -10.0,
-     "mu_t": 50.86,
+     "mu_t": 50.72,
      "pin_total": 51.0,
      "q_ml": 0.76
     }
@@ -577,13 +577,13 @@
    "model_total": 46.2,
    "model_home_prob": 0.9,
    "odds": {
-    "spread": -14.5,
+    "spread": -14.0,
     "total": 47.0,
-    "home_prob": 0.8409,
-    "n_books": 20,
+    "home_prob": 0.8417,
+    "n_books": 18,
     "pinnacle": {
      "spread": -14.5,
-     "home_prob": 0.8392,
+     "home_prob": 0.8406,
      "total": 47.0
     },
     "best_ml": {
@@ -603,8 +603,8 @@
       "book": "theScore Bet"
      },
      "away": {
-      "point": 14.5,
-      "price": -112,
+      "point": 14.0,
+      "price": -110,
       "book": "DraftKings"
      }
     },
@@ -628,20 +628,20 @@
        "price": -115,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0257,
+       "edge": -0.0174,
        "grade": "C",
-       "p_win": 0.5211,
+       "p_win": 0.5256,
        "p_push": 0.0
       },
       "away": {
-       "point": 14.5,
-       "price": -112,
+       "point": 14.0,
+       "price": -110,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0221,
+       "edge": -0.0565,
        "grade": "C",
-       "p_win": 0.5166,
-       "p_push": 0.0
+       "p_win": 0.4744,
+       "p_push": 0.0377
       }
      },
      "ml": {
@@ -650,9 +650,9 @@
        "price": -600,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.021,
+       "edge": -0.0193,
        "grade": "C",
-       "p_win": 0.8392,
+       "p_win": 0.8406,
        "p_push": 0.0
       },
       "away": {
@@ -660,9 +660,9 @@
        "price": 455,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.1074,
+       "edge": -0.1153,
        "grade": "C",
-       "p_win": 0.1608,
+       "p_win": 0.1594,
        "p_push": 0.0
       }
      },
@@ -672,9 +672,9 @@
        "price": -118,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0712,
+       "edge": -0.0691,
        "grade": "C",
-       "p_win": 0.5028,
+       "p_win": 0.5039,
        "p_push": 0.0
       },
       "under": {
@@ -682,22 +682,22 @@
        "price": -110,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0074,
+       "edge": -0.0096,
        "grade": "C",
-       "p_win": 0.5199,
+       "p_win": 0.5188,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": 14.34,
+     "mu_m": 14.51,
      "pin_spread": -14.5,
-     "mu_t": 46.56,
+     "mu_t": 46.6,
      "pin_total": 47.0,
      "q_ml": 0.84
     }
    },
-   "gap": 6.0,
+   "gap": 6.5,
    "total_gap": -0.8,
    "news": {
     "home": [
@@ -812,21 +812,21 @@
    "odds": {
     "spread": -2.5,
     "total": 51.0,
-    "home_prob": 0.5644,
-    "n_books": 20,
+    "home_prob": 0.5547,
+    "n_books": 18,
     "pinnacle": {
      "spread": -2.0,
-     "home_prob": 0.5548,
+     "home_prob": 0.5539,
      "total": 51.0
     },
     "best_ml": {
      "home": {
-      "price": -140,
-      "book": "theScore Bet"
+      "price": -135,
+      "book": "DraftKings"
      },
      "away": {
-      "price": 120,
-      "book": "DraftKings"
+      "price": 118,
+      "book": "FanDuel"
      }
     },
     "best_spread": {
@@ -861,9 +861,9 @@
        "price": -115,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0557,
+       "edge": -0.0576,
        "grade": "C",
-       "p_win": 0.5051,
+       "p_win": 0.5041,
        "p_push": 0.0
       },
       "away": {
@@ -871,31 +871,31 @@
        "price": -105,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0338,
+       "edge": -0.0318,
        "grade": "C",
-       "p_win": 0.4949,
+       "p_win": 0.4959,
        "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": -140,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0488,
+       "price": -135,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.0358,
        "grade": "C",
-       "p_win": 0.5548,
+       "p_win": 0.5539,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": 120,
-       "book": "DraftKings",
-       "book_key": "draftkings",
-       "edge": -0.0207,
+       "price": 118,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0276,
        "grade": "C",
-       "p_win": 0.4452,
+       "p_win": 0.4461,
        "p_push": 0.0
       }
      },
@@ -923,7 +923,7 @@
      }
     },
     "sharp": {
-     "mu_m": 1.92,
+     "mu_m": 1.88,
      "pin_spread": -2.0,
      "mu_t": 50.95,
      "pin_total": 51.0,
@@ -1188,11 +1188,11 @@
    "odds": {
     "spread": -3.5,
     "total": 60.5,
-    "home_prob": 0.6214,
-    "n_books": 20,
+    "home_prob": 0.6208,
+    "n_books": 18,
     "pinnacle": {
      "spread": -3.5,
-     "home_prob": 0.6217,
+     "home_prob": 0.6175,
      "total": 60.0
     },
     "best_ml": {
@@ -1237,9 +1237,9 @@
        "price": -108,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.037,
+       "edge": -0.0499,
        "grade": "C",
-       "p_win": 0.5,
+       "p_win": 0.4933,
        "p_push": 0.0
       },
       "away": {
@@ -1247,9 +1247,9 @@
        "price": -106,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0283,
+       "edge": -0.0153,
        "grade": "C",
-       "p_win": 0.5,
+       "p_win": 0.5067,
        "p_push": 0.0
       }
      },
@@ -1259,9 +1259,9 @@
        "price": -175,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.023,
+       "edge": -0.0296,
        "grade": "C",
-       "p_win": 0.6217,
+       "p_win": 0.6175,
        "p_push": 0.0
       },
       "away": {
@@ -1269,9 +1269,9 @@
        "price": 155,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0354,
+       "edge": -0.0247,
        "grade": "C",
-       "p_win": 0.3783,
+       "p_win": 0.3825,
        "p_push": 0.0
       }
      },
@@ -1299,7 +1299,7 @@
      }
     },
     "sharp": {
-     "mu_m": 4.38,
+     "mu_m": 4.1,
      "pin_spread": -3.5,
      "mu_t": 61.06,
      "pin_total": 60.0,
@@ -1518,34 +1518,34 @@
    "model_total": 53.2,
    "model_home_prob": 0.399,
    "odds": {
-    "spread": -8.5,
-    "total": 49.75,
-    "home_prob": 0.7415,
-    "n_books": 20,
+    "spread": -9.5,
+    "total": 49.5,
+    "home_prob": 0.7512,
+    "n_books": 18,
     "pinnacle": {
      "spread": -8.5,
-     "home_prob": 0.7442,
+     "home_prob": 0.752,
      "total": 50.0
     },
     "best_ml": {
      "home": {
-      "price": -300,
+      "price": -340,
       "book": "theScore Bet"
      },
      "away": {
-      "price": 260,
-      "book": "DraftKings"
+      "price": 270,
+      "book": "FanDuel"
      }
     },
     "best_spread": {
      "home": {
-      "point": -7.5,
-      "price": -112,
+      "point": -9.5,
+      "price": -110,
       "book": "FanDuel"
      },
      "away": {
-      "point": 8.5,
-      "price": -110,
+      "point": 9.5,
+      "price": -105,
       "book": "DraftKings"
      }
     },
@@ -1557,53 +1557,53 @@
      },
      "Under": {
       "point": 50.5,
-      "price": -115,
-      "book": "DraftKings"
+      "price": -110,
+      "book": "theScore Bet"
      }
     },
     "event_id": "bf2ce709283431569460ec0071bc947b",
     "mine": {
      "spread": {
       "home": {
-       "point": -7.5,
-       "price": -112,
+       "point": -9.5,
+       "price": -110,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.013,
+       "edge": -0.0278,
        "grade": "C",
-       "p_win": 0.5214,
+       "p_win": 0.5092,
        "p_push": 0.0
       },
       "away": {
-       "point": 8.5,
-       "price": -110,
+       "point": 9.5,
+       "price": -105,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0497,
+       "edge": -0.0418,
        "grade": "C",
-       "p_win": 0.4978,
+       "p_win": 0.4908,
        "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": -300,
+       "price": -340,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0077,
+       "edge": -0.0269,
        "grade": "C",
-       "p_win": 0.7442,
+       "p_win": 0.752,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": 260,
-       "book": "DraftKings",
-       "book_key": "draftkings",
-       "edge": -0.0792,
+       "price": 270,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0822,
        "grade": "C",
-       "p_win": 0.2558,
+       "p_win": 0.248,
        "p_push": 0.0
       }
      },
@@ -1619,27 +1619,27 @@
        "p_push": 0.0
       },
       "under": {
-       "point": 49.5,
-       "price": -105,
+       "point": 50.5,
+       "price": -110,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0322,
+       "edge": -0.0208,
        "grade": "C",
-       "p_win": 0.4957,
+       "p_win": 0.5129,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": 10.34,
+     "mu_m": 10.96,
      "pin_spread": -8.5,
      "mu_t": 50.03,
      "pin_total": 50.0,
-     "q_ml": 0.74
+     "q_ml": 0.75
     }
    },
-   "gap": -12.6,
-   "total_gap": 3.5,
+   "gap": -13.6,
+   "total_gap": 3.7,
    "news": {
     "home": [
      {
@@ -1772,40 +1772,40 @@
    "model_home_prob": 0.577,
    "odds": {
     "spread": -4.0,
-    "total": 45.0,
-    "home_prob": 0.6315,
-    "n_books": 20,
+    "total": 44.5,
+    "home_prob": 0.6363,
+    "n_books": 18,
     "pinnacle": {
      "spread": -3.5,
-     "home_prob": 0.6335,
+     "home_prob": 0.6367,
      "total": 45.0
     },
     "best_ml": {
      "home": {
-      "price": -182,
-      "book": "FanDuel"
+      "price": -192,
+      "book": "DraftKings"
      },
      "away": {
-      "price": 160,
+      "price": 165,
       "book": "theScore Bet"
      }
     },
     "best_spread": {
      "home": {
-      "point": -3.5,
-      "price": -114,
+      "point": -4.5,
+      "price": -110,
       "book": "FanDuel"
      },
      "away": {
       "point": 4.5,
-      "price": -115,
-      "book": "theScore Bet"
+      "price": -110,
+      "book": "FanDuel"
      }
     },
     "best_total": {
      "Over": {
       "point": 44.5,
-      "price": -120,
+      "price": -118,
       "book": "DraftKings"
      },
      "Under": {
@@ -1818,57 +1818,57 @@
     "mine": {
      "spread": {
       "home": {
-       "point": -3.5,
-       "price": -114,
+       "point": -4.5,
+       "price": -110,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0363,
+       "edge": -0.0542,
        "grade": "C",
-       "p_win": 0.5134,
+       "p_win": 0.4954,
        "p_push": 0.0
       },
       "away": {
-       "point": 4.0,
-       "price": -108,
-       "book": "DraftKings",
-       "book_key": "draftkings",
-       "edge": -0.0403,
+       "point": 4.5,
+       "price": -110,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0367,
        "grade": "C",
-       "p_win": 0.4866,
-       "p_push": 0.0224
+       "p_win": 0.5046,
+       "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": -182,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.0185,
+       "price": -192,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.0316,
        "grade": "C",
-       "p_win": 0.6335,
+       "p_win": 0.6367,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": 160,
+       "price": 165,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.047,
+       "edge": -0.0374,
        "grade": "C",
-       "p_win": 0.3665,
+       "p_win": 0.3633,
        "p_push": 0.0
       }
      },
      "total": {
       "over": {
        "point": 44.5,
-       "price": -120,
+       "price": -118,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0569,
+       "edge": -0.0786,
        "grade": "C",
-       "p_win": 0.5144,
+       "p_win": 0.4987,
        "p_push": 0.0
       },
       "under": {
@@ -1876,23 +1876,23 @@
        "price": -115,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0224,
-       "grade": "C",
-       "p_win": 0.5229,
+       "edge": 0.0072,
+       "grade": "B",
+       "p_win": 0.5387,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": 4.93,
+     "mu_m": 5.11,
      "pin_spread": -3.5,
-     "mu_t": 45.02,
+     "mu_t": 44.38,
      "pin_total": 45.0,
-     "q_ml": 0.63
+     "q_ml": 0.64
     }
    },
    "gap": -0.9,
-   "total_gap": 2.5,
+   "total_gap": 3.0,
    "news": {
     "home": [
      {
@@ -2067,10 +2067,10 @@
    "model_total": 59.6,
    "model_home_prob": 0.53,
    "odds": {
-    "spread": 1.0,
+    "spread": 1.25,
     "total": 59.5,
     "home_prob": 0.4887,
-    "n_books": 19,
+    "n_books": 18,
     "pinnacle": {
      "spread": 1.0,
      "home_prob": 0.4942,
@@ -2082,7 +2082,7 @@
       "book": "DraftKings"
      },
      "away": {
-      "price": -114,
+      "price": -113,
       "book": "FanDuel"
      }
     },
@@ -2147,10 +2147,10 @@
       },
       "away": {
        "point": null,
-       "price": -114,
+       "price": -113,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0505,
+       "edge": -0.0466,
        "grade": "C",
        "p_win": 0.5058,
        "p_push": 0.0
@@ -2187,7 +2187,7 @@
      "q_ml": 0.49
     }
    },
-   "gap": 2.2,
+   "gap": 2.5,
    "total_gap": 0.1,
    "news": {
     "home": [
@@ -2402,8 +2402,8 @@
    "odds": {
     "spread": 2.5,
     "total": 47.5,
-    "home_prob": 0.4339,
-    "n_books": 20,
+    "home_prob": 0.4326,
+    "n_books": 18,
     "pinnacle": {
      "spread": 2.5,
      "home_prob": 0.4336,
@@ -2714,35 +2714,35 @@
    "model_total": 48.8,
    "model_home_prob": 0.618,
    "odds": {
-    "spread": -7.0,
-    "total": 49.0,
-    "home_prob": 0.697,
-    "n_books": 19,
+    "spread": -7.5,
+    "total": 48.5,
+    "home_prob": 0.7109,
+    "n_books": 17,
     "pinnacle": {
      "spread": -7.0,
-     "home_prob": 0.7092,
+     "home_prob": 0.7181,
      "total": 49.0
     },
     "best_ml": {
      "home": {
-      "price": -250,
-      "book": "theScore Bet"
+      "price": -270,
+      "book": "DraftKings"
      },
      "away": {
-      "price": 210,
+      "price": 235,
       "book": "FanDuel"
      }
     },
     "best_spread": {
      "home": {
-      "point": -6.5,
-      "price": -116,
+      "point": -7.5,
+      "price": -105,
       "book": "FanDuel"
      },
      "away": {
-      "point": 7.0,
-      "price": -110,
-      "book": "DraftKings"
+      "point": 7.5,
+      "price": -115,
+      "book": "FanDuel"
      }
     },
     "best_total": {
@@ -2761,45 +2761,45 @@
     "mine": {
      "spread": {
       "home": {
-       "point": -6.5,
-       "price": -116,
+       "point": -7.5,
+       "price": -105,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0057,
+       "edge": -0.0472,
        "grade": "C",
-       "p_win": 0.534,
+       "p_win": 0.488,
        "p_push": 0.0
       },
       "away": {
-       "point": 7.0,
-       "price": -110,
-       "book": "DraftKings",
-       "book_key": "draftkings",
-       "edge": -0.0507,
+       "point": 7.5,
+       "price": -115,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0428,
        "grade": "C",
-       "p_win": 0.466,
-       "p_push": 0.0596
+       "p_win": 0.512,
+       "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": -250,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0071,
+       "price": -270,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.016,
        "grade": "C",
-       "p_win": 0.7092,
+       "p_win": 0.7181,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": 210,
+       "price": 235,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0986,
+       "edge": -0.0555,
        "grade": "C",
-       "p_win": 0.2908,
+       "p_win": 0.2819,
        "p_push": 0.0
       }
      },
@@ -2827,15 +2827,15 @@
      }
     },
     "sharp": {
-     "mu_m": 8.46,
+     "mu_m": 9.01,
      "pin_spread": -7.0,
      "mu_t": 48.78,
      "pin_total": 49.0,
-     "q_ml": 0.71
+     "q_ml": 0.72
     }
    },
-   "gap": -2.2,
-   "total_gap": -0.2,
+   "gap": -2.7,
+   "total_gap": 0.3,
    "news": {
     "home": [
      {
@@ -2945,13 +2945,13 @@
    "model_total": 60.2,
    "model_home_prob": 0.63,
    "odds": {
-    "spread": 1.5,
-    "total": 65.0,
-    "home_prob": 0.4773,
-    "n_books": 19,
+    "spread": 1.25,
+    "total": 65.5,
+    "home_prob": 0.4829,
+    "n_books": 18,
     "pinnacle": {
      "spread": 1.0,
-     "home_prob": 0.4757,
+     "home_prob": 0.486,
      "total": 65.0
     },
     "best_ml": {
@@ -2972,8 +2972,8 @@
      },
      "away": {
       "point": -1.5,
-      "price": -104,
-      "book": "FanDuel"
+      "price": 100,
+      "book": "theScore Bet"
      }
     },
     "best_total": {
@@ -2996,19 +2996,19 @@
        "price": -112,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0396,
+       "edge": -0.0191,
        "grade": "C",
-       "p_win": 0.5074,
+       "p_win": 0.5182,
        "p_push": 0.0
       },
       "away": {
        "point": -1.5,
-       "price": -104,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.0337,
+       "price": 100,
+       "book": "theScore Bet",
+       "book_key": "espnbet",
+       "edge": -0.0364,
        "grade": "C",
-       "p_win": 0.4926,
+       "p_win": 0.4818,
        "p_push": 0.0
       }
      },
@@ -3018,9 +3018,9 @@
        "price": 102,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0392,
+       "edge": -0.0183,
        "grade": "C",
-       "p_win": 0.4757,
+       "p_win": 0.486,
        "p_push": 0.0
       },
       "away": {
@@ -3028,9 +3028,9 @@
        "price": -113,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0116,
+       "edge": -0.0311,
        "grade": "C",
-       "p_win": 0.5243,
+       "p_win": 0.514,
        "p_push": 0.0
       }
      },
@@ -3040,9 +3040,9 @@
        "price": -105,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0208,
+       "edge": -0.019,
        "grade": "C",
-       "p_win": 0.5015,
+       "p_win": 0.5025,
        "p_push": 0.0
       },
       "under": {
@@ -3050,23 +3050,23 @@
        "price": -115,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0681,
+       "edge": -0.0699,
        "grade": "C",
-       "p_win": 0.4985,
+       "p_win": 0.4975,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": -0.66,
+     "mu_m": -0.21,
      "pin_spread": 1.0,
-     "mu_t": 66.44,
+     "mu_t": 66.48,
      "pin_total": 65.0,
-     "q_ml": 0.48
+     "q_ml": 0.49
     }
    },
-   "gap": 6.8,
-   "total_gap": -4.8,
+   "gap": 6.5,
+   "total_gap": -5.3,
    "news": {
     "home": [
      {
@@ -3241,8 +3241,8 @@
    "odds": {
     "spread": -3.0,
     "total": 42.5,
-    "home_prob": 0.5826,
-    "n_books": 20,
+    "home_prob": 0.5817,
+    "n_books": 18,
     "pinnacle": {
      "spread": -3.0,
      "home_prob": 0.58,
@@ -3432,8 +3432,8 @@
    "odds": {
     "spread": -10.0,
     "total": 43.5,
-    "home_prob": 0.7771,
-    "n_books": 20,
+    "home_prob": 0.778,
+    "n_books": 18,
     "pinnacle": {
      "spread": -10.0,
      "home_prob": 0.7692,
@@ -3791,8 +3791,8 @@
    "odds": {
     "spread": -17.0,
     "total": 49.5,
-    "home_prob": 0.8786,
-    "n_books": 20,
+    "home_prob": 0.881,
+    "n_books": 18,
     "pinnacle": {
      "spread": -17.5,
      "home_prob": 0.8733,
@@ -3810,8 +3810,8 @@
     },
     "best_spread": {
      "home": {
-      "point": -17.5,
-      "price": 100,
+      "point": -16.5,
+      "price": -120,
       "book": "theScore Bet"
      },
      "away": {
@@ -3837,22 +3837,22 @@
      "spread": {
       "home": {
        "point": -17.5,
-       "price": 100,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0223,
+       "price": -102,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.0319,
        "grade": "C",
        "p_win": 0.4889,
        "p_push": 0.0
       },
       "away": {
-       "point": 17.5,
-       "price": -114,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.0405,
+       "point": 16.5,
+       "price": 100,
+       "book": "theScore Bet",
+       "book_key": "espnbet",
+       "edge": -0.0391,
        "grade": "C",
-       "p_win": 0.5111,
+       "p_win": 0.4804,
        "p_push": 0.0
       }
      },
@@ -4143,10 +4143,10 @@
    "model_total": 45.6,
    "model_home_prob": 0.373,
    "odds": {
-    "spread": 3.0,
+    "spread": 3.25,
     "total": 50.0,
     "home_prob": 0.3928,
-    "n_books": 20,
+    "n_books": 18,
     "pinnacle": {
      "spread": 3.0,
      "home_prob": 0.3992,
@@ -4194,9 +4194,9 @@
        "price": -115,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0284,
+       "edge": -0.0302,
        "grade": "C",
-       "p_win": 0.5197,
+       "p_win": 0.5187,
        "p_push": 0.0
       },
       "away": {
@@ -4204,9 +4204,9 @@
        "price": 100,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0394,
+       "edge": -0.0375,
        "grade": "C",
-       "p_win": 0.4803,
+       "p_win": 0.4813,
        "p_push": 0.0
       }
      },
@@ -4238,9 +4238,9 @@
        "price": -112,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0335,
+       "edge": -0.0396,
        "grade": "C",
-       "p_win": 0.5106,
+       "p_win": 0.5074,
        "p_push": 0.0
       },
       "under": {
@@ -4248,39 +4248,60 @@
        "price": -105,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0445,
+       "edge": -0.0382,
        "grade": "C",
-       "p_win": 0.4894,
+       "p_win": 0.4926,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": -3.56,
+     "mu_m": -3.6,
      "pin_spread": 3.0,
-     "mu_t": 50.29,
+     "mu_t": 50.16,
      "pin_total": 50.5,
      "q_ml": 0.4
     }
    },
-   "gap": -2.2,
+   "gap": -2.0,
    "total_gap": -4.4,
    "news": {
     "home": [
      {
-      "seen_at": "2026-12-27T17:32+00:00",
-      "published": "2026-12-26T21:30+00:00",
-      "source": "google_cfb_context",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYm5GWXhNMS1TMThpQ3Y3ZVpTS1NEQjlxZDVLZjhkdFJQX2Y5STlOdGFTRFdZa3J0RkZiU052dTgwc1Y1UHhQSVFaLTFLbmFWT1I1U3pwQkY4ZXJlcDBKUjBuM0FqNDI1Q3k3NXVIa3FMbFVJY2swNWVHSTFwTzhQekN2a2RyZTB0YUF4SDlvWDVXMWVsR3FCbg?oc=5",
-      "title": "Wake Forest\u2019s Matt Entz Faces Mounting Pressure Before Coaching His First Game - Yahoo Sports",
+      "seen_at": "2026-12-28T16:25+00:00",
+      "published": "2026-12-28T15:54+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/wake-forest-hires-oc-cfp-155432306.html",
+      "title": "Wake Forest hires new OC before CFP, but he\u2019s not taking over yet",
       "team": "Wake Forest",
-      "category": "coach_fired_or_interim",
-      "summary": "New head coach Matt Entz faces mounting pressure before coaching his first game at Wake Forest.",
+      "category": "play_caller_change",
+      "summary": "Wake Forest hired new offensive coordinator before CFP game but he will not take over yet; Rob Ezell left for Michigan.",
       "player": null,
       "direction": "unclear",
       "game_week_relevant": true,
       "certainty": 0.9,
-      "quote": "Matt Entz Faces Mounting Pressure Before Coaching His First Game",
+      "quote": "Wake Forest hires new OC before CFP, but he's not taking over yet; Rob Ezell is also leaving Wake Forest for Michigan",
+      "line_move": null,
+      "verify": {
+       "roster": "no_player",
+       "team_verified": "Wake Forest"
+      },
+      "kind": "cx"
+     },
+     {
+      "seen_at": "2026-12-28T16:25+00:00",
+      "published": "2026-12-28T15:54+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/wake-forest-hires-oc-cfp-155432306.html",
+      "title": "Wake Forest hires new OC before CFP, but he\u2019s not taking over yet",
+      "team": "Wake Forest",
+      "category": "coach_fired_or_interim",
+      "summary": "Wake Forest lost head coach to Michigan and will have interim coach Matt Entz for CFP game against Texas.",
+      "player": null,
+      "direction": "hurts",
+      "game_week_relevant": true,
+      "certainty": 0.85,
+      "quote": "They lost their head coach to Michigan as they prepare for their College Football Playoff game against Texas. Matt Entz will be taking over as the head coach next year",
       "line_move": null,
       "verify": {
        "roster": "no_player",
@@ -4483,7 +4504,7 @@
     "spread": 3.0,
     "total": 37.5,
     "home_prob": 0.4174,
-    "n_books": 20,
+    "n_books": 18,
     "pinnacle": {
      "spread": 3.0,
      "home_prob": 0.4191,
@@ -4735,11 +4756,11 @@
    "odds": {
     "spread": 10.0,
     "total": 55.5,
-    "home_prob": 0.2302,
-    "n_books": 20,
+    "home_prob": 0.2318,
+    "n_books": 18,
     "pinnacle": {
-     "spread": 8.5,
-     "home_prob": 0.2358,
+     "spread": 9.5,
+     "home_prob": 0.227,
      "total": 56.0
     },
     "best_ml": {
@@ -4784,9 +4805,9 @@
        "price": -115,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0068,
+       "edge": -0.023,
        "grade": "C",
-       "p_win": 0.5312,
+       "p_win": 0.5226,
        "p_push": 0.0
       },
       "away": {
@@ -4794,9 +4815,9 @@
        "price": -110,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0714,
+       "edge": -0.0548,
        "grade": "C",
-       "p_win": 0.4688,
+       "p_win": 0.4774,
        "p_push": 0.0337
       }
      },
@@ -4806,9 +4827,9 @@
        "price": 320,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0095,
+       "edge": -0.0468,
        "grade": "C",
-       "p_win": 0.2358,
+       "p_win": 0.227,
        "p_push": 0.0
       },
       "away": {
@@ -4816,9 +4837,9 @@
        "price": -375,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0321,
+       "edge": -0.0208,
        "grade": "C",
-       "p_win": 0.7642,
+       "p_win": 0.773,
        "p_push": 0.0
       }
      },
@@ -4828,9 +4849,9 @@
        "price": -106,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0207,
+       "edge": -0.0229,
        "grade": "C",
-       "p_win": 0.5039,
+       "p_win": 0.5028,
        "p_push": 0.0
       },
       "under": {
@@ -4838,19 +4859,19 @@
        "price": -108,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0445,
+       "edge": -0.0424,
        "grade": "C",
-       "p_win": 0.4961,
+       "p_win": 0.4972,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": -10.7,
-     "pin_spread": 8.5,
-     "mu_t": 56.82,
+     "mu_m": -11.04,
+     "pin_spread": 9.5,
+     "mu_t": 56.77,
      "pin_total": 56.0,
-     "q_ml": 0.24
+     "q_ml": 0.23
     }
    },
    "gap": 7.5,
@@ -4904,8 +4925,8 @@
    "odds": {
     "spread": -10.5,
     "total": 44.5,
-    "home_prob": 0.781,
-    "n_books": 19,
+    "home_prob": 0.7804,
+    "n_books": 17,
     "pinnacle": {
      "spread": -10.5,
      "home_prob": 0.7856,
@@ -4917,7 +4938,7 @@
       "book": "DraftKings"
      },
      "away": {
-      "price": 340,
+      "price": 320,
       "book": "theScore Bet"
      }
     },
@@ -4928,8 +4949,8 @@
       "book": "DraftKings"
      },
      "away": {
-      "point": 11.5,
-      "price": -115,
+      "point": 10.5,
+      "price": -110,
       "book": "theScore Bet"
      }
     },
@@ -4959,13 +4980,13 @@
        "p_push": 0.0336
       },
       "away": {
-       "point": 11.5,
-       "price": -115,
+       "point": 10.5,
+       "price": -110,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0178,
+       "edge": -0.0327,
        "grade": "C",
-       "p_win": 0.5254,
+       "p_win": 0.5067,
        "p_push": 0.0
       }
      },
@@ -4982,10 +5003,10 @@
       },
       "away": {
        "point": null,
-       "price": 340,
+       "price": 320,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0564,
+       "edge": -0.0993,
        "grade": "C",
        "p_win": 0.2144,
        "p_push": 0.0
@@ -5051,8 +5072,8 @@
    "odds": {
     "spread": -7.0,
     "total": 52.5,
-    "home_prob": 0.7097,
-    "n_books": 20,
+    "home_prob": 0.7104,
+    "n_books": 18,
     "pinnacle": {
      "spread": -7.0,
      "home_prob": 0.7063,
