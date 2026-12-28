@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-28T08:25+00:00",
+ "generated_at": "2026-12-28T09:27+00:00",
  "season": 2026,
- "odds_checked_at": "2026-12-28T06:42+00:00",
+ "odds_checked_at": "2026-12-28T09:26+00:00",
  "model": {
   "n_games_fit": 5278,
   "note": "Model spreads are display only (no model rule passed its holdout). College bets come only from price rules: shop-vs-sharp (spreads, totals, moneylines vs Pinnacle) and the moneyline price track."
@@ -29,12 +29,12 @@
    "odds": {
     "spread": 3.5,
     "total": 43.5,
-    "home_prob": 0.3656,
+    "home_prob": 0.3728,
     "n_books": 20,
     "pinnacle": {
      "spread": 3.5,
-     "home_prob": 0.3696,
-     "total": 43.5
+     "home_prob": 0.3804,
+     "total": 44.0
     },
     "best_ml": {
      "home": {
@@ -42,7 +42,7 @@
       "book": "theScore Bet"
      },
      "away": {
-      "price": -172,
+      "price": -184,
       "book": "FanDuel"
      }
     },
@@ -55,7 +55,7 @@
      "away": {
       "point": -3.5,
       "price": -110,
-      "book": "FanDuel"
+      "book": "DraftKings"
      }
     },
     "best_total": {
@@ -78,19 +78,19 @@
        "price": -105,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.037,
+       "edge": -0.0151,
        "grade": "C",
-       "p_win": 0.4932,
+       "p_win": 0.5045,
        "p_push": 0.0
       },
       "away": {
        "point": -3.5,
        "price": -110,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.0325,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.054,
        "grade": "C",
-       "p_win": 0.5068,
+       "p_win": 0.4955,
        "p_push": 0.0
       }
      },
@@ -100,19 +100,19 @@
        "price": 160,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.039,
+       "edge": -0.0111,
        "grade": "C",
-       "p_win": 0.3696,
+       "p_win": 0.3804,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": -172,
+       "price": -184,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0031,
+       "edge": -0.0436,
        "grade": "C",
-       "p_win": 0.6304,
+       "p_win": 0.6196,
        "p_push": 0.0
       }
      },
@@ -122,9 +122,9 @@
        "price": -110,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0497,
-       "grade": "C",
-       "p_win": 0.4978,
+       "edge": 0.016,
+       "grade": "B",
+       "p_win": 0.5322,
        "p_push": 0.0
       },
       "under": {
@@ -132,25 +132,66 @@
        "price": -110,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0412,
+       "edge": -0.1069,
        "grade": "C",
-       "p_win": 0.5022,
+       "p_win": 0.4678,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": -4.65,
+     "mu_m": -4.19,
      "pin_spread": 3.5,
-     "mu_t": 42.85,
-     "pin_total": 43.5,
-     "q_ml": 0.37
+     "mu_t": 44.23,
+     "pin_total": 44.0,
+     "q_ml": 0.38
     }
    },
    "gap": 5.7,
    "total_gap": 8.6,
    "news": {
     "home": [
+     {
+      "seen_at": "2026-12-28T09:26+00:00",
+      "published": "2026-12-28T03:17+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/going-back-basics-virginia-tech-031750576.html",
+      "title": "&#39;Going Back To Basics&#39;: Virginia Tech QB Coach Danny O&#39;Brien Speaks On Starting Signal-Caller Ethan Grunkemeyer",
+      "player": "Ethan Grunkemeyer",
+      "team": "Virginia Tech",
+      "position": "QB",
+      "signal": "will_start",
+      "is_starting_qb_news": true,
+      "game_week_relevant": true,
+      "certainty": 0.9,
+      "quote": "Starting Signal-Caller Ethan Grunkemeyer",
+      "verify": {
+       "roster": "match",
+       "team_verified": "Virginia Tech"
+      },
+      "kind": "av"
+     },
+     {
+      "seen_at": "2026-12-28T09:26+00:00",
+      "published": "2026-12-28T03:17+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/going-back-basics-virginia-tech-031750576.html",
+      "title": "&#39;Going Back To Basics&#39;: Virginia Tech QB Coach Danny O&#39;Brien Speaks On Starting Signal-Caller Ethan Grunkemeyer",
+      "team": "Virginia Tech",
+      "category": "scheme_or_role_change",
+      "summary": "QB coach Danny O'Brien emphasizes getting back to basics with starting QB Ethan Grunkemeyer following late-season struggles.",
+      "player": "Ethan Grunkemeyer",
+      "direction": "unclear",
+      "game_week_relevant": true,
+      "certainty": 0.7,
+      "quote": "'Going Back To Basics'",
+      "line_move": null,
+      "verify": {
+       "roster": "match",
+       "team_verified": "Virginia Tech"
+      },
+      "kind": "cx"
+     },
      {
       "seen_at": "2026-12-28T06:42+00:00",
       "published": "2026-12-28T04:45+00:00",
@@ -240,7 +281,29 @@
       "kind": "cx"
      }
     ],
-    "away": []
+    "away": [
+     {
+      "seen_at": "2026-12-28T09:26+00:00",
+      "published": "2026-12-28T08:58+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/2026-military-bowl-preview-army-085843505.html",
+      "title": "2026 Military Bowl Preview: Army Black Knights vs. Virginia Tech Hokies",
+      "team": "Army",
+      "category": "motivation",
+      "summary": "Army is 7-1 in its last 8 bowls, playing in first Annapolis trip since 1942.",
+      "player": null,
+      "direction": "helps",
+      "game_week_relevant": true,
+      "certainty": 0.7,
+      "quote": "Army is 7-1 in its last 8 bowls",
+      "line_move": null,
+      "verify": {
+       "roster": "no_player",
+       "team_verified": "Army"
+      },
+      "kind": "cx"
+     }
+    ]
    }
   },
   {
@@ -269,13 +332,13 @@
     "n_books": 20,
     "pinnacle": {
      "spread": -9.5,
-     "home_prob": 0.7561,
+     "home_prob": 0.7584,
      "total": 51.0
     },
     "best_ml": {
      "home": {
-      "price": -340,
-      "book": "theScore Bet"
+      "price": -355,
+      "book": "DraftKings"
      },
      "away": {
       "price": 285,
@@ -314,9 +377,9 @@
        "price": -114,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0321,
+       "edge": -0.026,
        "grade": "C",
-       "p_win": 0.5156,
+       "p_win": 0.5188,
        "p_push": 0.0
       },
       "away": {
@@ -324,21 +387,21 @@
        "price": -115,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0314,
+       "edge": -0.0375,
        "grade": "C",
-       "p_win": 0.5181,
+       "p_win": 0.5148,
        "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": -340,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0215,
+       "price": -355,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.028,
        "grade": "C",
-       "p_win": 0.7561,
+       "p_win": 0.7584,
        "p_push": 0.0
       },
       "away": {
@@ -346,9 +409,9 @@
        "price": 285,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0611,
+       "edge": -0.0698,
        "grade": "C",
-       "p_win": 0.2439,
+       "p_win": 0.2416,
        "p_push": 0.0
       }
      },
@@ -376,7 +439,7 @@
      }
     },
     "sharp": {
-     "mu_m": 11.21,
+     "mu_m": 11.34,
      "pin_spread": -9.5,
      "mu_t": 50.69,
      "pin_total": 51.0,
@@ -913,19 +976,19 @@
     ],
     "away": [
      {
-      "seen_at": "2026-12-28T06:42+00:00",
-      "published": "2026-12-28T04:59+00:00",
-      "source": "yahoo_cfb",
-      "link": "https://sports.yahoo.com/college-football/articles/caleb-hawkins-returns-injury-pop-045900865.html",
-      "title": "Caleb Hawkins returns from injury for Pop-Tarts Bowl, no update on future at Oklahoma State",
+      "seen_at": "2026-12-28T09:26+00:00",
+      "published": "2026-12-28T01:00+00:00",
+      "source": "google_cfb_injury",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTExySFE3MHlJNTAxc0FMSWFLbWRYVVRncFljT3JjdmxLZXIwVlZmUmVfclY2N3BRaHJaQzVGUG5aWXdpS21SMUVxaXhaSl9DMHNIMWVxTzJnYW1ob0x4SWItd09nMGJlQ3k5aTVfdUgtS2duTTJydzVUeGp4VHNPbGtYNm9RT0llRWN4U2tYTm9kS2RwUGQwZXRjRkFtVlJCNERTLXdJSDNBY1dYeXBpdm1RX0xtY2tKdF9qdXIwbEpHa0c2MVNibzR6Zm9famJVZTNPX1JjcHYyVzhCQllacUx0b1Atc3Zrb1M0c3RFWWh2ZnkyTzZBdTBPanJjaTQ?oc=5",
+      "title": "Caleb Hawkins returns from injury for Pop-Tarts Bowl, no update on future at Oklahoma State - Stillwater News Press",
       "player": "Caleb Hawkins",
       "team": "Oklahoma State",
-      "position": "Running Back",
+      "position": null,
       "signal": "returning",
       "is_starting_qb_news": false,
       "game_week_relevant": true,
       "certainty": 0.9,
-      "quote": "Caleb Hawkins returns from injury for Pop-Tarts Bowl",
+      "quote": "returns from injury for Pop-Tarts Bowl",
       "verify": {
        "roster": "match",
        "team_verified": "Oklahoma State"
@@ -1309,31 +1372,11 @@
     ],
     "away": [
      {
-      "seen_at": "2026-12-28T03:27+00:00",
-      "published": "2026-12-27T22:15+00:00",
+      "seen_at": "2026-12-28T09:26+00:00",
+      "published": "2026-12-28T07:58+00:00",
       "source": "yahoo_cfb",
-      "link": "https://sports.yahoo.com/college-football/articles/chris-hampton-reacts-quarterback-keisean-221500052.html",
-      "title": "Chris Hampton Reacts to Quarterback Keisean Henderson Starting vs. Oregon",
-      "player": "Keisean Henderson",
-      "team": "Houston",
-      "position": "QB",
-      "signal": "will_start",
-      "is_starting_qb_news": true,
-      "game_week_relevant": true,
-      "certainty": 0.95,
-      "quote": "starting instead of Conner Weigman",
-      "verify": {
-       "roster": "match",
-       "team_verified": "Houston"
-      },
-      "kind": "av"
-     },
-     {
-      "seen_at": "2026-12-27T23:33+00:00",
-      "published": "2026-12-27T19:45+00:00",
-      "source": "google_cfb_qb",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUEZtcDBYQ3Fqa0U4QlM5T1g4Q3JLaS1kbDhjQWJWdnlTN1ZGNHRiTk11Rnc4YlZuSU40QmlBMjdLRkZnMlJJR3NVYmtTdUlhYzM3Um1YVjU5MV80WU1YUzFqZVNmcHphcDh0aG9JSXg5NmFVYnBzNUlfWlQxOUNSX1BjNWZacHF3ZWRQSTctQUhsWUJGM3FHbkVDcC1FZnA2UVZwTXFrQWVldzRQVUE?oc=5",
-      "title": "UH quarterback Conner Weigman won't play in Alamo Bowl - Houston Chronicle",
+      "link": "https://sports.yahoo.com/college-football/articles/weigman-alamo-bowl-henderson-start-075828873.html",
+      "title": "Weigman out for Alamo Bowl; Henderson will start at QB for Houston vs. Oregon",
       "player": "Conner Weigman",
       "team": "Houston",
       "position": "QB",
@@ -1341,7 +1384,27 @@
       "is_starting_qb_news": true,
       "game_week_relevant": true,
       "certainty": 1.0,
-      "quote": "UH quarterback Conner Weigman won't play in Alamo Bowl",
+      "quote": "Weigman out for Alamo Bowl; Henderson will start at QB",
+      "verify": {
+       "roster": "match",
+       "team_verified": "Houston"
+      },
+      "kind": "av"
+     },
+     {
+      "seen_at": "2026-12-28T09:26+00:00",
+      "published": "2026-12-28T07:58+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/weigman-alamo-bowl-henderson-start-075828873.html",
+      "title": "Weigman out for Alamo Bowl; Henderson will start at QB for Houston vs. Oregon",
+      "player": "Keisean Henderson",
+      "team": "Houston",
+      "position": "QB",
+      "signal": "will_start",
+      "is_starting_qb_news": true,
+      "game_week_relevant": true,
+      "certainty": 1.0,
+      "quote": "Henderson will start at QB for Houston vs. Oregon",
       "verify": {
        "roster": "match",
        "team_verified": "Houston"
@@ -1407,13 +1470,13 @@
      },
      "away": {
       "price": 250,
-      "book": "theScore Bet"
+      "book": "FanDuel"
      }
     },
     "best_spread": {
      "home": {
       "point": -7.5,
-      "price": -110,
+      "price": -112,
       "book": "FanDuel"
      },
      "away": {
@@ -1439,10 +1502,10 @@
      "spread": {
       "home": {
        "point": -7.5,
-       "price": -110,
+       "price": -112,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0095,
+       "edge": -0.0179,
        "grade": "C",
        "p_win": 0.5188,
        "p_push": 0.0
@@ -1472,8 +1535,8 @@
       "away": {
        "point": null,
        "price": 250,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
+       "book": "FanDuel",
+       "book_key": "fanduel",
        "edge": -0.0854,
        "grade": "C",
        "p_win": 0.2613,
@@ -1515,6 +1578,27 @@
    "total_gap": 3.7,
    "news": {
     "home": [
+     {
+      "seen_at": "2026-12-28T09:26+00:00",
+      "published": "2026-12-28T09:19+00:00",
+      "source": "google_cfb_discipline",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbkpfSUZqNVpSa3R0SzdmT3FNOW5iUEJKVmJBY0xlbmN1NW9POEN3NjZVUUYyekZfVjV6aUV5SkN1WkIteVZLd3J1UVlPQkJ3bEI5T05zSWdQNXZvMTZxUTBudjRZVEtUc0ZmOFN3OFRWQlNQSlZMSWFBT3k4WEMzR09sQksyTDVKZ2dIQ1ViSi02MXE0Q2pjZzdrZ0s1SDNfNWlDbU44TERpTVg5R0dWTDNn?oc=5",
+      "title": "No. 23 Auburn keeps LB core together, meets Louisville in Gator Bowl - Big News Network.com",
+      "team": "Auburn",
+      "category": "depth_chart_change",
+      "summary": "Auburn keeps linebacker core together for Gator Bowl against Louisville.",
+      "player": null,
+      "direction": "helps",
+      "game_week_relevant": true,
+      "certainty": 0.6,
+      "quote": "keeps LB core together",
+      "line_move": null,
+      "verify": {
+       "roster": "no_player",
+       "team_verified": "Auburn"
+      },
+      "kind": "cx"
+     },
      {
       "seen_at": "2026-12-28T03:27+00:00",
       "published": "2026-12-27T20:28+00:00",
@@ -1613,12 +1697,12 @@
     },
     "best_ml": {
      "home": {
-      "price": -175,
-      "book": "theScore Bet"
+      "price": -180,
+      "book": "DraftKings"
      },
      "away": {
-      "price": 150,
-      "book": "FanDuel"
+      "price": 155,
+      "book": "theScore Bet"
      }
     },
     "best_spread": {
@@ -1672,20 +1756,20 @@
      "ml": {
       "home": {
        "point": null,
-       "price": -175,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0098,
+       "price": -180,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.0198,
        "grade": "C",
        "p_win": 0.6301,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": 150,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.0754,
+       "price": 155,
+       "book": "theScore Bet",
+       "book_key": "espnbet",
+       "edge": -0.0569,
        "grade": "C",
        "p_win": 0.3699,
        "p_push": 0.0
@@ -2737,7 +2821,7 @@
     "n_books": 19,
     "pinnacle": {
      "spread": 1.0,
-     "home_prob": 0.4701,
+     "home_prob": 0.4757,
      "total": 63.5
     },
     "best_ml": {
@@ -2782,9 +2866,9 @@
        "price": -108,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0354,
+       "edge": -0.0271,
        "grade": "C",
-       "p_win": 0.5008,
+       "p_win": 0.5052,
        "p_push": 0.0
       },
       "away": {
@@ -2792,9 +2876,9 @@
        "price": -105,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0254,
+       "edge": -0.0339,
        "grade": "C",
-       "p_win": 0.4992,
+       "p_win": 0.4948,
        "p_push": 0.0
       }
      },
@@ -2804,9 +2888,9 @@
        "price": 102,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0503,
+       "edge": -0.0392,
        "grade": "C",
-       "p_win": 0.4701,
+       "p_win": 0.4757,
        "p_push": 0.0
       },
       "away": {
@@ -2814,9 +2898,9 @@
        "price": -120,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0286,
+       "edge": -0.0387,
        "grade": "C",
-       "p_win": 0.5299,
+       "p_win": 0.5243,
        "p_push": 0.0
       }
      },
@@ -2844,11 +2928,11 @@
      }
     },
     "sharp": {
-     "mu_m": -0.93,
+     "mu_m": -0.75,
      "pin_spread": 1.0,
      "mu_t": 65.17,
      "pin_total": 63.5,
-     "q_ml": 0.47
+     "q_ml": 0.48
     }
    },
    "gap": 6.8,
@@ -3963,12 +4047,12 @@
     "best_total": {
      "Over": {
       "point": 50.5,
-      "price": -106,
-      "book": "FanDuel"
+      "price": -105,
+      "book": "theScore Bet"
      },
      "Under": {
       "point": 50.5,
-      "price": -105,
+      "price": -110,
       "book": "DraftKings"
      }
     },
@@ -4021,20 +4105,20 @@
      "total": {
       "over": {
        "point": 50.5,
-       "price": -106,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.0409,
+       "price": -105,
+       "book": "theScore Bet",
+       "book_key": "espnbet",
+       "edge": -0.0365,
        "grade": "C",
        "p_win": 0.4935,
        "p_push": 0.0
       },
       "under": {
        "point": 50.5,
-       "price": -105,
+       "price": -110,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0111,
+       "edge": -0.0331,
        "grade": "C",
        "p_win": 0.5065,
        "p_push": 0.0
@@ -4269,7 +4353,7 @@
     "spread": 3.0,
     "total": 37.5,
     "home_prob": 0.4174,
-    "n_books": 20,
+    "n_books": 19,
     "pinnacle": {
      "spread": 3.0,
      "home_prob": 0.4191,
