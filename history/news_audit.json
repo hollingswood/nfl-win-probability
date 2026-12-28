@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-28T14:47+00:00",
- "signals": 27933,
- "units": 6974,
+ "generated_at": "2026-12-28T23:22+00:00",
+ "signals": 28060,
+ "units": 7016,
  "skipped": {
-  "team_unclear": 618,
+  "team_unclear": 622,
   "no_game": 595,
-  "not_game_week": 2276
+  "not_game_week": 2281
  },
  "roster_check": {
-  "match": 26246,
-  "team_mismatch": 1031,
-  "not_found": 651,
+  "match": 26366,
+  "team_mismatch": 1034,
+  "not_found": 655,
   "ambiguous": 5
  },
  "graded": 3397,
- "pending": 76,
+ "pending": 99,
  "overall": {
   "n": 3397,
   "correct": 2794,
@@ -66,13 +66,13 @@
   "n": 404,
   "correct": 264,
   "pct": 65.3,
-  "pending": 19
+  "pending": 24
  },
  "rule_population": {
   "n": 327,
   "correct": 238,
   "pct": 72.8,
-  "pending": 18
+  "pending": 22
  },
  "official_report_agreement": {
   "n": 2922,
@@ -80,17 +80,827 @@
   "pct": 72.5
  },
  "lead_vs_report_hours": {
-  "n": 3473,
-  "median": 20.6,
-  "share_before_report": 62.0
+  "n": 3496,
+  "median": 21.2,
+  "share_before_report": 62.2
  },
  "qb_line_move_6h": {
-  "n": 660,
+  "n": 664,
   "avg_abs_after": 0.53,
   "avg_abs_before": 0.34,
   "avg_after_negative_signals": -0.26
  },
  "rows": [
+  {
+   "seen_at": "2026-12-28T22:23+00:00",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_17_BUF_MIA",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 94.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Malik Willis to have core muscle surgery, will miss the rest of the season",
+     "quote": "Dolphins quarterback Malik Willis has played his final snap of the 2026 season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-have-core-muscle-surgery-will-miss-the-rest-of-the-season",
+     "player": "Malik Willis",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Malik Willis to have core muscle surgery, will miss the rest of the season",
+     "quote": "Dolphins quarterback Malik Willis has played his final snap of the 2026 season",
+     "link": "https://sports.yahoo.com/nfl/articles/malik-willis-core-muscle-surgery-220839531.html",
+     "player": "Malik Willis",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T22:23+00:00",
+   "player": "Carson Beck",
+   "team": "ARI",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_17_LV_ARI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 94.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Carson Beck will start at QB for Cardinals in Week 17",
+     "quote": "Carson Beck will start at QB for Cardinals in Week 17",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+     "player": "Carson Beck",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:darrenurban.bsky.social (ARI)",
+     "title": "LaFleur: Carson Beck will remain as starting QB this week. C Jon Gaines will go on IR.",
+     "quote": "Carson Beck will remain as starting QB this week",
+     "link": "https://bsky.app/profile/darrenurban.bsky.social/post/3n5r3qe7rdc23",
+     "player": "Carson Beck",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-28T22:41+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Carson Beck will start at QB for Cardinals in Week 17",
+     "quote": "Carson Beck will start at QB for Cardinals in Week 17",
+     "link": "https://sports.yahoo.com/nfl/articles/carson-beck-start-qb-cardinals-215433268.html",
+     "player": "Carson Beck",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T22:23+00:00",
+   "player": "Bilhal Kone",
+   "team": "BAL",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_17_BAL_CIN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 46.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Ravens activate CB Bilhal Kone from injured reserve",
+     "quote": "Ravens activate CB Bilhal Kone from injured reserve",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-activate-cb-bilhal-kone-from-injured-reserve",
+     "player": "Bilhal Kone",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Ravens activate CB Bilhal Kone from injured reserve",
+     "quote": "Ravens activate CB Bilhal Kone from injured reserve",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-activate-cb-bilhal-kone-213706328.html",
+     "player": "Bilhal Kone",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T22:23+00:00",
+   "player": "Jordan Meredith",
+   "team": "NYJ",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_17_MIN_NYJ",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 94.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Jets put OL Jordan Meredith on injured reserve",
+     "quote": "Jets put OL Jordan Meredith on injured reserve",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-put-ol-jordan-meredith-on-injured-reserve",
+     "player": "Jordan Meredith",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T20:23+00:00",
+   "player": "Tyler Linderbaum",
+   "team": "LV",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_17_LV_ARI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 96.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Raiders lose center Tyler Linderbaum for season with bicep injury",
+     "quote": "miss the rest of the season after injuring his bicep",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-lose-center-tyler-linderbaum-for-season-with-bicep-injury",
+     "player": "Tyler Linderbaum",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Tyler Linderbaum will have season-ending surgery",
+     "quote": "Tyler Linderbaum will have season-ending surgery",
+     "link": "https://sports.yahoo.com/nfl/articles/tyler-linderbaum-season-ending-surgery-202924510.html",
+     "player": "Tyler Linderbaum",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Raiders lose offensive line anchor for rest of season",
+     "quote": "Center Tyler Linderbaum needs surgery for a biceps injury suffered Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/raiders-lose-offensive-line-anchor-202244549.html",
+     "player": "Tyler Linderbaum",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Raiders center Tyler Linderbaum to undergo season-ending surgery for bicep injury",
+     "quote": "Raiders center Tyler Linderbaum to undergo season-ending surgery for bicep injury",
+     "link": "https://sports.yahoo.com/nfl/article/raiders-center-tyler-linderbaum-to-undergo-season-ending-surgery-for-bicep-injury-221651940.html",
+     "player": "Tyler Linderbaum",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T20:23+00:00",
+   "player": "Tyler Shough",
+   "team": "NO",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_17_NO_ATL",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 96.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Tyler Shough will not return in Week 17, not ruled out for season finale",
+     "quote": "will not return in Week 17",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-will-not-return-in-week-17-not-ruled-out-for-season-finale",
+     "player": "Tyler Shough",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T20:23+00:00",
+   "player": "Damien Lewis",
+   "team": "CAR",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_17_SEA_CAR",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 96.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikekayefootball.bsky.social (CAR)",
+     "title": "The #Panthers get \u201cgreat news\u201d on left guard Damien Lewis, while keeping options open on the OL: www.espn.com/nfl/story/_/...",
+     "quote": "get \"great news\" on left guard Damien Lewis' knee injury",
+     "link": "https://bsky.app/profile/mikekayefootball.bsky.social/post/3n5qvorib4s2b",
+     "player": "Damien Lewis",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-28T21:23+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "Panthers\u2019 Dave Canales gives Damien Lewis injury update that is \u2018great news\u2019 - ClutchPoints",
+     "quote": "Damien Lewis injury update that is 'great news'",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYW9lNEZVR0pIcjNKbHUxOU4zTHpTb1lXaGNIb0NFWW9XN1ZSMXZPVzE5QWYtN3d5MVNfX0d5MDNvR01wS3ZpOXlSVlZJcTFiZ010dnlnaGFadC1wSHNUWGVCek85Y0hqRlhTdnNoSHlYaHF6XzJ3bWVib1Vvc2k0ZnAyc3U4TWZXQk8zMk1EM2hkUmZLcUlTaVJLN3c1Y1NoSFVFSGs3bHItajFmQ3RCeg?oc=5",
+     "player": "Damien Lewis",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-28T22:41+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Panthers get 'great news' on OL Damien Lewis' knee injury, says Dave Canales - ESPN",
+     "quote": "get 'great news' on OL Damien Lewis' knee injury",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa2RjZ1pIbzdhTnVCOV9jNktfT1FkT2JaczlNYVl0OUY3bERIV0g0SEhYWDBUTi1hUzhTN0l5VmpuSVlGY3RZdHVSN2xEZVNJOGMyZFl0QXQ5Wk85UjZ2VVJZSU1zUE9NcEN1dDBWMmt3bF9vQ1UyREVMQVRleV9nelJpWHg5X21rdlJDR0c2T3Fzd3dDdmlqaTNVdWo?oc=5",
+     "player": "Damien Lewis",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T20:23+00:00",
+   "player": "Bud Dupree",
+   "team": "CIN",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_17_BAL_CIN",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 48.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Bud Dupree could make Bengals debut as soon as Thursday night vs. Ravens",
+     "quote": "could make Bengals debut as soon as Thursday night vs. Ravens",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bud-dupree-could-make-bengals-debut-as-soon-as-thursday-night-vs-ravens",
+     "player": "Bud Dupree",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T20:23+00:00",
+   "player": "Cade Klubnik",
+   "team": "NYJ",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_17_MIN_NYJ",
+   "roster": "team_mismatch",
+   "certainty": 0.7,
+   "lead_vs_report_h": 96.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "FOX Sports",
+     "title": "Cade Klubnik In Line To Start Against Vikings If Knee Injury Sidelines Geno Smith - FOX Sports",
+     "quote": "In Line To Start Against Vikings If Knee Injury Sidelines Geno Smith",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWZhMGhIOFkzSE93UU4xMGV6ODhvM0NjMTZCY3pSbm9VTWVqWTg3cnBRTVBiQkdzVE56eW1wTXJHUDJlbEdXbUxfZVhLaGVuYjZqakxDbGRrekVBWjd0emRpN2xJczI5TVBoMnFuU3JOaEcwLU5nLUxjbkdqaEl2ckc5SE8yb24ycWZFYmV5WlRHdHlpc2xuOXVLQW1lbzl6OEgzMkowNDhYVzFZcjVTbWxuMmI2T01jWmJDY2FiaVBvNTQ2cmFPcFgwVdIBywFBVV95cUxNVzRkWmszZXRNS3VoeHd2WDdES2lQQTc5Z0plX3pUODBaOUNOSDd3Z0xyMldwbVdhbGZ1b0ptOUNsX3Nvb0VwRG9fZWtnWjF1RmNqNnZvdEZSTFU4aTVMMktPbm5qMWlYU0ViNFRSdWdPdVBObm9lSm5ZMDNtUDR1eEFqMTVGaFQwdkJjLVlNQlhsWUl5T09YejktMWVDRGRrYU9OTTFTNFpOczBJV2FKdFo1dmF2NUQyZEJvTkM4UW5hVWZBaVdCR1Nacw?oc=5",
+     "player": "Cade Klubnik",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Toronto Star",
+     "title": "Jets evaluating knee injury for Geno Smith, who\u2019ll start if healthy. If not, it\u2019ll be Cade Klubnik - Toronto Star",
+     "quote": "If not, it'll be Cade Klubnik",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdjFNSW1WbEFvUGNmbnlwUUxBTVNfRUhBOGJrYXBnNXpGZTRJcE54SXduWFBsbTRlZnhLODBXM3J5TlltTmR2YXhZd0lyOGUwaGpUY0Q3U0pmdUpueXc0cmx6NUVtQlFQMkV2cG9SNW5Od1dIRmdXXzhRakdKT1lRNHBVRERqTm5KMDdjaXdsNTFhMmxDUjlOY2x4dEtoSkxaQUVFb1dwZi1ydHZwaEltVk83dGRsYnRIdmxjeGR1NUV4eXZ2MUJEajJrR1g3cjV3bnlGV1d6MXBuNUxwLTM2SVcxa0Jac0VwTEc4djVmWmxnbWdOVFV5OE9MNmF6c0RENlpCYmhBZXg5RHA4?oc=5",
+     "player": "Cade Klubnik",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-28T21:23+00:00",
+     "source": "google_qb",
+     "outlet": "New York Jets",
+     "title": "Rookie QB Cade Klubnik Could Make First NFL Start in Wk. 17 vs Vikings; Geno Smith Sustained MCL Injury - New York Jets",
+     "quote": "Rookie QB Cade Klubnik Could Make First NFL Start in Wk. 17 vs Vikings",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ0RtVzFLWkJpNS1rd3JfVHJ2dXl5ZEs2QVdPS25NMWZhSHZkdWpTTVI4Y1ExeEI3Q2p1VFJUUTgwT3B4RzBhUFBtbFFIT2lId3Y0NWFkNVI2RXRDdVhMNTA4dmhJRm1CbDZkM3Z3dWQ4clMzN3VydnlzRmRUS2xwSnRKai1hYnVfMlVKMzA5M3Z3RnVhc3V3UmJYX01jYldCVnFUNEpoNjJDQ0JPd21XQlprY1Y0bnItMmsyczYxMnlua3p2cktYMlhoVVNpZnB3WHYyS1RNMA?oc=5",
+     "player": "Cade Klubnik",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T20:23+00:00",
+   "player": "Akeem Davis-Gaither",
+   "team": "IND",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_17_IND_CLE",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 96.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "team_sites_2",
+     "outlet": "Colts.com",
+     "title": "Colts activate LB Akeem Davis-Gaither off IR - Colts.com",
+     "quote": "activate off IR",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5RZXIyWDRmb3NfVGI3UTZMX1VhNlRZdjF0dHJyWTV0NEMtYmdrbGpyWHowWENXVHA5cTZRcDV0LUZQZHdaNnMwN3N0WmlLTWg5d1R4SmxmMGZrN1prWjhVajNwaGJzUXZSblhFODVqdHFTN20wMGVPMzBnY0s?oc=5",
+     "player": "Akeem Davis-Gaither",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T19:24+00:00",
+   "player": "Will Fries",
+   "team": "MIN",
+   "signal": "will_start",
+   "qb": false,
+   "game_id": "2026_17_MIN_NYJ",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 97.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:bengoessling.bsky.social (MIN)",
+     "title": "With Ryan Van Demark\u2019s knee injury on Saturday night, Kevin O\u2019Connell said the Vikings will likely keep Will Fries at right guard and have C",
+     "quote": "Kevin O'Connell said the Vikings will likely keep Will Fries at right guard",
+     "link": "https://bsky.app/profile/bengoessling.bsky.social/post/3n5qtxiiqr62o",
+     "player": "Will Fries",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T19:24+00:00",
+   "player": "DJ Moore",
+   "team": "BUF",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_17_BUF_MIA",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 97.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T19:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Joe Brady: Nothing but good news on DJ Moore, Dalton Kincaid injuries",
+     "quote": "Bills wide receiver DJ Moore and tight end Dalton Kincaid both got banged up in last Friday's win over the Broncos, but it looks like both of them avoided anything serious",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-brady-nothing-but-good-news-on-dj-moore-dalton-kincaid-injuries",
+     "player": "DJ Moore",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-28T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:joebuscaglia.bsky.social (BUF)",
+     "title": "Bills HC Joe Brady said \"it was all good news\" about WR DJ Moore's knee injury. He said they'll see how things go day by day, but it sounds ",
+     "quote": "it was all good news about WR DJ Moore's knee injury. He said they'll see how things go day by day, but it sounds like Moore avoided the worst case.",
+     "link": "https://bsky.app/profile/joebuscaglia.bsky.social/post/3n5qqkwoefs2u",
+     "player": "DJ Moore",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-28T21:23+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "Bills news: DJ Moore, Dalton Kincaid get positive injury updates after Broncos game - ClutchPoints",
+     "quote": "DJ Moore, Dalton Kincaid get positive injury updates",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGRPWFBsLXZPTDVSVEpsNmphNGd0cnZSVW16R3o2SFJ5a1dXb3IwNmxOODdfaXpKRi1XVVUzSXU5a1Z0Q2RadmQ3dE1QTWhyQmNPQjBCY241bFczUmhwbUh3UUNDZGpMMGNRWU1LemtQYmt4UkVvNndtZFBDTFl5TUM4SHRVRncyNGJXQzRCSWNlWDNBQ3FhTFN2X0JHN1hhUlNrZGh5SGs5bW8zRWVXTjB4YUs?oc=5",
+     "player": "DJ Moore",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T19:24+00:00",
+   "player": "Dalton Kincaid",
+   "team": "BUF",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_17_BUF_MIA",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 97.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T19:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Joe Brady: Nothing but good news on DJ Moore, Dalton Kincaid injuries",
+     "quote": "Bills wide receiver DJ Moore and tight end Dalton Kincaid both got banged up in last Friday's win over the Broncos, but it looks like both of them avoided anything serious",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-brady-nothing-but-good-news-on-dj-moore-dalton-kincaid-injuries",
+     "player": "Dalton Kincaid",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-28T21:23+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "Bills news: DJ Moore, Dalton Kincaid get positive injury updates after Broncos game - ClutchPoints",
+     "quote": "DJ Moore, Dalton Kincaid get positive injury updates",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGRPWFBsLXZPTDVSVEpsNmphNGd0cnZSVW16R3o2SFJ5a1dXb3IwNmxOODdfaXpKRi1XVVUzSXU5a1Z0Q2RadmQ3dE1QTWhyQmNPQjBCY241bFczUmhwbUh3UUNDZGpMMGNRWU1LemtQYmt4UkVvNndtZFBDTFl5TUM4SHRVRncyNGJXQzRCSWNlWDNBQ3FhTFN2X0JHN1hhUlNrZGh5SGs5bW8zRWVXTjB4YUs?oc=5",
+     "player": "Dalton Kincaid",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T19:24+00:00",
+   "player": "Malik Willis",
+   "team": "MIA",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_BUF_MIA",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 97.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T19:24+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "Top pick nearly secured, Dolphins consider shutting down Malik Willis, who needs surgery",
+     "quote": "Dolphins consider shutting down Malik Willis",
+     "link": "https://sports.yahoo.com/nfl/articles/top-pick-nearly-secured-dolphins-182515361.html",
+     "player": "Malik Willis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Toronto Star",
+     "title": "Dolphins deciding whether to shut down quarterback Malik Willis, who needs surgery - Toronto Star",
+     "quote": "needs surgery",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQ2R3am9ESl9xR0V1UUJwRDJ0NmQtYUlVMDVSMTVzVVhWazdSTkpxQi1aVkt5RkQ5SGQ0MTRhaTZvaUsyLW8zT2c3QktSMVBNejRRRnYtOEhmNGJmdnV2cm1FVkR2ajJxNTRwWVV3cUNDNTVRcGdmNHRVZmw2dHlJZGlrUlBheE1NZzkyRTlNekJoTEtvY2daTkhmLUZoTlZiSmpXaHRRZlhVUktIdVBhRE5ySGtvM045djVtTTdBLTh4SVlSRnVHRXFlcnFNRFhzRVpYR3MzQTZmdWc0Z1phSVRmMmxKdWpRbnJKRGwxUFJkWWQwYzdaNE53?oc=5",
+     "player": "Malik Willis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Dolphins deciding whether to shut down quarterback Malik Willis, who needs surgery - Yahoo Sports",
+     "quote": "needs surgery",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWtlcThkVXVMNXQwMVE1X1pkWjJxaFlQendjUG9nOHlCSjJuM2EtOW93LWVwN0NqR3dyalhzT2t5SHJJdVBkaVdPemNuUmVrUnZFX3BweTJ6NFBHa1BtSzBwWjhVUUpoMFhfSG9VVVdNVmhLbEhPMkpZdmlleWdtdEVKak03dDdiM2hGM0dzdGRDUQ?oc=5",
+     "player": "Malik Willis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Dolphins QB Malik Willis reportedly will have core muscle surgery, miss remainder of the season",
+     "quote": "Malik Willis reportedly will have core muscle surgery, miss remainder of the season",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/dolphins-qb-malik-willis-reportedly-will-have-core-muscle-surgery-miss-remainder-of-the-season-220333019.html",
+     "player": "Malik Willis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T22:41+00:00",
+     "source": "google_injury",
+     "outlet": "Newsday",
+     "title": "Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source says - Newsday",
+     "quote": "shutting down quarterback Malik Willis, who needs surgery",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tRk5ld0dxSVc2cEdRckdBalJHZzJDWEtiUVRKX1NaYmpWNTNJT0NFTm9vVzVUaEpfZkpiQWtMZ1ZBdHExYVY5Vnp5eWpwaS1yUEhNbTBhUEJrLW9rTFF4SFIwY3JDam12cDVCNi1zV2ZhbHBLX1hMVlZEd0M?oc=5",
+     "player": "Malik Willis",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T18:23+00:00",
+   "player": "Davante Adams",
+   "team": "LA",
+   "signal": "doubtful",
+   "qb": false,
+   "game_id": "2026_17_LA_TB",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 98.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T18:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Sean McVay: It's \"less likely than likely\" Davante Adams will return vs. Bucs on Sunday",
+     "quote": "less likely than likely Davante Adams will return vs. Bucs on Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-its-less-likely-than-likely-davante-adams-will-return-vs-bucs-on-sunday",
+     "player": "Davante Adams",
+     "signal": "doubtful"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T18:23+00:00",
+   "player": "Drake Maye",
+   "team": "NE",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_17_DEN_NE",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 98.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T18:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Mike Vrabel provides update on Drake Maye as Patriots QB continues to recover from fibula injury",
+     "quote": "Maye will not practice this week, which effectively rules him out for the Week 17 contest",
+     "link": "https://www.cbssports.com/nfl/news/mike-vrabel-update-drake-maye-patriots-qb-fibula-injury/",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T19:24+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:mikereiss.bsky.social (NE)",
+     "title": "News story: QB Drake Maye won't practice this week, per Mike Vrabel, while starting LB/leading tackler Christian Elliss is in concussion pro",
+     "quote": "QB Drake Maye won't practice this week, per Mike Vrabel, while starting LB/leading tackler Christian Elliss is in concussion protocol. Patriots' Drake Maye to remain out vs. Broncos",
+     "link": "https://bsky.app/profile/mikereiss.bsky.social/post/3n5qr43adx226",
+     "player": "Drake Maye",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T17:23+00:00",
+   "player": "Jeremiah Trotter Jr.",
+   "team": "PHI",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_17_PHI_SF",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 99.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jeremiah Trotter Jr injury update: Eagles\u2019 breakout star gets season-ending news - Yahoo Sports",
+     "quote": "Eagles' breakout star gets season-ending news",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQjR3RWp5WTF1dzFoXzBwY3RXQkF4aFhnS29qSFJ2cDZLUHZ2UmhCakl1aUx1WFBGNXRUSFppczZnQkFRbVc4a0t3VEdBNXAxRG9tcUJIdHRZVjdFWVhJS1dSN1hITkhDZTBWNzlMc09ySUxLd3ZGcUdaOXpXMWlmMHNtSXFETy1aVEZtTGxucw?oc=5",
+     "player": "Jeremiah Trotter Jr.",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T17:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Eagles LB Jeremiah Trotter Jr. tore his ACL",
+     "quote": "Linebacker Jeremiah Trotter Jr. tore his ACL, it will reportedly end his season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-eagles-lb-jeremiah-trotter-jr-tore-his-acl",
+     "player": "Jeremiah Trotter Jr.",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Report: Eagles LB Jeremiah Trotter Jr. tore his ACL",
+     "quote": "Linebacker Jeremiah Trotter Jr. tore his ACL, it will reportedly end his season",
+     "link": "https://sports.yahoo.com/nfl/articles/report-eagles-lb-jeremiah-trotter-164225319.html",
+     "player": "Jeremiah Trotter Jr.",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Jeremiah Trotter Jr. injury: Eagles linebacker reportedly tears ACL",
+     "quote": "tore his ACL in their Christmas Eve game",
+     "link": "https://sports.yahoo.com/nfl/articles/jeremiah-trotter-jr-injury-eagles-163800276.html",
+     "player": "Jeremiah Trotter Jr.",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T17:23+00:00",
+   "player": "Josiah Trotter",
+   "team": "TB",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_LA_TB",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 99.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T17:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Buccaneers breakout rookie Josiah Trotter carted off with non-contact injury \u2014 3 days after his brother also was carted off with injury",
+     "quote": "carted off with non-contact injury",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-breakout-rookie-josiah-trotter-carted-off-with-non-contact-injury--3-days-after-his-brother-also-was-carted-off-with-injury-163252679.html",
+     "player": "Josiah Trotter",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T16:23+00:00",
+   "player": "Shavon Revel",
+   "team": "DAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_NYG_DAL",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 100.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T16:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Cowboys DB Shavon Revel dislocated his ankle Sunday night",
+     "quote": "dislocated his left ankle",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-db-shavon-revel-dislocated-his-ankle-sunday-night",
+     "player": "Shavon Revel",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T17:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Shavon Revel Injury Update From Jerry Jones Confirms Worst-Case Scenario For Cowboys CB - Yahoo Sports",
+     "quote": "Worst-Case Scenario For Cowboys CB",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUFh6Nkd1T0Y3R3lGM2hXN3RPMl9Ba1h5WXZ5Z0U5R1A0SmMyMEpCY25lbF9tSVBnOURocWtQZkVPbF95bS1CMGFsSUZfZlBYeUFqNVVzSl9RUXpEdUlsaVRYVldjYTNxWE5ZcTRxcHd2OHkwbWgxRWJ0TkxEQ2Uwa2c5MGRycEJPVE9nMw?oc=5",
+     "player": "Shavon Revel",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T16:23+00:00",
+   "player": "Jeremiyah Love",
+   "team": "ARI",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_17_LV_ARI",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": 100.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T16:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Jeremiyah Love: Sunday's game \"a good glimpse\" of what I can do",
+     "quote": "in his return from missing six games with an ankle injury",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiyah-love-sundays-game-a-good-glimpse-of-what-i-can-do",
+     "player": "Jeremiyah Love",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T16:23+00:00",
+   "player": "Jon Runyan Jr.",
+   "team": "NYG",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -43.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T16:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "NY Giants injury report: Jon Runyan Jr. out, Francis Mauigoa practices in full - Yahoo Sports",
+     "quote": "Jon Runyan Jr. out",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeTZsNUx6SklVNS1mUXl6WW9rQWhXR3lKblhjUzFKc2U2MF9vNGpqVDhZQUVfUzBpaTFSTjE2TU4zcW4ySV9nbFA4a3cyQlA2a2hGUEdpRnA2RWRob09fSmVKR3BIWDFQR0xIWUR3WW44TVVwZEtDVkZCUk9CZ2t5ekx1S3dhSzg?oc=5",
+     "player": "Jon Runyan Jr.",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T16:23+00:00",
+   "player": "Reggie Gilliam",
+   "team": "NE",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_17_DEN_NE",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 100.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T16:23+00:00",
+     "source": "team_sites_3",
+     "outlet": "New England Patriots",
+     "title": "Roster Analysis: Patriots place FB Reggie Gilliam on injured reserve, CB Christian Gonzalez questionable for Sunday's game vs. Jets - New England Patriots",
+     "quote": "place FB Reggie Gilliam on injured reserve",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdmdzRm96ckYzakFvYXhnM0dJbFBPMDNrbm1JWVFqUXVmZnkzVWI5Q2YtVVloazN4cWMzbWI4dmxzQTJFN21rbGlQX004ZjRLVnlIZXg1RTFFWG8td1VxRmZ2bmlVMS1ta05HX2lhM0JvZVU1RU9WanhDWFhNejljeUZqdmVUUmphRmppMTREel9JNlg1TVdYQ1lyRm1acm9iN2t4VHgxaXBCSjh4R3E1VFB6d2lrcUcxOERwQ0JQdW1CUHNOZ01YNU51ejVranN0a292cW8zSzFGWmtRd1JwNng0ZEJLVl91cThSOTVXWQ?oc=5",
+     "player": "Reggie Gilliam",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T15:23+00:00",
+   "player": "Hunter",
+   "team": "JAX",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_17_WAS_JAX",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 77.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T15:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Jags' HC Coen Gives Positive Injury Update on Hunter - Yahoo Sports",
+     "quote": "Positive Injury Update on Hunter",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2dkVW1xVGtsYmRDZ1JwOFBhTkRQcmdvRElteHJGcmtNX3UwY3M3VkRkZmR1ZE1wMS1nTnVjQTRWWlpXN3QxVkdOeGY1QUJKZy1ldHYwMVN2TFN2Z3dWMUcxWFRpSzdPX2M2dV9mOFpFTzZlX25Pc0ZGQmRLMVBVeXRIZk1QTm8?oc=5",
+     "player": "Hunter",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-28T13:23+00:00",
    "player": "Christian Elliss",
@@ -201,7 +1011,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 57.6,
-   "line_move": null,
+   "line_move": {
+    "after": 0.5,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -343,6 +1156,16 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QNmRBeGlNZnBRSEFoeVJUMkRBZnBySENoSkZSOGpYd2ZtbjBiY3B5S0RmYU9TVU5QLVp6dW9MVE5UeTl5SXRRbFE2N0xPa3BDUUszcFBOR29lMGM4dXBlNTZDUWxta3Jfc01VT3FfQ1hzODJFOUEtZzBjQXhMWFE?oc=5",
      "player": "Andrew Wingard",
      "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-28T15:23+00:00",
+     "source": "google_injury",
+     "outlet": "WyomingNews.com",
+     "title": "POKES IN THE PROS: Andrew Wingard returns from injury, leads Cards in tackles - WyomingNews.com",
+     "quote": "Andrew Wingard returns from injury, leads Cards in tackles",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPellwYW56cG5EZmJJMXh3NDVJcVV5QUM2Mml6TFZBRWdMM21hbWd6dXdrVTRVRjdCMlhZMkw1U2gtSGMyc1BTUXl5VHM0MnUyN1NvTjQycXhyVllfcVRfOFZTZ0REOUpNSlNuWlZsX0c5My1DWXVDV1h2dWVOdUVqWnVGTUxmRjZzNUFUaFR5Z0w4Y2YwdDRpdE8wcS1aVlZNU1V3cVFtYnZEN0hHQ09TWmxZVmtHVC1nQXZPMHMxeVU1ZVFYaDNOekhsT1VzRlF2UDFfV2lpRUt4QWEyN05vZkhFclN1bkN0SlNVb1hwdWFkNUlORE1zbDY3bk9BbEdLQXRqamgtbzJkaHNtbW51LThZa19ZOXM4MHh6Uk1EWQ?oc=5",
+     "player": "Andrew Wingard",
+     "signal": "returning"
     }
    ]
   },
@@ -391,6 +1214,36 @@
      "title": "Maliek Collins suffers Achilles injury in Baltimore - Yahoo Sports",
      "quote": "suffers Achilles injury",
      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbDYzOG5GaVZLT29RRko2em1BVjhSelk2N2dZNWZ5YXVWTlVKQm1pSi00cmpscWtqbldvcHlvYmFQRThEbE1yQWdPLWM4VU85SWFHdFVhTVFPT1JZRVczX1NNZy03YU8zZjktVHNqQzQxc21CR052WlBlUG0zSk11SkprbWRnYTY3dEpkamJnMjhmbXRqN0E?oc=5",
+     "player": "Maliek Collins",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T16:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Injury news: Browns DL Maliek Collins tore his Achilles in Week 16 - Yahoo Sports",
+     "quote": "tore his Achilles in Week 16",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNzB0RzVCZ0pLN2ZTZkRXX0o1WE1ZUzlVTFFVcHFtU2VibGw5cVJOemVNRW5FZ3NIUEdfUkwzVlNTNUJHYm90cXZtX0N4SlpxWV83VTBnQWFDMmVCbWJLSmpfSHdIUTJtOFF2dHpRY29RNGZ3NjBkSXhkYnMzNWg3LW51Wkh4Y25N?oc=5",
+     "player": "Maliek Collins",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T16:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:spencito.bsky.social (CLE)",
+     "title": "Maliek Collins tore his Achilles and his season is over. Just the worst possible outcome for Collins who was having another career year with",
+     "quote": "tore his Achilles and his season is over",
+     "link": "https://bsky.app/profile/spencito.bsky.social/post/3n5qheoq2ps2a",
+     "player": "Maliek Collins",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T16:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Report: Browns DT Maliek Collins tore his Achilles",
+     "quote": "tore his Achilles",
+     "link": "https://sports.yahoo.com/nfl/articles/report-browns-dt-maliek-collins-151624935.html",
      "player": "Maliek Collins",
      "signal": "out"
     }
@@ -843,6 +1696,36 @@
      "title": "Browns DT Maliek Collins Suffered Achilles Injury - NFLTradeRumors.co",
      "quote": "Browns DT Maliek Collins Suffered Achilles Injury",
      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLS1IU3RHVEkwWWtXSXhuMkxaenVfN3h6eElhS3hLVnMzVkxoclQ0aC0tQlZrMHVNVnJXTDdEWjlPZWlpV3dRTUtHMXZLM29zc0lNVE95YXVmX3g4aFMzNzc4a3B5YjRuTUJ5Ri1kVkVTX2xlSURYMVhhY3J6STc3OXl3?oc=5",
+     "player": "Maliek Collins",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T15:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Browns DT Maliek Collins tore his Achilles",
+     "quote": "tore his Achilles",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-browns-dt-maliek-collins-tore-his-achilles",
+     "player": "Maliek Collins",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T17:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Browns' Maliek Collins suffers season-ending Achilles tear with Cleveland one game back of wild card spot",
+     "quote": "tore his Achilles in Week 16 against the Ravens",
+     "link": "https://www.cbssports.com/nfl/news/browns-maliek-collins-suffers-season-ending-achilles-tear/",
+     "player": "Maliek Collins",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T20:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Cleveland Browns lose another key defensive player to injury",
+     "quote": "done for the season after suffering a torn Achilles",
+     "link": "https://sports.yahoo.com/nfl/articles/cleveland-browns-lose-another-key-192222612.html",
      "player": "Maliek Collins",
      "signal": "injured_reserve"
     }
@@ -1347,6 +2230,16 @@
      "quote": "Jon Gaines II injures ankle in Week 16",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN0c0NDFoeldBVDJ3S3hZNEt5NFJkYkNVSGNMZmZDMTk5M1p0OF93SjI1cjRta0laTGM4cV9OYlBOVVd1SmI3WFRjS1ZIT1NzcWlzdjBDa2QxaUdTRkV3WllqcjFOM0pQWDFPSGYtU1gyQWVPYjBvZ3dmbjlTQzFITjQwRHhGMDQ?oc=5",
      "player": "Jon Gaines II",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:darrenurban.bsky.social (ARI)",
+     "title": "LaFleur: Carson Beck will remain as starting QB this week. C Jon Gaines will go on IR.",
+     "quote": "C Jon Gaines will go on IR",
+     "link": "https://bsky.app/profile/darrenurban.bsky.social/post/3n5r3qe7rdc23",
+     "player": "Jon Gaines",
      "signal": "injured_reserve"
     }
    ]
@@ -2757,6 +3650,26 @@
      "title": "Sean McVay on Davante Adams not playing in Week 16 against Seahawks: 'Just wasn't ready yet' - Rams",
      "quote": "Davante Adams not playing in Week 16 against Seahawks",
      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZ0ttYXlQSTFCZEJ0Sm1Eek9BRUdjbkNWa3Y0ZkszYmF6anA0d1MwakF1dXJKZjFrVHZFbkFGbnNfY21MTTlRbEkxZVNEdW42OXlGNThHemlEYXljX0p2Q29lcTVVQXBhODNNa0lreW1FZmRfQ1ZuLWQ3b0k1UjdMZ1FhaFJNeHRXRC1iS2xxYmNvNzZOLTNsRzhFZVhtQkJxdUQzY0ZpcWc3MEFZYlFSOEdZR2EybV9aMVNpX2kwRHY?oc=5",
+     "player": "Davante Adams",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T21:23+00:00",
+     "source": "yahoo",
+     "outlet": "LA Times",
+     "title": "Rams need three things to happen Sunday to keep their playoff hopes alive",
+     "quote": "Davante Adams likely will not play in Sunday's game against Tampa Bay",
+     "link": "https://sports.yahoo.com/nfl/articles/rams-three-things-happen-sunday-204128666.html",
+     "player": "Davante Adams",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T21:23+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Davante Adams injury update: Sean McVay gives Week 17 update on star WR vs. Buccaneers",
+     "quote": "has not played since Week 6",
+     "link": "https://www.cbssports.com/nfl/news/davante-adams-injury-update-sean-mcvay-week-17-vs-buccaneers/",
      "player": "Davante Adams",
      "signal": "out"
     }
@@ -5240,6 +6153,16 @@
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA4ZXNPZE51cHA1RGVVTDl4RjNIbXlwb3UyVGNwVGZjNlc0Ym05cG5rcWNJT3NkZHd5NGp6N3MwcVp6aDU3aEZNYWRzZ0dqelE?oc=5",
      "player": "Jeremiah Trotter Jr.",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "google_injury",
+     "outlet": "Scranton Times-Tribune",
+     "title": "Report: Eagles linebacker Jeremiah Trotter Jr. has torn ACL - Scranton Times-Tribune",
+     "quote": "Eagles linebacker Jeremiah Trotter Jr. has torn ACL",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOEJYUzFkZXQ1bDluWnUyYUdRX2owZHRqOVBNdGRkLTRPcUlYc2d3SVhDVkh3bHhnMGtxT0c5RmxRNXR4NmtMU01qNWJ6Ty1CSzlvRDlBekFrM1JmdV9QOHp3Y0xjbkp5c1diR3Foc0JiRlg3dU5GWWd5SXFuTm9tQ2dfbEY5SlFTcmEtMU1uT0R5V05yVllGbjRMUWRCM0NZ?oc=5",
+     "player": "Jeremiah Trotter Jr.",
+     "signal": "out"
     }
    ]
   },
@@ -5306,6 +6229,16 @@
      "title": "Eagles start Tanner McKee at QB vs Texans after Joe Milton ruled out for season - \u61c2\u7403\u5e1d",
      "quote": "Eagles start Tanner McKee at QB vs Texans",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oY3JhdjhnYjVadThrbDJ2VXRSb0NvTVN3TGxubk1QdDJWWXRZdDUtOGRXMHotWi1vSzVnWVdBaG1EU3djYmhJRlRqUWhoZm8?oc=5",
+     "player": "Tanner McKee",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-28T22:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Nick Sirianni says Tanner McKee will be Eagles\u2019 starting quarterback against 49ers but Cole Payton could also play",
+     "quote": "Tanner McKee will be Eagles' starting quarterback against 49ers",
+     "link": "https://sports.yahoo.com/nfl/articles/nick-sirianni-says-tanner-mckee-210911080.html",
      "player": "Tanner McKee",
      "signal": "will_start"
     }
