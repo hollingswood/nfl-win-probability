@@ -1,20 +1,20 @@
 {
- "generated_at": "2026-12-28T23:22+00:00",
- "signals": 28060,
- "units": 7016,
+ "generated_at": "2026-12-29T00:22+00:00",
+ "signals": 28071,
+ "units": 7021,
  "skipped": {
   "team_unclear": 622,
   "no_game": 595,
   "not_game_week": 2281
  },
  "roster_check": {
-  "match": 26366,
+  "match": 26377,
   "team_mismatch": 1034,
   "not_found": 655,
   "ambiguous": 5
  },
  "graded": 3397,
- "pending": 99,
+ "pending": 102,
  "overall": {
   "n": 3397,
   "correct": 2794,
@@ -72,7 +72,7 @@
   "n": 327,
   "correct": 238,
   "pct": 72.8,
-  "pending": 22
+  "pending": 23
  },
  "official_report_agreement": {
   "n": 2922,
@@ -80,17 +80,92 @@
   "pct": 72.5
  },
  "lead_vs_report_hours": {
-  "n": 3496,
+  "n": 3499,
   "median": 21.2,
   "share_before_report": 62.2
  },
  "qb_line_move_6h": {
-  "n": 664,
+  "n": 665,
   "avg_abs_after": 0.53,
   "avg_abs_before": 0.34,
   "avg_after_negative_signals": -0.26
  },
  "rows": [
+  {
+   "seen_at": "2026-12-28T23:25+00:00",
+   "player": "Ben Sauls",
+   "team": "NYG",
+   "signal": "will_start",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": -50.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T23:25+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Ben Sauls will kick again Monday night in Detroit, while ex-Jets cornerback Jarvis Brownlee Jr. gives the Giants emergency depth at their th",
+     "quote": "Ben Sauls will kick again Monday night in Detroit",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n5rbyc7s2x2c",
+     "player": "Ben Sauls",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T23:25+00:00",
+   "player": "Jarvis Brownlee Jr.",
+   "team": "NYG",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 0.85,
+   "lead_vs_report_h": -50.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T23:25+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:patriciatraina.bsky.social (NYG)",
+     "title": "Ben Sauls will kick again Monday night in Detroit, while ex-Jets cornerback Jarvis Brownlee Jr. gives the Giants emergency depth at their th",
+     "quote": "ex-Jets cornerback Jarvis Brownlee Jr. gives the Giants emergency depth",
+     "link": "https://bsky.app/profile/patriciatraina.bsky.social/post/3n5rbyc7s2x2c",
+     "player": "Jarvis Brownlee Jr.",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-28T23:25+00:00",
+   "player": "Luke Schoonmaker",
+   "team": "DAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_NYG_DAL",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 93.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-28T23:25+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Cowboys TE Luke Schoonmaker has high-ankle sprain",
+     "quote": "Cowboys tight end Luke Schoonmaker's season, and likely his career in Dallas, is finished",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-te-luke-schoonmaker-has-high-ankle-sprain",
+     "player": "Luke Schoonmaker",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-28T22:23+00:00",
    "player": "Malik Willis",
@@ -168,6 +243,16 @@
      "title": "Carson Beck will start at QB for Cardinals in Week 17",
      "quote": "Carson Beck will start at QB for Cardinals in Week 17",
      "link": "https://sports.yahoo.com/nfl/articles/carson-beck-start-qb-cardinals-215433268.html",
+     "player": "Carson Beck",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-28T23:25+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Sports",
+     "title": "Carson Beck will start at QB for Cardinals in Week 17 - NBC Sports",
+     "quote": "Carson Beck will start at QB for Cardinals in Week 17",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY0tkeTRaRW1vUWkxb2xRSFJsWmNHRHpXX2ZMLUJtY1RWb0RRNC04dTIxVDBPbEVpaWxVY3VRWjVqeU1pbGRPZ2dZaUtKZUpWbUZFcFNheVd1UkMyX3N5OWRNUnZSekxSQmtpeHR0RXVCNmxBbmQycTB5dkF2NG0yN05CV25iOWY2RDFkdWxhdkxmaWZqaEZWMzh3X3RDT2ZTblV4Q3NyTExPeGE5dVRhVklzajA1Zw?oc=5",
      "player": "Carson Beck",
      "signal": "will_start"
     }
@@ -571,7 +656,7 @@
    "certainty": 0.75,
    "lead_vs_report_h": 97.6,
    "verdict": "pending",
-   "in_rule_population": false,
+   "in_rule_population": true,
    "evidence": [
     {
      "seen_at": "2026-12-28T19:24+00:00",
@@ -620,6 +705,16 @@
      "title": "Dolphins shutting down quarterback Malik Willis, who needs surgery, AP source says - Newsday",
      "quote": "shutting down quarterback Malik Willis, who needs surgery",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tRk5ld0dxSVc2cEdRckdBalJHZzJDWEtiUVRKX1NaYmpWNTNJT0NFTm9vVzVUaEpfZkpiQWtMZ1ZBdHExYVY5Vnp5eWpwaS1yUEhNbTBhUEJrLW9rTFF4SFIwY3JDam12cDVCNi1zV2ZhbHBLX1hMVlZEd0M?oc=5",
+     "player": "Malik Willis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-28T23:25+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Dolphins' Malik Willis will reportedly undergo core muscle surgery as Miami closes in on No. 1 draft pick",
+     "quote": "Malik Willis will reportedly undergo core muscle surgery",
+     "link": "https://www.cbssports.com/nfl/news/dolphins-malik-willis-core-muscle-surgery-miami-closes-in-on-no-1-draft-pick/",
      "player": "Malik Willis",
      "signal": "out"
     }
@@ -1374,6 +1469,16 @@
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-expected-to-start-again-next-week",
      "player": "Daniel Jones",
      "signal": "will_start"
+    },
+    {
+     "seen_at": "2026-12-28T23:25+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Falcons Confirm QB vs. Saints after Lackluster Daniel Jones Outing - Yahoo Sports",
+     "quote": "Falcons Confirm QB vs. Saints after Lackluster Daniel Jones Outing",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTTNxLTkzRnFmenBpQXRlYks3ZG1tZlQxRHVYMk56MVJVbF84dDR0NXViZUlvS3Z5eXhLRDgtZVBtaWJ3OUYzb29WdVpxREdLRFdFUjdHSW5SSGc3Zlc0N3dSX0owNVRITjl2bld0LVVNTG5zN1VqVmx1N01ReHM2VTBDWE1jZW9K?oc=5",
+     "player": "Daniel Jones",
+     "signal": "will_start"
     }
    ]
   },
@@ -1449,6 +1554,16 @@
      "title": "Daniel Jones expected to start final two games for Falcons - Atlanta Falcons",
      "quote": "Daniel Jones expected to start final two games for Falcons",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEhsMXNmVzJsRW8xT1diaVB6akVGOHdzRURIZXpNR2tuYnJub2cydkNvem9FaUZkM1hRcXFBYlFUZGlWVkZfREVBWDFwcUF3aFB3S2tseERTVUhXWTRsNFJkbWpmSklpbmtaS3hrVWs1QWZrM2t2MlhHSDJDeGRjRjNnUUp3ejNYS3htaTR3?oc=5",
+     "player": "Daniel Jones",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-28T23:25+00:00",
+     "source": "google_qb",
+     "outlet": "ESPN Singapore",
+     "title": "Falcons QB Daniel Jones expected to start in Week 17 against Saints - ESPN Singapore",
+     "quote": "Falcons QB Daniel Jones expected to start in Week 17 against Saints",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcFV3QzVPU1JJODlqc3o1dkM4SEt4OTdZeWlxWlNpT1Y5WXhwN3g4cjR6Z3F5UjBkMGlKSW84MGNMV0dleU1OZmk3YWhPTVIyQXVfaF8zcU82b2tQVDctV1ZQSms4TDlQTVd0Znc0SjZ1dE5tN0lVakhvZzZRVkxFTHFObk5wcjhUcDNVejluSmdGN0YwODlaQWp3?oc=5",
      "player": "Daniel Jones",
      "signal": "expected_to_play"
     }
