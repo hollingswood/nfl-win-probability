@@ -1,24 +1,24 @@
 {
- "generated_at": "2026-12-29T00:22+00:00",
- "signals": 28071,
- "units": 7021,
+ "generated_at": "2026-12-29T14:51+00:00",
+ "signals": 28182,
+ "units": 7049,
  "skipped": {
   "team_unclear": 622,
   "no_game": 595,
-  "not_game_week": 2281
+  "not_game_week": 2298
  },
  "roster_check": {
-  "match": 26377,
-  "team_mismatch": 1034,
+  "match": 26485,
+  "team_mismatch": 1037,
   "not_found": 655,
   "ambiguous": 5
  },
- "graded": 3397,
- "pending": 102,
+ "graded": 3423,
+ "pending": 92,
  "overall": {
-  "n": 3397,
-  "correct": 2794,
-  "pct": 82.2
+  "n": 3423,
+  "correct": 2818,
+  "pct": 82.3
  },
  "by_signal": {
   "benched": {
@@ -32,24 +32,24 @@
    "pct": 90.6
   },
   "expected_to_play": {
-   "n": 909,
-   "correct": 701,
-   "pct": 77.1
+   "n": 915,
+   "correct": 706,
+   "pct": 77.2
   },
   "injured_reserve": {
-   "n": 439,
-   "correct": 372,
-   "pct": 84.7
+   "n": 442,
+   "correct": 375,
+   "pct": 84.8
   },
   "out": {
-   "n": 1211,
-   "correct": 1099,
+   "n": 1219,
+   "correct": 1107,
    "pct": 90.8
   },
   "returning": {
-   "n": 507,
-   "correct": 367,
-   "pct": 72.4
+   "n": 512,
+   "correct": 371,
+   "pct": 72.5
   },
   "suspended": {
    "n": 12,
@@ -57,40 +57,669 @@
    "pct": 66.7
   },
   "will_start": {
-   "n": 249,
-   "correct": 189,
-   "pct": 75.9
+   "n": 253,
+   "correct": 193,
+   "pct": 76.3
   }
  },
  "qb": {
-  "n": 404,
-  "correct": 264,
-  "pct": 65.3,
-  "pending": 24
+  "n": 405,
+  "correct": 265,
+  "pct": 65.4,
+  "pending": 27
  },
  "rule_population": {
-  "n": 327,
-  "correct": 238,
-  "pct": 72.8,
-  "pending": 23
+  "n": 328,
+  "correct": 239,
+  "pct": 72.9,
+  "pending": 24
  },
  "official_report_agreement": {
-  "n": 2922,
-  "agree": 2118,
-  "pct": 72.5
+  "n": 2945,
+  "agree": 2137,
+  "pct": 72.6
  },
  "lead_vs_report_hours": {
-  "n": 3499,
-  "median": 21.2,
-  "share_before_report": 62.2
+  "n": 3515,
+  "median": 21.6,
+  "share_before_report": 62.3
  },
  "qb_line_move_6h": {
-  "n": 665,
+  "n": 677,
   "avg_abs_after": 0.53,
-  "avg_abs_before": 0.34,
-  "avg_after_negative_signals": -0.26
+  "avg_abs_before": 0.33,
+  "avg_after_negative_signals": -0.27
  },
  "rows": [
+  {
+   "seen_at": "2026-12-29T14:23+00:00",
+   "player": "John Jenkins",
+   "team": "BAL",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_17_BAL_CIN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 30.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T14:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens place NT John Jenkins on IR, activate CB Bilhal Kone",
+     "quote": "Ravens place NT John Jenkins on IR",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-place-nt-john-jenkins-140000502.html",
+     "player": "John Jenkins",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T09:23+00:00",
+   "player": "Jahmyr Gibbs",
+   "team": "DET",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_17_DET_CHI",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 83.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T09:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Jahmyr Gibbs says he has \"a little bone bruise\" on his hip, will play Sunday vs. Bears",
+     "quote": "will play Sunday vs. Bears",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-says-he-has-a-little-bone-bruise-on-his-hip-will-play-sunday-vs-bears",
+     "player": "Jahmyr Gibbs",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T05:23+00:00",
+   "player": "De'Zhaun Stribling",
+   "team": "SF",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_17_PHI_SF",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 87.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T05:23+00:00",
+     "source": "yahoo",
+     "outlet": "USA TODAY Sports",
+     "title": "49ers injury update: Mykel Williams concussed, De&#39;Zhaun Stribling could return",
+     "quote": "could return",
+     "link": "https://sports.yahoo.com/nfl/articles/49ers-injury-mykel-williams-concussed-045719316.html",
+     "player": "De'Zhaun Stribling",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T04:42+00:00",
+   "player": "J.J. McCarthy",
+   "team": "NYG",
+   "signal": "injured_reserve",
+   "qb": true,
+   "game_id": "2026_17_NYG_DAL",
+   "roster": "match",
+   "certainty": 0.6,
+   "lead_vs_report_h": 88.3,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T04:42+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Monday Night Football: Lions hold on to defeat Giants 17-10",
+     "quote": "injured his throwing hand on the final drive",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-hold-on-to-defeat-giants-17-10",
+     "player": "J.J. McCarthy",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-29T05:23+00:00",
+     "source": "yahoo",
+     "outlet": "NY Post Sports",
+     "title": "Giants\u2019 J.J. McCarthy exits game in final seconds with concerning hand injury to end rough night",
+     "quote": "appeared to have trouble gripping the ball and left after an incompletion",
+     "link": "https://sports.yahoo.com/nfl/articles/giants-j-j-mccarthy-exits-050014262.html",
+     "player": "J.J. McCarthy",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T04:42+00:00",
+   "player": "Nate Wiggins",
+   "team": "BAL",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_17_BAL_CIN",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": 40.3,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T04:42+00:00",
+     "source": "team_sites_1",
+     "outlet": "Baltimore Ravens",
+     "title": "Several Key Ravens Miss Monday\u2019s Walkthrough, But Nate Wiggins Returns - Baltimore Ravens",
+     "quote": "Nate Wiggins Returns",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTU12a3pEczUyZzhMemZKQXhfLTl1VGcyeE9lTEFSX00xYWFfMS0ySVYzdGEyWnU5NGhJVTdxN0NQZnloazdYcXYzVlZXRjZFN1Nnc1I4M1VlTEJEUDFyVXJTMW56V040SGZ4SDBJYnFfNE1lcl8xX2RWUjBzaUNkUndzUmtCT1dwWjdhM1pXMUxhMmFjWXViQkExU2h2UHdXZUJQWVBONkR1eFZvV3pnR1ZpRGZYYk1WVmVOMDhfMFVOM0tI?oc=5",
+     "player": "Nate Wiggins",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T04:23+00:00",
+   "player": "Brian Branch",
+   "team": "DET",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_DET_CHI",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 88.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Lions S Brian Branch hospitalized after violent collision with Giants QB J.J. McCarthy - Yahoo Sports",
+     "quote": "hospitalized after violent collision with Giants QB J.J. McCarthy",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU1RZNkl0ZW11dFBBaW1XdFEzNFFOQjZNSUdXWVdDY1hQUXRFcHRsbWY5T1hxVWJzTXBrTHVXWEo2UEM0SENkc2FDMzc0R1I2eDFDUHZURklOeEJaWmZYMXlVVG9MZ2I2OXQ5MmNiVVNRX0xvd0RJZVZFak80NTg1em5QT2h5bUtwYmFibjIzSWN4ZG82Q29zY0hVWXREYWhSaEdxTVYtd2xlbzAxZXVwa2c3NURGemoxSTZJd29VWEJtTWM5RE9IOEF2VmtrRUV1cmVYS2J3MmZsbHRvMEFGRnNtUnk?oc=5",
+     "player": "Brian Branch",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Lions safety Brian Branch exits with concussion, back injury - ESPN",
+     "quote": "exits with concussion, back injury",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMVRMVFRlT1ZLSUxhbEc5X2lBU05keDNSaWhFYVZJaVJLS1RKMEU4Y0ZBX01lNVFBaXBSSktMRHowZVdOTkNDRTJBQkNrZjVocnVIZlI0ekE0V1Rmc29mcVNCdGJPR2prSmN6ZDFGRzc1WkNkSDBEdV9zNzU4azFTVnV4UVFyMEFaSm5wUFF1SXdYWlViemN4Vmkxa1hMY3lU?oc=5",
+     "player": "Brian Branch",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Brian Branch injury update: Lions safety hospitalized after hurting head, back vs. Giants - Yahoo Sports",
+     "quote": "hospitalized after hurting head, back vs. Giants",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFpQRUxmSFlodzBSRVNkMG5JcWRhclZBZmM2Vk1nX1dEZnhxc1RNOTVQeW1ZT3hKREppb1h2REl2eGdxMi1iYTRPM2VPR0NpVUdEVlZNTTRuNmVnTWROQ0ZBb1RuYUYyR25DSzQzdXpRaG1DQU1TSlNlbnZyLWw2QmpCY0cxak12NXRBeFFB?oc=5",
+     "player": "Brian Branch",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Lions DB Brian Branch transported to hospital for evaluation of back injury",
+     "quote": "transported to hospital for evaluation of back injury",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-db-brian-branch-transported-to-hospital-for-evaluation-of-back-injury",
+     "player": "Brian Branch",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Lions DB Brian Branch transported to hospital for evaluation of back injury",
+     "quote": "transported to hospital for evaluation of back injury",
+     "link": "https://sports.yahoo.com/nfl/articles/lions-db-brian-branch-transported-033512096.html",
+     "player": "Brian Branch",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Lions S Brian Branch hospitalized after violent collision with Giants QB J.J. McCarthy",
+     "quote": "left Monday's game in an ambulance and was taken to a Detroit hospital",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/lions-s-brian-branch-hospitalized-after-violent-collision-with-giants-qb-jj-mccarthy-033403580.html",
+     "player": "Brian Branch",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "FOX Sports",
+     "title": "Lions S Brian Branch ruled out against Giants after being evaluated for concussion, neck injury - FOX Sports",
+     "quote": "ruled out against Giants after being evaluated for concussion, neck injury",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWhLcUctVmVjYkU1dHVCdlpIV2otSWotam5fM2F4QTVua3B4bWdPQmgxVE5IdTNJX3dldVhveXBXZGd6VWtTU010N1RaY0poSW5JbVVGN2U0WFJpVEMxZnVzNzN0WlVqZDdDREJzd3JQSjgzdkx0T3ZDdGd5dVlxZ2xHYUhQOWFrTHU4NzBPeU1qZW83N1otN1NQNC1Cc0wwRUhBaFdjd2RPMS1nNHhvWk5CRERfR3pobXBkMTFGR0loeDdvRFV4aVpfc2Qydw?oc=5",
+     "player": "Brian Branch",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Lions' Brian Branch ruled out after injury on massive hit on J.J. McCarthy - Yahoo Sports",
+     "quote": "ruled out after injury on massive hit on J.J. McCarthy",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeDR2QUc5WmREeVdnSjVJTWhrTWFUQkFFRjd1eUhqQWNNdHJzOHo2VUwzdFlhcnVxRHE4VHNSM1djQ0dSdkNITE4ySC02dTV3Y0NjYXJOVXFBRi1rdDgwQzdoOTFnZHNOQUphV0ZYTUlEck9JUzdLVXgyTTBkT29NYWNPaXM0UHdya3o2VQ?oc=5",
+     "player": "Brian Branch",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T04:23+00:00",
+   "player": "Chris Hubbard",
+   "team": "DET",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_17_DET_CHI",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": 88.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:davebirkett.bsky.social (DET)",
+     "title": "Lions OL is kind of a mess right now. Hubbard came back in the third quarter, left again with his knee injury. Beachum had 2 holding penalti",
+     "quote": "left again with his knee injury",
+     "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n5rqiwytu222",
+     "player": "Chris Hubbard",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "google_context",
+     "outlet": "Yahoo Sports",
+     "title": "Lions\u2019 offensive line takes another hit after Chris Hubbard injury vs. Giants - Yahoo Sports",
+     "quote": "Chris Hubbard injury vs. Giants",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa3J1dmhwRVgxWGZnWHlaZE9jQk1lcUtmUXJRZUtCNkw1YklBbmRjdGNXLU1VNnNOWVFxRmdlZG5MdXdhLW9NUUFnbkVIeFNKQjNPQlE4b0RWUm9peUZzRS1KODJ3bDhuWG5CczBJTXNGbzlkZ2Q1aEFoblpLVEo1Y3FSbDZ2ZHloQjE2RzAyUEo?oc=5",
+     "player": "Chris Hubbard",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T04:23+00:00",
+   "player": "Brian Branch",
+   "team": "DET",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_17_DET_CHI",
+   "roster": "match",
+   "certainty": 0.5,
+   "lead_vs_report_h": 88.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T04:23+00:00",
+     "source": "google_injury",
+     "outlet": "Detroit Free Press",
+     "title": "Lions' Brian Branch gets injured during massive hit on J.J. McCarthy - Detroit Free Press",
+     "quote": "gets injured during massive hit",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1FUVHJ1WkFyQldYOVhiMi15ZGZkSlFOenBOOS15TkpoM01WeThzemxHdzJxR2I1dmpRWG5KNmlfdGN2SlBKS0c3dTc5Ni1jRFdiRlM2UTUzMC1rRnZXV2dTRkh5NnFXLTllbWtIUUhfNTBPUnNZeFQ0UUc0Y0RTbjRhb095TXJqdTdmeS1sT3NjOGphLUpIUEFvSUVkcUQ1U29IRmR1Q01OVlc5MVFNdTRaclNmVWN4ZHZVMw?oc=5",
+     "player": "Brian Branch",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T03:24+00:00",
+   "player": "Josiah Trotter",
+   "team": "TB",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_17_LA_TB",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 89.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T03:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Buccaneers rookie Josiah Trotter suffers torn ACL, days after brother Jeremiah suffers same injury - Yahoo Sports",
+     "quote": "torn ACL",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONHRURkVIVl9OWld3Y1VOcUNkNTBOc1lCSXB4c28tZlh1Vy1fQ0ZRUEtIV3hSMmtmVDFoZnI2cWxFWGVxeW5xUks4M0N0dUNSRGdpc1ZXTWYwT2wyUWNyYXFUcjJkdXRBNmdkbktINlNySFpkSXZnM0xTSUJLeDhwNmxTN0lpWVRuSlR2M091UGdhWG5URktMZnd1WHpqblpjc2pKODM4alhkRTc3Y0ZuRnFPR012Qnp5cFZrM24zTFVxY2lOQjFsWEVtVnk3SmNGbTJnMkYta1c1b0hUbm1CVURoajBSMGlpbzNDNzVPRFB4WUFMbHc?oc=5",
+     "player": "Josiah Trotter",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-29T03:24+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Buccaneers rookie Josiah Trotter suffers torn ACL, days after brother Jeremiah suffers same injury",
+     "quote": "Josiah Trotter suffers torn ACL",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-rookie-josiah-trotter-suffers-torn-acl-days-after-brother-jeremiah-suffers-same-injury-022945348.html",
+     "player": "Josiah Trotter",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T03:24+00:00",
+   "player": "Spencer Rattler",
+   "team": "NO",
+   "signal": "will_start",
+   "qb": true,
+   "game_id": "2026_17_NO_ATL",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 89.6,
+   "line_move": {
+    "after": -0.0,
+    "before": -0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T03:24+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "Saints news: Latest Tyler Shough update means Spencer Rattler will start Falcons game - ClutchPoints",
+     "quote": "Spencer Rattler will start Falcons game",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONzdFNUdlOTF4ak95V29Ba2lKTUlSaVBZRHN3TjNvSDNnRnJWQ1RXeVlLeEVuY0czMnBHYTg1dDVidUd1S2JUTmI3NnF4TjBhNUZnWndHa0FLZTRxc3RIQm5VZnVoc3FLelRWZkhLakN4NzlVVGNKc09JRGZ0Vl9hU0QyTGVOaHpnRVFvNFJucUVYQmVGSkNyQXd1ZXhnN0xjdWtKdEl2dFFNRmZvNDcyS0lJMERQdTZPVVBFZExYblFzZnFxd2RHMmMxNTY?oc=5",
+     "player": "Spencer Rattler",
+     "signal": "will_start"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T02:24+00:00",
+   "player": "Geno Smith",
+   "team": "NYJ",
+   "signal": "expected_to_play",
+   "qb": true,
+   "game_id": "2026_17_MIN_NYJ",
+   "roster": "match",
+   "certainty": 0.75,
+   "lead_vs_report_h": 90.6,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T02:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Geno Smith has a low-grade MCL sprain, not ruled out for Sunday",
+     "quote": "not ruled out for Sunday",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-geno-smith-has-a-low-grade-mcl-sprain-not-ruled-out-for-sunday",
+     "player": "Geno Smith",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-29T02:24+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Report: Geno Smith has a low-grade MCL sprain, not ruled out for Sunday",
+     "quote": "not ruled out for Sunday",
+     "link": "https://sports.yahoo.com/nfl/articles/report-geno-smith-low-grade-014159291.html",
+     "player": "Geno Smith",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-29T12:24+00:00",
+     "source": "google_qb",
+     "outlet": "NBC Sports",
+     "title": "Aaron Glenn: Geno Smith will start if he\u2019s healthy enough to play - NBC Sports",
+     "quote": "Geno Smith will start if he's healthy enough to play",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWlDS1ZZYUFWazJiWUFzYkgtNVlsVkhGWTlIMFlWdEQ2X0NiN21OV0IzYkhLMWNwaHg5TlBmdEt6NUpWZldac0ticmREXzJvdU41c2hYYjV4Q2Ztb2pHbm15Q0huTTZtQ051Vko1YU9KWVpZeHhVckxuZTdnem9INkRxVEJqVkFDbDhvSkwwcmJSU3FiUzc2RFdiTFp1aF8wLUxnZ001UmxoMkZCcFgwM2F4djVoSkQ1ZmlKcFZPOGlST3c?oc=5",
+     "player": "Geno Smith",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T01:23+00:00",
+   "player": "Jaxson Dart",
+   "team": "NYG",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_NYG_DAL",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 91.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T01:23+00:00",
+     "source": "google_injury",
+     "outlet": "Pro Football Network",
+     "title": "What Happened to Jaxson Dart, and How Long Will He Be Out? Latest on Giants Star\u2019s Injury and Why He\u2019s Out for MNF in Week 16 - Pro Football Network",
+     "quote": "out for MNF in Week 16",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOemtuaHdRRmdTXzQ5U0xUSVhDUXE3NVIwVVkxYkRqNzZHZ21lakNpOUJiTU5lMExnTTFpdEdhQ2R2cUkxX2JRVXdtYXJZZ3ljT1RFRTJPdlZCSmU4MXhCOFFrN0thQW9IN2VkS0pRcUQ4VjV6ai1BbURxZTBYRFR1LVk3U0tlcWZS?oc=5",
+     "player": "Jaxson Dart",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T01:23+00:00",
+   "player": "Amon-Ra St. Brown",
+   "team": "DET",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_17_DET_CHI",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": 91.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T01:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Lions WR Amon-Ra St. Brown active for MNF despite broken rib - ESPN",
+     "quote": "active for MNF despite broken rib",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaG1KaHN2ckFmUTVtTGVVLWFVN0tnYkpkcEdZNGlEOC1Pc05sTHFGLUVBa3pENldORG8yTG9JdkhCeEppdXdWZG53YlIxZk9fN3dlNzZxSWd1RjNZd0Rjb1I5cUFEZm9MLXJUY0VVem1KbzFiazFYTHVoWnJhT1pEZ2Z6TFJXcmllaVNnOW11ZWtJcDlNMm5J?oc=5",
+     "player": "Amon-Ra St. Brown",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-29T02:24+00:00",
+     "source": "google_injury",
+     "outlet": "FOX Sports",
+     "title": "Lions receiver Amon-Ra St. Brown active against Giants, choosing to play with a broken rib - FOX Sports",
+     "quote": "active against Giants, choosing to play with a broken rib",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWEtsbnZWRFBnREpUS1JwUzhaR1hFYURLdHFkUWZIeHA0UXg2YU5Rd1o0djVKTGwyclJLVHNBTnJLV0JscjZkbktaNFB2UlZaZWpRUEUzRlduODR3dDF3MG8waUJKQXVWTUNFVkROT1ozcjZtSkdraFBMZkh1RGEzZXRSMURLZktUNnFfRXQzeGRndmoybTJYT2x2bnlBWU5yS0F3cmNPYzRpRjFKR0drdG5qNWFCR1h3VGxGWkstM1dROHM2?oc=5",
+     "player": "Amon-Ra St. Brown",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-29T08:23+00:00",
+     "source": "bluesky",
+     "outlet": "bsky:detroitfootball.net (DET)",
+     "title": "Buzz is up: St. Brown on getting cleared to play, Gibbs and Branch injury updates, tackles eager to fix mistakes, Fox's pressure-packed pinn",
+     "quote": "St. Brown on getting cleared to play",
+     "link": "https://bsky.app/profile/detroitfootball.net/post/3n5s766opuo2z",
+     "player": "Amon-Ra St. Brown",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T00:25+00:00",
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_17_BAL_CIN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 44.6,
+   "line_move": {
+    "after": -0.5,
+    "before": -0.5
+   },
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T00:25+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Ravens shut down Lamar Jackson for season as QB faces uncertain future in Baltimore",
+     "quote": "Ravens shut down Lamar Jackson for season",
+     "link": "https://www.cbssports.com/nfl/news/ravens-shut-down-lamar-jackson-for-season-qb-2026/",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T00:25+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Ravens coach Jesse Minter confirms that Lamar Jackson won&#39;t play again this season",
+     "quote": "Ravens coach Jesse Minter confirms that Lamar Jackson won't play again this season",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/ravens-coach-jesse-minter-confirms-that-lamar-jackson-wont-play-again-this-season-000048059.html",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T01:23+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Ravens confirm Lamar Jackson won&#39;t play again this season as focus shifts to QB&#39;s future with team",
+     "quote": "won't play again this season",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/ravens-confirm-lamar-jackson-wont-play-again-this-season-as-focus-shifts-to-qbs-future-with-team-002337545.html",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T02:24+00:00",
+     "source": "google_injury",
+     "outlet": "Sportsnet.ca",
+     "title": "Lamar Jackson won't return this season, Ravens coach says - Sportsnet.ca",
+     "quote": "won't return this season",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmRZMTdsQ21KYW9PWmFIVzlZOUtpQzFPeXZOOWp1UlhpXzJOVHRkRml2NWNXMTRmM0g3Y2d4eGMyamNGMXpRQVVFRXJoZGRPUVZFOU1FbHdIYzQ2YVNEYjlqcVQtdTNScFNHZ1RsTGZaZnVrQ0hJOVBRd3psZWxDVmxVY3R4UmF3bkFMQ0xIVU5jOWNkamtfLQ?oc=5",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T03:24+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Jesse Minter confirms Lamar Jackson will not return this season",
+     "quote": "will not return this season",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-confirms-lamar-jackson-will-not-return-this-season",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T03:24+00:00",
+     "source": "yahoo",
+     "outlet": "ProFootball Talk on NBC Sports",
+     "title": "Jesse Minter confirms Lamar Jackson will not return this season",
+     "quote": "will not return this season",
+     "link": "https://sports.yahoo.com/nfl/articles/jesse-minter-confirms-lamar-jackson-022938808.html",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T03:24+00:00",
+     "source": "google_injury",
+     "outlet": "The New York Times",
+     "title": "Ravens shut down Lamar Jackson due to injury amid contract negotiations - The Athletic - The New York Times",
+     "quote": "Ravens shut down Lamar Jackson due to injury",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGJzOEJxckcyV003bzcta0JUajZiWkFtQ0RlWGFBdmoxTFZDcG1jUllqbnEzUExJSmp2R3MzOTlxRFBuMlBVOTNsR19WeXVOemJvcVAtMUgtbllERnVBcF95NExhdENmZFNIbV9TMVVnc3RudkV2VmUza3FyMVZFXzU4d2NkMUp4c0UxUzFRQVhhbXFPZlVHdUIxdldvbV9NeFhTTFdR?oc=5",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T11:24+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens officially shut down Lamar Jackson rest of 2026 season",
+     "quote": "Ravens officially shut down Lamar Jackson rest of 2026 season",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-officially-shut-down-lamar-110000912.html",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T00:25+00:00",
+   "player": "Von Miller",
+   "team": "NYG",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -51.4,
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T00:25+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Monday Night Football: Lions WR Amon-Ra St. Brown, Giants OLB Von Miller are active",
+     "quote": "Lions WR Amon-Ra St. Brown, Giants OLB Von Miller are active",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-wr-amon-ra-st-brown-giants-olb-von-miller-are-active",
+     "player": "Von Miller",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2026-12-29T00:25+00:00",
+   "player": "Isaac TeSlaa",
+   "team": "DET",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_16_NYG_DET",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -51.4,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2026-12-29T00:25+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Lions inactives:\u00a0Amon-Ra St. Brown IN, Isaac TeSlaa OUT vs. Giants",
+     "quote": "Isaac TeSlaa OUT vs. Giants",
+     "link": "https://sports.yahoo.com/nfl/articles/lions-inactives-amon-ra-st-234909857.html",
+     "player": "Isaac TeSlaa",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-28T23:25+00:00",
    "player": "Ben Sauls",
@@ -101,7 +730,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -50.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -126,7 +758,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": -50.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -176,7 +811,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 94.6,
-   "line_move": null,
+   "line_move": {
+    "after": -1.25,
+    "before": -0.5
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -212,7 +850,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 94.6,
-   "line_move": null,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.5
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -288,6 +929,16 @@
      "title": "Ravens activate CB Bilhal Kone from injured reserve",
      "quote": "Ravens activate CB Bilhal Kone from injured reserve",
      "link": "https://sports.yahoo.com/nfl/articles/ravens-activate-cb-bilhal-kone-213706328.html",
+     "player": "Bilhal Kone",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2026-12-29T14:23+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens place NT John Jenkins on IR, activate CB Bilhal Kone",
+     "quote": "activate CB Bilhal Kone... in line to finally make his NFL debut on Thursday against the Bengals",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-place-nt-john-jenkins-140000502.html",
      "player": "Bilhal Kone",
      "signal": "returning"
     }
@@ -383,7 +1034,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 96.6,
-   "line_move": null,
+   "line_move": {
+    "after": -0.0,
+    "before": -0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -394,6 +1048,16 @@
      "title": "Tyler Shough will not return in Week 17, not ruled out for season finale",
      "quote": "will not return in Week 17",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-will-not-return-in-week-17-not-ruled-out-for-season-finale",
+     "player": "Tyler Shough",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T03:24+00:00",
+     "source": "google_injury",
+     "outlet": "ClutchPoints",
+     "title": "Saints news: Latest Tyler Shough update means Spencer Rattler will start Falcons game - ClutchPoints",
+     "quote": "Latest Tyler Shough update means Spencer Rattler will start",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONzdFNUdlOTF4ak95V29Ba2lKTUlSaVBZRHN3TjNvSDNnRnJWQ1RXeVlLeEVuY0czMnBHYTg1dDVidUd1S2JUTmI3NnF4TjBhNUZnWndHa0FLZTRxc3RIQm5VZnVoc3FLelRWZkhLakN4NzlVVGNKc09JRGZ0Vl9hU0QyTGVOaHpnRVFvNFJucUVYQmVGSkNyQXd1ZXhnN0xjdWtKdEl2dFFNRmZvNDcyS0lJMERQdTZPVVBFZExYblFzZnFxd2RHMmMxNTY?oc=5",
      "player": "Tyler Shough",
      "signal": "out"
     }
@@ -479,7 +1143,10 @@
    "roster": "team_mismatch",
    "certainty": 0.7,
    "lead_vs_report_h": 96.6,
-   "line_move": null,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": false,
    "evidence": [
@@ -607,6 +1274,16 @@
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGRPWFBsLXZPTDVSVEpsNmphNGd0cnZSVW16R3o2SFJ5a1dXb3IwNmxOODdfaXpKRi1XVVUzSXU5a1Z0Q2RadmQ3dE1QTWhyQmNPQjBCY241bFczUmhwbUh3UUNDZGpMMGNRWU1LemtQYmt4UkVvNndtZFBDTFl5TUM4SHRVRncyNGJXQzRCSWNlWDNBQ3FhTFN2X0JHN1hhUlNrZGh5SGs5bW8zRWVXTjB4YUs?oc=5",
      "player": "DJ Moore",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2026-12-29T00:25+00:00",
+     "source": "google_injury",
+     "outlet": "NBC Sports",
+     "title": "Brady: \u2018All good news\u2019 on DJ Moore\u2019s knee injury - NBC Sports",
+     "quote": "'All good news' on DJ Moore's knee injury",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUzl1Ry1MUnpzbzNIWGt4aDg2R2EtSVBiMmpoQTh6dGNXV2FVNVJ2WV95blpVMDVPektLMEZtUUdPbDJvaV9iS1JLUTJpdThSeFM1eEkwZ25VV0Z5VHdHZ1E5ekVUTTE1MmI0ZjVuT3o5c3Jka08yZDIxeV96YkxRTHZidWotZjk4OUI5dW90ZEg3RFhIMWd1WVdHeEc3NzRwMEFTa0FmcEIzOXFqRlB3?oc=5",
+     "player": "DJ Moore",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -717,6 +1394,26 @@
      "link": "https://www.cbssports.com/nfl/news/dolphins-malik-willis-core-muscle-surgery-miami-closes-in-on-no-1-draft-pick/",
      "player": "Malik Willis",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T00:25+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Dolphins\u2019 Malik Willis gets official season-ending injury update - Yahoo Sports",
+     "quote": "season-ending injury update",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYm9KWkFVTkowM0pBeUFBa0FGVjJfLWtwbnZiWkthR3RpWnFkTlRFSW1KQl9FUUFzalNwdzNiNnhoLTdXSDN2NHBlZnVuUzJPVzM2aTk4LUFQZlVUMk5KNjZuWGU2Rlo4T0pMdmVBOVpiRU96T190bE81M0JkOTZweDlpS1lqMlVWTmQ2OFk5VnFpQQ?oc=5",
+     "player": "Malik Willis",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T00:25+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Dolphins QB Malik Willis reportedly will have core muscle surgery, miss remainder of the season - Yahoo Sports",
+     "quote": "will have core muscle surgery, miss remainder of the season",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaHZ5VkZMT0FkeWE0Q2E5NGt4ZDRSbkY2Z1B2aVhibFlDYnlpbXpFek5pc3IxSGNzWlFNQmNicTdXMlZ3Slg5bVF5a1hYNFhkdC01Wnl0aHZmNjlUU2QtWGdnSGlOU3Z0cmdxZmdablhKX3EwVHZiSVJTbV9oNnFIVUNpbEJoRnRrV251TmM5d3pEcDhqMGFzNHNrZnBZV1ZCSXN2SEs5QkFYUC16VF9VY2IyQXo4dERHVGdwTHcxRS1SS0dVMVdsV2ExN2lEOE53aG9MNTZLVWJuWDNsRUYxS21aTE9XU3YtdVpRdGtKcXRWQQ?oc=5",
+     "player": "Malik Willis",
+     "signal": "out"
     }
    ]
   },
@@ -755,7 +1452,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 98.6,
-   "line_move": null,
+   "line_move": {
+    "after": 0.0,
+    "before": 0.0
+   },
    "verdict": "pending",
    "in_rule_population": true,
    "evidence": [
@@ -776,6 +1476,16 @@
      "title": "News story: QB Drake Maye won't practice this week, per Mike Vrabel, while starting LB/leading tackler Christian Elliss is in concussion pro",
      "quote": "QB Drake Maye won't practice this week, per Mike Vrabel, while starting LB/leading tackler Christian Elliss is in concussion protocol. Patriots' Drake Maye to remain out vs. Broncos",
      "link": "https://bsky.app/profile/mikereiss.bsky.social/post/3n5qr43adx226",
+     "player": "Drake Maye",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T03:24+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Patriots' Drake Maye to remain out vs. Broncos but could return for season finale - ESPN",
+     "quote": "Patriots' Drake Maye to remain out vs. Broncos",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN0k1eTFpaDJncXpFM2pRM0pPSUczQ09yYUhhVFB1ejBCM3h2VFlGcERWdGNMLXg3ZzRUdkN3QmI3WTIycHNERC1lSkVlV2N3UGdGV2hTTm55c001YVRqWlU3bzlmdkZCckxlanR1bkd3N181TzNNVmU0NTR6bkF4a0pfNEEzS3NCZi15S3dsUFVKWERkTFJSLXdUVEh3RTE1QXc?oc=5",
      "player": "Drake Maye",
      "signal": "out"
     }
@@ -858,6 +1568,26 @@
      "link": "https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-breakout-rookie-josiah-trotter-carted-off-with-non-contact-injury--3-days-after-his-brother-also-was-carted-off-with-injury-163252679.html",
      "player": "Josiah Trotter",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T02:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Buccaneers breakout rookie Josiah Trotter carted off with injury \u2014 3 days after his brother was also carted off; both have torn ACLs - Yahoo Sports",
+     "quote": "torn ACLs",
+     "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaW1KNHdUSDhub1J2NEhueHlNTHF6bE0xT2cyQkVSdHBTUS1fQ3NnbjNvbjg1RE1Zb0hPSVhJN1FlbDdQYjZGbElza3AwT0VyY19xaGVzS3ludEVmZjRuT1J2Tmt0WFo3MENUOXlDMnVJY3dZMFo2bFJ5cjZTWno2OUF5QWE5OXBwcUtKVkZ0MGFEQmxlUVRMYmFSZDZlWm9lc0V6MkhPOUpXSV9wc19ITUpvcTNISWNXZWt0ZXBtV1UwdnlfZkprNlBSNkNGSThhSWdYV2VaM3hCSGdQVUFaTzZpQWtuajFJV2NxdGFJazZJLVJhNWNHOWRVV1ZVZDVMdHpxMk5mekduOV9ISUFlR3R5QUhjT0ZleVJKamtIX2VaQQ?oc=5",
+     "player": "Josiah Trotter",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T02:24+00:00",
+     "source": "yahoo",
+     "outlet": "Yahoo Sports",
+     "title": "Buccaneers rookie Josiah Trotter suffers torn ACL, 3 days after brother Jeremiah suffers same injury",
+     "quote": "torn ACL",
+     "link": "https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-rookie-josiah-trotter-suffers-torn-acl-3-days-after-brother-jeremiah-suffers-same-injury-014322453.html",
+     "player": "Josiah Trotter",
+     "signal": "out"
     }
    ]
   },
@@ -931,7 +1661,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -43.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1146,6 +1879,16 @@
      "quote": "carted with left ankle injury",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVE0a20wVHJicmJYcFBNM1NmZFNnWTBQTmRLSHRWbUFWZllTMWxTa3p5T1kwdVhPQjVRdU5nSlgyTVM2c2tXTTk5cmlVY0swN014X1YzalhjUHdaUGV4VVpuMG9idXZwaGJTallraUdvMFFZb3lKdG9BemQtNDNmdi1XUURkXzFiYjhmb25fR0p0dUdDd3A0M2lDSUIzTDlOejM2SEw2QUtfX3lCZ05NYlVudjVtZw?oc=5",
      "player": "Shavon Revel",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2026-12-29T02:24+00:00",
+     "source": "google_injury",
+     "outlet": "Bleacher Report",
+     "title": "Cowboys CB Suffers Dislocated Ankle Injury, Latest News on Shavon Revel Jr.'s Recovery - Bleacher Report",
+     "quote": "Dislocated Ankle Injury",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNN0pZQ1RoZkxEaU03Y0pUQ0E0UVZpQ2x4cndTckgwb0J2MnNRMDVyVE4yV3JOd25UR01rcERON0dCOHhURVdNRHI5QjVjbHQ0UzJVLW9PMTVOakhybE9UUF9SdFVZWUdMbzhmaUY1TzRhR3oxNi1ZX215R2Fra3VJbmhURGgwV0M4dnJkd0pHQ2tSNmJybUFBS01aVm5RU2pZSTlaZmVxbUd2REVacDF3MWFuRkdCNmpKUTluSHZFUEQ2ODQ?oc=5",
+     "player": "Shavon Revel Jr.",
      "signal": "injured_reserve"
     }
    ]
@@ -1579,7 +2322,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": -26.5,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1654,6 +2400,16 @@
      "title": "Steelers QB Drew Allar debuts as Will Howard is benched quickly - Yahoo",
      "quote": "Will Howard is benched quickly",
      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZlJnbVB4T04ybXpXSE9Ncko4cDZjUjlCSDkySEJMblNfZU5ZeHJHUXB5bFpjb2JKdVhCN3hiclJwV3B1OG1VR09CUEtpRDV6UERmMzhYaHVGd2xPbXNjR0thNEgxSlhVOW9yY1BOSlNCazVtMlZZZGJabkIyTlZ2XzRQNA?oc=5",
+     "player": "Will Howard",
+     "signal": "benched"
+    },
+    {
+     "seen_at": "2026-12-29T01:23+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Steelers QB Will Howard made his NFL debut and threw four interceptions, and now he's being relegated to the bench once more - Yahoo Sports",
+     "quote": "being relegated to the bench once more",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0NPTEZxdGxMS1pjWElUZWFHYzJDeTU2dzVPeWVDVWhQSzdRb2UxTVFEbHR1dGxwT2p0YUpfOUFqRDdwOTJGS0RPV04zNExnN3lkcWR0a3VZdlJnVUtXcUFLUEJERm9QbUtIMy1KMkdzeDJrVFdqMlBSdkVDblJlZF9hekF1eEE?oc=5",
      "player": "Will Howard",
      "signal": "benched"
     }
@@ -2412,7 +3168,10 @@
     "after": -0.0,
     "before": -0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -2779,7 +3538,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": -10.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3220,7 +3982,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -1.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3273,7 +4038,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -1.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4052,7 +4820,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 5.5,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4077,7 +4848,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 6.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6278,6 +7052,16 @@
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOEJYUzFkZXQ1bDluWnUyYUdRX2owZHRqOVBNdGRkLTRPcUlYc2d3SVhDVkh3bHhnMGtxT0c5RmxRNXR4NmtMU01qNWJ6Ty1CSzlvRDlBekFrM1JmdV9QOHp3Y0xjbkp5c1diR3Foc0JiRlg3dU5GWWd5SXFuTm9tQ2dfbEY5SlFTcmEtMU1uT0R5V05yVllGbjRMUWRCM0NZ?oc=5",
      "player": "Jeremiah Trotter Jr.",
      "signal": "out"
+    },
+    {
+     "seen_at": "2026-12-29T00:25+00:00",
+     "source": "google_injury",
+     "outlet": "The Citizens' Voice",
+     "title": "Report: Eagles linebacker Jeremiah Trotter Jr. has torn ACL - The Citizens' Voice",
+     "quote": "Eagles linebacker Jeremiah Trotter Jr. has torn ACL",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYjVFUFpNM1M2MHhzeHp4bTEwcHJBUjJkc2RuQWdXWk5xRGpBbXowSm9OcW9JakdfaGNtV2JZOFIzcWs5UFBLTm9iNHg3UHd2Q3prekF3b3V6TG05Wm5TNDRtQUcta3paWGpTQzd4TUdhNDlSV1N4cGNGandURVhaZ1o1c291a1FfWlpEUXZqVmd4dGEtVUVnLXEyZlY?oc=5",
+     "player": "Jeremiah Trotter Jr.",
+     "signal": "out"
     }
    ]
   },
@@ -8185,7 +8969,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 70.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8838,7 +9625,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 75.0,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -8989,7 +9779,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 76.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9242,7 +10035,10 @@
    "roster": "match",
    "certainty": 0.75,
    "lead_vs_report_h": 87.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9585,7 +10381,10 @@
    "roster": "match",
    "certainty": 0.6,
    "lead_vs_report_h": 97.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -9998,7 +10797,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 102.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -10079,7 +10881,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 110.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -11806,7 +12611,10 @@
    "roster": "match",
    "certainty": 0.5,
    "lead_vs_report_h": 124.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12097,7 +12905,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 128.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12122,7 +12933,10 @@
    "roster": "match",
    "certainty": 0.65,
    "lead_vs_report_h": 128.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": "Questionable",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12347,7 +13161,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 138.5,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12372,7 +13189,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 138.9,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12397,7 +13217,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 138.9,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -12524,7 +13347,10 @@
    "roster": "match",
    "certainty": 0.9,
    "lead_vs_report_h": 140.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -151792,9 +152618,9 @@
   "reasons": [
    "precision 73% (needs >= 95%)"
   ],
-  "n": 327,
-  "correct": 238,
-  "precision": 0.7278,
+  "n": 328,
+  "correct": 239,
+  "precision": 0.7287,
   "rules_version": 1,
   "min_n": 25,
   "min_precision": 0.95
