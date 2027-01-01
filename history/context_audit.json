@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-01T00:31+00:00",
+ "generated_at": "2027-01-01T15:03+00:00",
  "rules_version": 1,
- "items": 827,
+ "items": 830,
  "categories": {
   "coach_fired_or_hired": {
    "items": 4,
@@ -15,22 +15,22 @@
   },
   "contract_holdout": {
    "items": 3,
-   "graded": 2,
-   "cover_rate_vs_close": 0.5,
-   "cover_p": 0.5,
-   "with_line_move": 2,
-   "avg_line_move_toward": -1.0,
-   "move_p": 0.8413,
+   "graded": 3,
+   "cover_rate_vs_close": 0.333,
+   "cover_p": 0.7181,
+   "with_line_move": 3,
+   "avg_line_move_toward": 0.33,
+   "move_p": 0.4093,
    "candidate": false
   },
   "illness_outbreak": {
-   "items": 59,
-   "graded": 49,
-   "cover_rate_vs_close": 0.51,
-   "cover_p": 0.4432,
-   "with_line_move": 51,
-   "avg_line_move_toward": 0.14,
-   "move_p": 0.1011,
+   "items": 60,
+   "graded": 50,
+   "cover_rate_vs_close": 0.5,
+   "cover_p": 0.5,
+   "with_line_move": 52,
+   "avg_line_move_toward": 0.19,
+   "move_p": 0.0531,
    "candidate": false
   },
   "kicker_or_special_teams": {
@@ -44,33 +44,33 @@
    "candidate": false
   },
   "motivation_or_locker_room": {
-   "items": 54,
-   "graded": 51,
-   "cover_rate_vs_close": 0.529,
-   "cover_p": 0.3372,
-   "with_line_move": 49,
-   "avg_line_move_toward": 0.25,
-   "move_p": 0.0483,
+   "items": 55,
+   "graded": 52,
+   "cover_rate_vs_close": 0.519,
+   "cover_p": 0.3908,
+   "with_line_move": 50,
+   "avg_line_move_toward": 0.24,
+   "move_p": 0.0484,
    "candidate": false
   },
   "offensive_line_shuffle": {
    "items": 194,
-   "graded": 167,
+   "graded": 169,
    "cover_rate_vs_close": 0.509,
-   "cover_p": 0.4082,
-   "with_line_move": 171,
-   "avg_line_move_toward": 0.16,
-   "move_p": 0.1183,
+   "cover_p": 0.4087,
+   "with_line_move": 173,
+   "avg_line_move_toward": 0.18,
+   "move_p": 0.0902,
    "candidate": false
   },
   "other": {
-   "items": 294,
-   "graded": 260,
-   "cover_rate_vs_close": 0.527,
-   "cover_p": 0.1926,
-   "with_line_move": 261,
-   "avg_line_move_toward": 0.29,
-   "move_p": 0.0015,
+   "items": 295,
+   "graded": 261,
+   "cover_rate_vs_close": 0.525,
+   "cover_p": 0.2105,
+   "with_line_move": 262,
+   "avg_line_move_toward": 0.3,
+   "move_p": 0.001,
    "candidate": false
   },
   "play_caller_change": {
@@ -125,33 +125,6 @@
   }
  },
  "recent": [
-  {
-   "game_id": "2026_17_NYG_DAL",
-   "team": "NYG",
-   "category": "kicker_or_special_teams",
-   "direction": "hurts",
-   "seen": "2026-12-29T02:42+00:00",
-   "summary": "Giants have an unreliable kicking situation and cannot take future field goals for granted.",
-   "implied_side": "home"
-  },
-  {
-   "game_id": "2026_17_BAL_CIN",
-   "team": "BAL",
-   "category": "contract_holdout",
-   "direction": "hurts",
-   "seen": "2026-12-29T00:00+00:00",
-   "summary": "Lamar Jackson shut down amid contract negotiations.",
-   "implied_side": "home"
-  },
-  {
-   "game_id": "2026_17_DET_CHI",
-   "team": "DET",
-   "category": "offensive_line_shuffle",
-   "direction": "hurts",
-   "seen": "2026-12-29T03:45+00:00",
-   "summary": "Lions offensive line in disarray with multiple injuries and penalties during the game.",
-   "implied_side": "home"
-  },
   {
    "game_id": "2026_17_WAS_JAX",
    "team": "WAS",
@@ -348,7 +321,9 @@
    "direction": "hurts",
    "seen": "2026-12-31T11:15+00:00",
    "summary": "Bengals veteran guard Dalton Risner dealing with lingering knee infection at a critical time for the offensive line.",
-   "implied_side": "away"
+   "implied_side": "away",
+   "line_move_toward": 0.5,
+   "result_vs_close": "win"
   },
   {
    "game_id": "2026_17_NO_ATL",
@@ -394,6 +369,35 @@
    "seen": "2026-12-31T22:11+00:00",
    "summary": "Four Bills tight ends were downgraded Thursday, potentially forcing offensive changes.",
    "implied_side": "home"
+  },
+  {
+   "game_id": "2026_17_BAL_CIN",
+   "team": "CIN",
+   "category": "motivation_or_locker_room",
+   "direction": "helps",
+   "seen": "2027-01-01T00:08+00:00",
+   "summary": "The Bengals can clinch the AFC North division title with a win or tie over the Ravens in Week 17.",
+   "implied_side": "home",
+   "line_move_toward": 0.0,
+   "result_vs_close": "loss"
+  },
+  {
+   "game_id": "2026_17_PHI_SF",
+   "team": "SF",
+   "category": "other",
+   "direction": "hurts",
+   "seen": "2027-01-01T01:11+00:00",
+   "summary": "49ers placed pass rushing defensive end Romello Height on injured reserve.",
+   "implied_side": "away"
+  },
+  {
+   "game_id": "2026_17_DEN_NE",
+   "team": "NE",
+   "category": "illness_outbreak",
+   "direction": "hurts",
+   "seen": "2026-12-31T22:59+00:00",
+   "summary": "Rhamondre Stevenson is the sixth Patriots non-participant in injury report Thursday.",
+   "implied_side": "away"
   }
  ]
 }

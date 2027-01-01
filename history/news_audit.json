@@ -1,23 +1,23 @@
 {
- "generated_at": "2027-01-01T00:30+00:00",
- "signals": 28771,
- "units": 7281,
+ "generated_at": "2027-01-01T15:02+00:00",
+ "signals": 28828,
+ "units": 7305,
  "skipped": {
   "team_unclear": 636,
   "no_game": 595,
-  "not_game_week": 2326
+  "not_game_week": 2328
  },
  "roster_check": {
-  "match": 27043,
-  "team_mismatch": 1051,
+  "match": 27094,
+  "team_mismatch": 1057,
   "not_found": 671,
   "ambiguous": 6
  },
- "graded": 3423,
- "pending": 173,
+ "graded": 3444,
+ "pending": 162,
  "overall": {
-  "n": 3423,
-  "correct": 2818,
+  "n": 3444,
+  "correct": 2836,
   "pct": 82.3
  },
  "by_signal": {
@@ -32,24 +32,24 @@
    "pct": 90.6
   },
   "expected_to_play": {
-   "n": 915,
-   "correct": 706,
-   "pct": 77.2
+   "n": 919,
+   "correct": 709,
+   "pct": 77.1
   },
   "injured_reserve": {
-   "n": 442,
-   "correct": 375,
-   "pct": 84.8
+   "n": 444,
+   "correct": 377,
+   "pct": 84.9
   },
   "out": {
-   "n": 1219,
-   "correct": 1107,
+   "n": 1230,
+   "correct": 1117,
    "pct": 90.8
   },
   "returning": {
-   "n": 512,
-   "correct": 371,
-   "pct": 72.5
+   "n": 515,
+   "correct": 373,
+   "pct": 72.4
   },
   "suspended": {
    "n": 12,
@@ -57,40 +57,300 @@
    "pct": 66.7
   },
   "will_start": {
-   "n": 253,
-   "correct": 193,
-   "pct": 76.3
+   "n": 254,
+   "correct": 194,
+   "pct": 76.4
   }
  },
  "qb": {
-  "n": 405,
-  "correct": 265,
-  "pct": 65.4,
-  "pending": 34
+  "n": 407,
+  "correct": 267,
+  "pct": 65.6,
+  "pending": 33
  },
  "rule_population": {
-  "n": 328,
-  "correct": 239,
-  "pct": 72.9,
-  "pending": 34
+  "n": 330,
+  "correct": 241,
+  "pct": 73.0,
+  "pending": 33
  },
  "official_report_agreement": {
-  "n": 2945,
-  "agree": 2137,
-  "pct": 72.6
+  "n": 2964,
+  "agree": 2150,
+  "pct": 72.5
  },
  "lead_vs_report_hours": {
-  "n": 3596,
+  "n": 3606,
   "median": 22.6,
   "share_before_report": 63.0
  },
  "qb_line_move_6h": {
-  "n": 690,
+  "n": 692,
   "avg_abs_after": 0.52,
   "avg_abs_before": 0.33,
   "avg_after_negative_signals": -0.27
  },
  "rows": [
+  {
+   "seen_at": "2027-01-01T10:23+00:00",
+   "player": "Nate Wiggins",
+   "team": "BAL",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_18_PIT_BAL",
+   "roster": "match",
+   "certainty": 0.8,
+   "lead_vs_report_h": 178.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T10:23+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Ravens\u2019 Nate Wiggins on crutches after suffering knee injury vs. Bengals - Yahoo Sports",
+     "quote": "on crutches after suffering knee injury vs. Bengals",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWN0d2dUVG5DNmt2NVg2cnN3cmU3TEVqZGlkUzNmN3A3X3FWWVFMRURRZTFNLWQxS1JITFZNU3pCY1JXa1E0YnB4SzJtM01CV21jNlBQSWFrdktoTEJsdlZiSzZMRk9rNmd6OG4yWFNTdXBwTV91c2VVNWtsWVhMVTZJNjhUbURyY3A4UDFOenQwcWowYkE?oc=5",
+     "player": "Nate Wiggins",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T10:23+00:00",
+   "player": "Bryan Cook",
+   "team": "CIN",
+   "signal": "injured_reserve",
+   "qb": false,
+   "game_id": "2026_18_CLE_CIN",
+   "roster": "match",
+   "certainty": 0.7,
+   "lead_vs_report_h": 178.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T10:23+00:00",
+     "source": "google_injury",
+     "outlet": "Hilton Head Island Packet",
+     "title": "Bengals DB Bryan Cook injured vs Ravens in NFL Week 17 - Hilton Head Island Packet",
+     "quote": "injured vs Ravens in NFL Week 17",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PaGtpUDhubVhuQ0xDT1RPZUFfN3BrWk0wMnptVHhOTFhrYVNUeHVUc0hnTlFYSldINUhsMjZUVXZDeHUtVHJZU3lvTUpwcE1wc2xQN2d1ZWd6VlNlZlZfZnJ3TlpTMkhm?oc=5",
+     "player": "Bryan Cook",
+     "signal": "injured_reserve"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T02:23+00:00",
+   "player": "Christian McCaffrey",
+   "team": "SF",
+   "signal": "expected_to_play",
+   "qb": false,
+   "game_id": "2026_17_PHI_SF",
+   "roster": "match",
+   "certainty": 0.3,
+   "lead_vs_report_h": 18.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T02:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Report: Christian McCaffrey is not expected to play this week",
+     "quote": "not expected to play this week",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-mccaffrey-is-not-expected-to-play-this-week",
+     "player": "Christian McCaffrey",
+     "signal": "expected_to_play"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T02:23+00:00",
+   "player": "Lamar Jackson",
+   "team": "BAL",
+   "signal": "out",
+   "qb": true,
+   "game_id": "2026_18_PIT_BAL",
+   "roster": "match",
+   "certainty": 0.95,
+   "lead_vs_report_h": 186.6,
+   "line_move": null,
+   "verdict": "pending",
+   "in_rule_population": true,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T02:23+00:00",
+     "source": "google_qb",
+     "outlet": "Pro Football Network",
+     "title": "What Happened to Lamar Jackson, and Has He Played His Final Game for the Ravens? Why the Star QB Is Out for TNF vs. Bengals in Week 17 - Pro Football Network",
+     "quote": "Out for TNF vs. Bengals in Week 17",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLVZqZ3RvdE5xZ3FvNU5ZWHV3MnFmdTdVS2phUzd0MDhxVklnQnctQXBRT1Q4Nmh2WlRSRWVKX2FaOXIyYVRhdEdnNUVFd1dMdF9jWjA4V2YxRzR0Q2hOd01YODhzRE5wVWJzZ2ZsbkNFdDZmcDBhVTdIVXRRZERWM0xvNEFqQnhSQW4yajBlMGtjb0o5ajBTZ2tLVUV4ekZJ?oc=5",
+     "player": "Lamar Jackson",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T02:23+00:00",
+   "player": "Dalton Risner",
+   "team": "CIN",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_18_CLE_CIN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": 186.6,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T02:23+00:00",
+     "source": "google_injury",
+     "outlet": "CBS Sports",
+     "title": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens - CBS Sports",
+     "quote": "ruled out vs. Ravens",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRnNtUEVickpRQ2xwNjRfSmpXNDlwQTJwb2xzeUk3RUxGZ2hvbFlxR0NpQXJMTjJuLVNTMllHZ1U3X2JMUzlxbVc5UUNKOGNUa3ozNDVXTFNDQU1Ndm55aWdZelJIbmFOSHI0azJOVGJSX2p6elZxNGhVY2lWYlJFSG5Ia3BFNERidEtjMWNKeUhld0xX?oc=5",
+     "player": "Dalton Risner",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T01:24+00:00",
+   "player": "Kenneth Walker III",
+   "team": "KC",
+   "signal": "returning",
+   "qb": false,
+   "game_id": "2026_17_KC_LAC",
+   "roster": "team_mismatch",
+   "certainty": 0.75,
+   "lead_vs_report_h": -4.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T01:24+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Seahawks-Panthers injury update: Josh Jobe downgraded, Charbonnet on track to return",
+     "quote": "Charbonnet on track to return",
+     "link": "https://sports.yahoo.com/nfl/articles/seahawks-panthers-injury-josh-jobe-002741341.html",
+     "player": "Kenneth Walker III",
+     "signal": "returning"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T01:24+00:00",
+   "player": "Brian Thomas Jr.",
+   "team": "JAX",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_WAS_JAX",
+   "roster": "team_mismatch",
+   "certainty": 1.0,
+   "lead_vs_report_h": -4.4,
+   "verdict": "pending",
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T01:24+00:00",
+     "source": "google_injury",
+     "outlet": "Fantasy Footballers Podcast",
+     "title": "Brian Thomas Jr. Ruled out for Saturday's game - Fantasy Footballers Podcast",
+     "quote": "Ruled out for Saturday's game",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOXzRwX19ia2RIM2hRRy1Uc0g4TmIwSlJRVUdsN3hOZHhzT2ZpbTktOFQyQnkxZkRWY1psLXhxTjhFRzR5WmlnWTMwOGRRTDUxZzZPVTJORFIyY3A3RWxmdi1DVTIyWmVGYUFDMGNKVzZaZHVrUjZZRVNRbVNkNXltMHlhN2t0RFBlTFkzUFVZbHlLNmQ5ZXlXcmliTQ?oc=5",
+     "player": "Brian Thomas Jr.",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T00:33+00:00",
+   "player": "Keyon Martin",
+   "team": "BAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_BAL_CIN",
+   "roster": "match",
+   "certainty": 1.0,
+   "lead_vs_report_h": -27.6,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T00:33+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens-Bengals inactives: CB Keyon Martin out, Nate Wiggins returns",
+     "quote": "CB Keyon Martin out",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-bengals-inactives-cb-keyon-000644083.html",
+     "player": "Keyon Martin",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T00:33+00:00",
+   "player": "Aeneas Peebles",
+   "team": "BAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_BAL_CIN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -27.6,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T00:33+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens-Bengals inactives: CB Keyon Martin out, Nate Wiggins returns",
+     "quote": "deactivated defensive linemen Aeneas Peebles",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-bengals-inactives-cb-keyon-000644083.html",
+     "player": "Aeneas Peebles",
+     "signal": "out"
+    }
+   ]
+  },
+  {
+   "seen_at": "2027-01-01T00:33+00:00",
+   "player": "Rayshaun Benny",
+   "team": "BAL",
+   "signal": "out",
+   "qb": false,
+   "game_id": "2026_17_BAL_CIN",
+   "roster": "match",
+   "certainty": 0.9,
+   "lead_vs_report_h": -27.6,
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
+   "in_rule_population": false,
+   "evidence": [
+    {
+     "seen_at": "2027-01-01T00:33+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens-Bengals inactives: CB Keyon Martin out, Nate Wiggins returns",
+     "quote": "deactivated defensive linemen...Rayshaun Benny",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-bengals-inactives-cb-keyon-000644083.html",
+     "player": "Rayshaun Benny",
+     "signal": "out"
+    }
+   ]
+  },
   {
    "seen_at": "2026-12-31T23:37+00:00",
    "player": "Christian McCaffrey",
@@ -111,6 +371,46 @@
      "title": "Christian McCaffrey misses practice with kidney issue, reportedly expected to miss Sunday&#39;s 49ers game vs. Eagles",
      "quote": "McCaffrey is expected to miss Sunday's game against the Philadelphia Eagles",
      "link": "https://sports.yahoo.com/nfl/breaking-news/article/christian-mccaffrey-misses-practice-with-kidney-issue-reportedly-expected-to-miss-sundays-49ers-game-vs-eagles-233218463.html",
+     "player": "Christian McCaffrey",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2027-01-01T00:33+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "49ers' Christian McCaffrey expected to miss Week 17 game against Eagles with kidney issue, per report",
+     "quote": "expected to miss Week 17 game against Eagles with kidney issue",
+     "link": "https://www.cbssports.com/nfl/news/49ers-christian-mccaffrey-to-miss-week-17-game-kidney-issue/",
+     "player": "Christian McCaffrey",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2027-01-01T01:24+00:00",
+     "source": "google_injury",
+     "outlet": "Yahoo Sports",
+     "title": "Christian McCaffrey misses practice with kidney issue, reportedly expected to miss Sunday's 49ers game vs. Eagles - Yahoo Sports",
+     "quote": "expected to miss Sunday's 49ers game",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZ2FLM3RCaWtPRDE4LWtrNDZrcnlKOXlJOUNheXFpREwyb2dpZHUtNlBUMjJOS0ZZVEhkZUN1VmdjcWhxakhjYmd0bDZSRVo0bDVEbExRZFFOYUFMbG5rcEVrS01TdkNFaGxvUTd3dC1mWTF4SWlKZ0xFVXVYel9uSWs3TVNKczZHNWI4T0JJUUdmcTdja3lFRnJ5b3gzcGNoZnJzdjBsZmJmemVsUG9UdDR3bWkwZzdpN0lPNWpQOERmNzVTTkdEWTRQTllncDl5aWkwUi02REpuNzVWeERLc3Z1anBYaUs5eDVTNUthSVBIcl9uNWJFTDJ0ODJPemJycFRtS2NUdw?oc=5",
+     "player": "Christian McCaffrey",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2027-01-01T05:23+00:00",
+     "source": "google_injury",
+     "outlet": "Sports Injury Central",
+     "title": "Christian McCaffrey Injury Update: 49ers RB Expected to Miss Week 17 With Kidney Issue - Sports Injury Central",
+     "quote": "Expected to Miss Week 17 With Kidney Issue",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORDN1emYyek5wNjJvdEU2T3VObVoxQ1RMb0NSMnpXZkFWeVZJS3JGalFwWXRQWjExOVZDRXpESDBBLVctQVJlOTNJNndFU1lRczBuX3N1QnVQdzB0eVlsSFpSWWVkdG5DS003Zl9sUVhqYmo0MmZ4ckMzdC1VRVlHSE5EbjgwMW1LVHNQckxR?oc=5",
+     "player": "Christian McCaffrey",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2027-01-01T05:23+00:00",
+     "source": "google_injury",
+     "outlet": "ESPN",
+     "title": "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles - ESPN",
+     "quote": "expected to be without Christian McCaffrey (kidney) vs. Eagles",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSVhmVF82dlJfMUlYaUZac25uenJJaXdZbUpObHdpNXVZWjJPN3piUGNnd1U2aGtFUHNORmFFdjMyUXFzRXUwbFJxYVBGWENJSGY0dHdhSTI1VXJ6TnNhT3dzQXFCdV9fbk9aSXkwcV9FWkFfREFXOXpGOXFHVldfQmxvX2FCWUR4NlhJSWFlRE9pQ0taR2tBLXQyMA?oc=5",
      "player": "Christian McCaffrey",
      "signal": "out"
     }
@@ -151,7 +451,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -26.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -236,7 +539,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": -24.4,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -316,6 +622,26 @@
      "title": "Xavier Worthy Ruled out for Saturday's game - Fantasy Footballers Podcast",
      "quote": "Ruled out for Saturday's game",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTVEtMDE3SkpyUXNrYVJWYnRPNVhsT1BuSFljb0J1aGxvU29qSTB0cWh3WWlXVFJnZnF4OExhaUxqNE1fdTlXaHdrdmNKaEk5RnQ2enQ3N0hpZHlvZFRyWlcwUVFHQzB1TzJSTmo2R0xKby15cmhjY2FOZW5NcHRIZVVQRU1PRTJ1cnQza253SHQ1THN5YVVjTw?oc=5",
+     "player": "Xavier Worthy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2027-01-01T05:23+00:00",
+     "source": "google_injury",
+     "outlet": "KSNT 27 News",
+     "title": "Chiefs WR Xavier Worthy ruled out vs. Chargers with injury - KSNT 27 News",
+     "quote": "ruled out vs. Chargers with injury",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdlNnTG1NTWZUR1dma1lIWlRDa3pBTXFDYTZRRWMwV3FCT0JpT3BCU2Zpa2lhNjF6S0tXNThFSGZCRlRBekFBYmh5UkZZYVpPX3dLUUFOaHd3Wm5tOEdhenVGcVRxVWlXY1o1SWREMzRFUU9WLWZSeTB1OGRacFlzWWdfbTFnZXMzLW9NaWJHYlBYZ1ZhSm5IaXpLWExpOVdXM2Zleg?oc=5",
+     "player": "Xavier Worthy",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2027-01-01T11:23+00:00",
+     "source": "google_injury",
+     "outlet": "KSNT 27 News",
+     "title": "Chiefs WR Xavier Worthy ruled out vs. Chargers with injury - KSNT 27 News",
+     "quote": "Xavier Worthy ruled out vs. Chargers with injury",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdlNnTG1NTWZUR1dma1lIWlRDa3pBTXFDYTZRRWMwV3FCT0JpT3BCU2Zpa2lhNjF6S0tXNThFSGZCRlRBekFBYmh5UkZZYVpPX3dLUUFOaHd3Wm5tOEdhenVGcVRxVWlXY1o1SWREMzRFUU9WLWZSeTB1OGRacFlzWWdfbTFnZXMzLW9NaWJHYlBYZ1ZhSm5IaXpLWExpOVdXM2ZletIBqgFBVV95cUxNWDdRTzN4UzJWQ2dUOTNGZDhfbjBCLXVNRVBqNnNQLVlXcmg2QmVNNURPRkZSYkJoWE5GWWkyVGFnMjJFdlYtb2x3OUxlOWJ2MllmRVZPUW1xekRhbkFQTXctSjdHVk5raG9VcTV3X3k4ZVc1ZlFqNmd0NmJZTjRHd192WXpZT2JkMkZzQnBZdk5vOXVhdjBkU29qUmx5bVVuVFJJNXBHSzRRQQ?oc=5",
      "player": "Xavier Worthy",
      "signal": "out"
     }
@@ -696,7 +1022,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": -18.4,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -706,6 +1035,16 @@
      "title": "Bengals G Dalton Risner had surgery to clean out infection in knee",
      "quote": "ruled out for Thursday night's game against the Ravens",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-g-dalton-risner-had-surgery-to-clean-out-infection-in-knee",
+     "player": "Dalton Risner",
+     "signal": "out"
+    },
+    {
+     "seen_at": "2027-01-01T00:33+00:00",
+     "source": "cbs",
+     "outlet": null,
+     "title": "Bengals' Dalton Risner hospitalized after emergency knee surgery, ruled out vs. Ravens",
+     "quote": "ruled out vs. Ravens",
+     "link": "https://www.cbssports.com/nfl/news/bengals-dalton-risner-hospitalized-knee-surgery-ravens/",
      "player": "Dalton Risner",
      "signal": "out"
     }
@@ -1419,7 +1758,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 0.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1464,7 +1806,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 0.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1499,7 +1844,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 0.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -1638,6 +1986,16 @@
      "title": "Aaron Glenn reiterates that Geno Smith will start vs. Vikings and not Cade Klubnik if his knee is OK - Bozeman Daily Chronicle",
      "quote": "Geno Smith will start vs. Vikings and not Cade Klubnik if his knee is OK",
      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTUdmUEctZnJzMW50bnFMaDlQWndmSG5HSGxBZUE4OUJEM3EwX2VJejNEdXpydUJ2LS1zQWJCWUZ2MHZZbVFHWGxwQ0phUVpPY2s3aXZiNFk4cy03STNDeUg1UHJsZ0Q4VTdsRGNPNG9XQW5lQVFyTUdBanRTckJMSDk5V1pZMXEyODNoVXVVSTVyM201RllldUlTdEw0SEw5b0FFRWpkRlJrVXdxSks2aDQwTHFjR1MwWmFuUXoxZVRpMURCNjBsYXI3X1pLRnZtWHR3UF9ES2ZzLWlhOGRKQUtod1UyMHg0MXhES1pxLThVU2lENWdTaXIwVDNWV3V2NXpCeldIcGR1SUR3WDNTMmp3?oc=5",
+     "player": "Geno Smith",
+     "signal": "will_start"
+    },
+    {
+     "seen_at": "2027-01-01T02:23+00:00",
+     "source": "google_qb",
+     "outlet": "Yahoo Sports",
+     "title": "Jets likely to start Geno Smith over Cade Klubnik in Week 17 after latest update - Yahoo Sports",
+     "quote": "likely to start Geno Smith over Cade Klubnik in Week 17",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWmhiRm5ZdFEtUTZ6aEs4WEU4SW1aaHg4SG9GaHpaVkxiNXpSU1huODhTYTZEdjhsRFJtTVUtS2NRVWJBVFhXOUkwa1JmaERrZk03eUpKck1FQ0IyOXdnN09lTGYtZVpLVzkwRDFGZ0l2QnBrTXVQWG52SmVNVDZWcl9XOG13cUV0?oc=5",
      "player": "Geno Smith",
      "signal": "will_start"
     }
@@ -1813,6 +2171,16 @@
      "title": "Colts LT Bernhard Raimann to have hip surgery, will miss final two games",
      "quote": "Colts left tackle Bernhard Raimann is going to miss the rest of the 2026 season",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-lt-bernhard-raimann-to-have-hip-surgery-will-miss-final-two-games",
+     "player": "Bernhard Raimann",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2027-01-01T02:23+00:00",
+     "source": "team_sites_2",
+     "outlet": "Colts.com",
+     "title": "Colts place T Bernhard Raimann on injured reserve, sign DE Mitchell Melton to 53-man roster from practice squad - Colts.com",
+     "quote": "place T Bernhard Raimann on injured reserve",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0dsc3BpbWRZeldIakltVER4SjZSY3ktMzY4UjZDbk45ZFVLNjgybTBwMDkzbk9XZUFsaVI1a29GTjRpTXFoUEd2Nm93amtoZGZheHpqT1dRRmpVQURwX1NhYmwwWDd5cW95cHJtTllFQnNiRm9TbG1zczBjZlItQ2NRZFBzUFFvWi1vYWZJemNVeURxaDdsdV85Z1B2RXByTktCSi1KRmVEajlsUkpqV3FUcmVFcEs2MnE4MkVDcGNBZ1hNR2pFdS1IaFlvMHhKNC1J?oc=5",
      "player": "Bernhard Raimann",
      "signal": "injured_reserve"
     }
@@ -2303,7 +2671,10 @@
    "roster": "team_mismatch",
    "certainty": 0.8,
    "lead_vs_report_h": 23.7,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2328,7 +2699,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 23.7,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -2894,7 +3268,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 30.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": null,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3085,7 +3462,10 @@
    "roster": "match",
    "certainty": 0.8,
    "lead_vs_report_h": 40.3,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -3095,6 +3475,16 @@
      "title": "Several Key Ravens Miss Monday\u2019s Walkthrough, But Nate Wiggins Returns - Baltimore Ravens",
      "quote": "Nate Wiggins Returns",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTU12a3pEczUyZzhMemZKQXhfLTl1VGcyeE9lTEFSX00xYWFfMS0ySVYzdGEyWnU5NGhJVTdxN0NQZnloazdYcXYzVlZXRjZFN1Nnc1I4M1VlTEJEUDFyVXJTMW56V040SGZ4SDBJYnFfNE1lcl8xX2RWUjBzaUNkUndzUmtCT1dwWjdhM1pXMUxhMmFjWXViQkExU2h2UHdXZUJQWVBONkR1eFZvV3pnR1ZpRGZYYk1WVmVOMDhfMFVOM0tI?oc=5",
+     "player": "Nate Wiggins",
+     "signal": "returning"
+    },
+    {
+     "seen_at": "2027-01-01T00:33+00:00",
+     "source": "yahoo",
+     "outlet": "SB Nation",
+     "title": "Ravens-Bengals inactives: CB Keyon Martin out, Nate Wiggins returns",
+     "quote": "Nate Wiggins returns",
+     "link": "https://sports.yahoo.com/nfl/articles/ravens-bengals-inactives-cb-keyon-000644083.html",
      "player": "Nate Wiggins",
      "signal": "returning"
     }
@@ -3425,6 +3815,16 @@
      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSWlDS1ZZYUFWazJiWUFzYkgtNVlsVkhGWTlIMFlWdEQ2X0NiN21OV0IzYkhLMWNwaHg5TlBmdEt6NUpWZldac0ticmREXzJvdU41c2hYYjV4Q2Ztb2pHbm15Q0huTTZtQ051Vko1YU9KWVpZeHhVckxuZTdnem9INkRxVEJqVkFDbDhvSkwwcmJSU3FiUzc2RFdiTFp1aF8wLUxnZ001UmxoMkZCcFgwM2F4djVoSkQ1ZmlKcFZPOGlST3c?oc=5",
      "player": "Geno Smith",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2027-01-01T14:23+00:00",
+     "source": "google_injury",
+     "outlet": "Last Word On Sports",
+     "title": "Geno Smith Injury Update: Jets QB Receives Positive Update - Last Word On Sports",
+     "quote": "Geno Smith Injury Update: Jets QB Receives Positive Update",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKSHFrenZ4bmV5SlZGV1F0RW1ubkE3WlpDYVU3ZjJCT1R4SjlRSlRDTkJTZk5yd0VaNWVSWnJ6WHJzVjFmRXV5MlpiM2NZVUVleFRXWUpNeWVRazFMTkNvT1QtcGtrcnRaV2dhTHVuSGg4VU9ieW1YUi1B?oc=5",
+     "player": "Geno Smith",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -3545,6 +3945,16 @@
      "link": "https://bsky.app/profile/davebirkett.bsky.social/post/3n5yoltxeik2u",
      "player": "Amon-Ra St. Brown",
      "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2027-01-01T02:23+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Amon-Ra St. Brown reveals he is playing through two broken ribs",
+     "quote": "playing through two broken ribs",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-reveals-he-is-playing-through-two-broken-ribs",
+     "player": "Amon-Ra St. Brown",
+     "signal": "expected_to_play"
     }
    ]
   },
@@ -3562,7 +3972,10 @@
     "after": -0.5,
     "before": -0.5
    },
-   "verdict": "pending",
+   "truth": "did not start",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": true,
    "evidence": [
     {
@@ -3932,7 +4345,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 46.6,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4151,7 +4567,10 @@
    "roster": "match",
    "certainty": 0.7,
    "lead_vs_report_h": 48.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4161,6 +4580,16 @@
      "title": "Bud Dupree could make Bengals debut as soon as Thursday night vs. Ravens",
      "quote": "could make Bengals debut as soon as Thursday night vs. Ravens",
      "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bud-dupree-could-make-bengals-debut-as-soon-as-thursday-night-vs-ravens",
+     "player": "Bud Dupree",
+     "signal": "expected_to_play"
+    },
+    {
+     "seen_at": "2027-01-01T00:33+00:00",
+     "source": "pft",
+     "outlet": null,
+     "title": "Thursday Night Football: Bud Dupree officially active, will make his Bengals debut",
+     "quote": "officially active, will make his Bengals debut",
+     "link": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bud-dupree-officially-active-will-make-his-bengals-debut",
      "player": "Bud Dupree",
      "signal": "expected_to_play"
     }
@@ -4917,7 +5346,10 @@
    "roster": "match",
    "certainty": 0.85,
    "lead_vs_report_h": 57.1,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -4946,7 +5378,10 @@
     "after": 0.5,
     "before": 0.0
    },
-   "verdict": "pending",
+   "truth": "started",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": true,
    "evidence": [
     {
@@ -6026,7 +6461,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 74.1,
-   "verdict": "pending",
+   "truth": "did not play",
+   "verdict": "correct",
+   "official_status": "Out",
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -6304,6 +6742,16 @@
      "quote": "Cardinals placed offensive lineman Jon Gaines II on injured reserve",
      "link": "https://sports.yahoo.com/nfl/articles/cardinals-place-c-jon-gaines-203055218.html",
      "player": "Jon Gaines II",
+     "signal": "injured_reserve"
+    },
+    {
+     "seen_at": "2027-01-01T14:23+00:00",
+     "source": "team_sites_1",
+     "outlet": "Arizona Cardinals",
+     "title": "Jon Gaines Lands On Injured Reserve - Arizona Cardinals",
+     "quote": "Jon Gaines Lands On Injured Reserve",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5mU1lqNWJhNHc4amtER2s3aWp3X3Z0UWN4OWRpaU5MNURpZHVsWnpuOXVtSVdzUzNRVzN5dHJKWGlwTzJiRjBSbDRwQTJaQlg2R0dtY2JGTnU0aHhLdUNBMDNvUnh4NllVTnpkbWlHOHBadWZjQThv?oc=5",
+     "player": "Jon Gaines",
      "signal": "injured_reserve"
     }
    ]
@@ -7102,7 +7550,10 @@
    "roster": "match",
    "certainty": 0.95,
    "lead_vs_report_h": 93.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "correct",
+   "official_status": null,
+   "report_agrees": true,
    "in_rule_population": false,
    "evidence": [
     {
@@ -7279,7 +7730,10 @@
    "roster": "match",
    "certainty": 1.0,
    "lead_vs_report_h": 94.6,
-   "verdict": "pending",
+   "truth": "played",
+   "verdict": "wrong",
+   "official_status": null,
+   "report_agrees": false,
    "in_rule_population": false,
    "evidence": [
     {
@@ -155871,9 +156325,9 @@
   "reasons": [
    "precision 73% (needs >= 95%)"
   ],
-  "n": 328,
-  "correct": 239,
-  "precision": 0.7287,
+  "n": 330,
+  "correct": 241,
+  "precision": 0.7303,
   "rules_version": 1,
   "min_n": 25,
   "min_precision": 0.95
