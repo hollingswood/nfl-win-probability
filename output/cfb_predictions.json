@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T12:39+00:00",
+ "generated_at": "2027-01-02T13:32+00:00",
  "season": 2026,
- "odds_checked_at": "2027-01-02T12:39+00:00",
+ "odds_checked_at": "2027-01-02T13:32+00:00",
  "model": {
   "n_games_fit": 5292,
   "note": "Model spreads are display only (no model rule passed its holdout). College bets come only from price rules: shop-vs-sharp (spreads, totals, moneylines vs Pinnacle) and the moneyline price track."
@@ -27,19 +27,23 @@
    "model_total": 34.9,
    "model_home_prob": 0.433,
    "odds": {
-    "spread": 1.5,
+    "spread": 1.25,
     "total": 38.5,
-    "home_prob": 0.4884,
-    "n_books": 19,
-    "pinnacle": {},
+    "home_prob": 0.4887,
+    "n_books": 20,
+    "pinnacle": {
+     "spread": 1.0,
+     "home_prob": 0.4834,
+     "total": 38.0
+    },
     "best_ml": {
      "home": {
-      "price": 100,
-      "book": "theScore Bet"
+      "price": -105,
+      "book": "FanDuel"
      },
      "away": {
-      "price": -115,
-      "book": "DraftKings"
+      "price": -114,
+      "book": "FanDuel"
      }
     },
     "best_spread": {
@@ -74,70 +78,76 @@
        "price": -112,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": null,
-       "grade": null,
-       "p_win": null,
-       "p_push": null
+       "edge": -0.0272,
+       "grade": "C",
+       "p_win": 0.5139,
+       "p_push": 0.0
       },
       "away": {
        "point": -1.5,
        "price": -102,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": null,
-       "grade": null,
-       "p_win": null,
-       "p_push": null
+       "edge": -0.0374,
+       "grade": "C",
+       "p_win": 0.4861,
+       "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": 100,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": null,
-       "grade": null,
-       "p_win": null,
-       "p_push": null
+       "price": -105,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0563,
+       "grade": "C",
+       "p_win": 0.4834,
+       "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": -115,
-       "book": "DraftKings",
-       "book_key": "draftkings",
-       "edge": null,
-       "grade": null,
-       "p_win": null,
-       "p_push": null
+       "price": -114,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0302,
+       "grade": "C",
+       "p_win": 0.5166,
+       "p_push": 0.0
       }
      },
      "total": {
       "over": {
        "point": 38.5,
-       "price": -106,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": null,
-       "grade": null,
-       "p_win": null,
-       "p_push": null
+       "price": -105,
+       "book": "theScore Bet",
+       "book_key": "espnbet",
+       "edge": -0.0329,
+       "grade": "C",
+       "p_win": 0.4953,
+       "p_push": 0.0
       },
       "under": {
        "point": 38.5,
        "price": -114,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": null,
-       "grade": null,
-       "p_win": null,
-       "p_push": null
+       "edge": -0.0526,
+       "grade": "C",
+       "p_win": 0.5047,
+       "p_push": 0.0
       }
      }
     },
-    "sharp": {}
+    "sharp": {
+     "mu_m": -0.39,
+     "pin_spread": 1.0,
+     "mu_t": 38.3,
+     "pin_total": 38.0,
+     "q_ml": 0.48
+    }
    },
-   "gap": -1.2,
+   "gap": -1.5,
    "total_gap": -3.6,
    "news": {
     "home": [
@@ -205,6 +215,48 @@
      }
     ],
     "away": [
+     {
+      "seen_at": "2027-01-02T13:32+00:00",
+      "published": "2027-01-02T13:00+00:00",
+      "source": "cbs_cfb",
+      "link": "https://www.cbssports.com/betting/news/oklahoma-vs-wisconsin-odds-picks-prediction-start-time-2026-citrus-bowl-betting-preview-best-bets/",
+      "title": "Oklahoma vs. Wisconsin odds, picks, prediction, start time: 2026 Citrus Bowl betting preview, best bets",
+      "team": "Oklahoma",
+      "category": "other",
+      "summary": "Oklahoma vs. Wisconsin Citrus Bowl betting preview with odds and picks available.",
+      "player": null,
+      "direction": "unclear",
+      "game_week_relevant": true,
+      "certainty": 0.6,
+      "quote": "Oklahoma vs. Wisconsin odds and SportsLine picks for Saturday's Citrus Bowl",
+      "line_move": null,
+      "verify": {
+       "roster": "no_player",
+       "team_verified": "Oklahoma"
+      },
+      "kind": "cx"
+     },
+     {
+      "seen_at": "2027-01-02T13:32+00:00",
+      "published": "2027-01-02T13:00+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/where-watch-wisconsin-oklahoma-citrus-130000359.html",
+      "title": "Where to watch Wisconsin-Oklahoma in Citrus Bowl 2027 for free: Time, streaming",
+      "team": "Oklahoma",
+      "category": "motivation",
+      "summary": "Sooners head coach Brent Venables is hoping to squeeze out his first postseason win.",
+      "player": null,
+      "direction": "unclear",
+      "game_week_relevant": true,
+      "certainty": 0.5,
+      "quote": "Brent Venables is hoping to squeeze out his first postseason win",
+      "line_move": null,
+      "verify": {
+       "roster": "no_player",
+       "team_verified": "Oklahoma"
+      },
+      "kind": "cx"
+     },
      {
       "seen_at": "2027-01-02T10:36+00:00",
       "published": "2027-01-02T10:04+00:00",
@@ -287,46 +339,6 @@
        "team_verified": "Oklahoma"
       },
       "kind": "av"
-     },
-     {
-      "seen_at": "2026-12-30T00:27+00:00",
-      "published": "2026-12-29T22:22+00:00",
-      "source": "yahoo_cfb",
-      "link": "https://sports.yahoo.com/college-football/articles/oklahomas-rocky-beers-unfinished-business-222234899.html",
-      "title": "Oklahoma&#39;s Rocky Beers Has Unfinished Business in the Citrus Bowl",
-      "player": "Rocky Beers",
-      "team": "Oklahoma",
-      "position": "TE",
-      "signal": "expected_to_play",
-      "is_starting_qb_news": false,
-      "game_week_relevant": true,
-      "certainty": 0.75,
-      "quote": "Rejecting the NFL Draft opt-out trend",
-      "verify": {
-       "roster": "match",
-       "team_verified": "Oklahoma"
-      },
-      "kind": "av"
-     },
-     {
-      "seen_at": "2026-12-30T00:27+00:00",
-      "published": "2026-12-29T21:56+00:00",
-      "source": "yahoo_cfb",
-      "link": "https://sports.yahoo.com/college-football/articles/adepoju-adebawore-undecided-nfl-future-215610767.html",
-      "title": "Adepoju Adebawore Undecided About NFL Future Ahead of Oklahoma&#39;s Citrus Bowl Matchup",
-      "player": "Adepoju Adebawore",
-      "team": "Oklahoma",
-      "position": "DE",
-      "signal": "game_time_decision",
-      "is_starting_qb_news": false,
-      "game_week_relevant": true,
-      "certainty": 0.5,
-      "quote": "Undecided About NFL Future Ahead of Oklahoma's Citrus Bowl Matchup",
-      "verify": {
-       "roster": "match",
-       "team_verified": "Oklahoma"
-      },
-      "kind": "av"
      }
     ]
    }
@@ -357,7 +369,7 @@
     "n_books": 20,
     "pinnacle": {
      "spread": 3.0,
-     "home_prob": 0.3787,
+     "home_prob": 0.3807,
      "total": 49.5
     },
     "best_ml": {
@@ -402,9 +414,9 @@
        "price": -118,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.042,
+       "edge": -0.0445,
        "grade": "C",
-       "p_win": 0.5185,
+       "p_win": 0.5172,
        "p_push": 0.0
       },
       "away": {
@@ -412,9 +424,9 @@
        "price": 100,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0371,
+       "edge": -0.0344,
        "grade": "C",
-       "p_win": 0.4815,
+       "p_win": 0.4828,
        "p_push": 0.0
       }
      },
@@ -424,9 +436,9 @@
        "price": 154,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0382,
+       "edge": -0.0331,
        "grade": "C",
-       "p_win": 0.3787,
+       "p_win": 0.3807,
        "p_push": 0.0
       },
       "away": {
@@ -434,9 +446,9 @@
        "price": -166,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0044,
+       "edge": -0.0076,
        "grade": "C",
-       "p_win": 0.6213,
+       "p_win": 0.6193,
        "p_push": 0.0
       }
      },
@@ -464,7 +476,7 @@
      }
     },
     "sharp": {
-     "mu_m": -3.61,
+     "mu_m": -3.67,
      "pin_spread": 3.0,
      "mu_t": 49.67,
      "pin_total": 49.5,
@@ -961,11 +973,11 @@
    "odds": {
     "spread": -10.0,
     "total": 43.5,
-    "home_prob": 0.7817,
+    "home_prob": 0.7824,
     "n_books": 19,
     "pinnacle": {
      "spread": -9.5,
-     "home_prob": 0.7776,
+     "home_prob": 0.7805,
      "total": 44.0
     },
     "best_ml": {
@@ -981,7 +993,7 @@
     "best_spread": {
      "home": {
       "point": -10.0,
-      "price": -110,
+      "price": -112,
       "book": "DraftKings"
      },
      "away": {
@@ -1010,19 +1022,19 @@
        "price": 102,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0401,
+       "edge": -0.0265,
        "grade": "C",
-       "p_win": 0.4752,
+       "p_win": 0.4819,
        "p_push": 0.0
       },
       "away": {
        "point": 10.0,
-       "price": -110,
+       "price": -108,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0288,
+       "edge": -0.0334,
        "grade": "C",
-       "p_win": 0.4911,
+       "p_win": 0.4844,
        "p_push": 0.0337
       }
      },
@@ -1032,9 +1044,9 @@
        "price": -385,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0204,
+       "edge": -0.0168,
        "grade": "C",
-       "p_win": 0.7776,
+       "p_win": 0.7805,
        "p_push": 0.0
       },
       "away": {
@@ -1042,9 +1054,9 @@
        "price": 320,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0661,
+       "edge": -0.0781,
        "grade": "C",
-       "p_win": 0.2224,
+       "p_win": 0.2195,
        "p_push": 0.0
       }
      },
@@ -1054,9 +1066,9 @@
        "price": -110,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0217,
+       "edge": -0.0196,
        "grade": "C",
-       "p_win": 0.5124,
+       "p_win": 0.5135,
        "p_push": 0.0
       },
       "under": {
@@ -1064,17 +1076,17 @@
        "price": -108,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.061,
+       "edge": -0.0631,
        "grade": "C",
-       "p_win": 0.4876,
+       "p_win": 0.4865,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": 10.95,
+     "mu_m": 11.21,
      "pin_spread": -9.5,
-     "mu_t": 43.43,
+     "mu_t": 43.48,
      "pin_total": 44.0,
      "q_ml": 0.78
     }
@@ -1154,7 +1166,7 @@
     "n_books": 20,
     "pinnacle": {
      "spread": -6.5,
-     "home_prob": 0.6998,
+     "home_prob": 0.6971,
      "total": 52.5
     },
     "best_ml": {
@@ -1199,9 +1211,9 @@
        "price": -112,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0347,
+       "edge": -0.0409,
        "grade": "C",
-       "p_win": 0.51,
+       "p_win": 0.5067,
        "p_push": 0.0
       },
       "away": {
@@ -1209,9 +1221,9 @@
        "price": -105,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0432,
+       "edge": -0.0369,
        "grade": "C",
-       "p_win": 0.49,
+       "p_win": 0.4933,
        "p_push": 0.0
       }
      },
@@ -1221,9 +1233,9 @@
        "price": -255,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0258,
+       "edge": -0.0296,
        "grade": "C",
-       "p_win": 0.6998,
+       "p_win": 0.6971,
        "p_push": 0.0
       },
       "away": {
@@ -1231,9 +1243,9 @@
        "price": 215,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0544,
+       "edge": -0.0458,
        "grade": "C",
-       "p_win": 0.3002,
+       "p_win": 0.3029,
        "p_push": 0.0
       }
      },
@@ -1261,7 +1273,7 @@
      }
     },
     "sharp": {
-     "mu_m": 7.48,
+     "mu_m": 7.35,
      "pin_spread": -6.5,
      "mu_t": 53.67,
      "pin_total": 52.5,
