@@ -118,8 +118,8 @@
         "betwhale",
         "Betwhale",
         44.5,
-        -105,
-        -122
+        -104,
+        -125
        ],
        [
         "rebet",
@@ -167,8 +167,8 @@
         "courtside",
         "Courtside",
         44.5,
-        -105,
-        -122
+        -103,
+        -123
        ],
        [
         "mybookieag",
@@ -259,7 +259,7 @@
         "ProphetX",
         44.5,
         107,
-        -112
+        -111
        ],
        [
         "polymarket",
@@ -285,7 +285,7 @@
       ]
      },
      "books": 28,
-     "consensus_home_prob": 0.2381,
+     "consensus_home_prob": 0.2395,
      "sharp_home_prob": 0.241,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.237,
@@ -306,12 +306,12 @@
      "pin_sharp_home_prob_shin": 0.2306,
      "pinnacle_home_prob_shin": 0.2275,
      "best_exchange_home_ml": {
-      "price": 355,
-      "book": "BetOpenly"
+      "price": 345,
+      "book": "ProphetX"
      },
      "best_exchange_away_ml": {
-      "price": -355,
-      "book": "Novig"
+      "price": -337,
+      "book": "BetOpenly"
      },
      "consensus_home_margin": -7.5,
      "best_home_ml": {
@@ -320,7 +320,7 @@
       "key": "fanduel"
      },
      "best_away_ml": {
-      "price": -392,
+      "price": -375,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -328,9 +328,9 @@
       {
        "book": "DraftKings",
        "home_point": 7.0,
-       "home_price": -105,
+       "home_price": -107,
        "away_point": -7.0,
-       "away_price": -115
+       "away_price": -112
       },
       {
        "book": "FanDuel",
@@ -350,13 +350,13 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        311,
-        -392
+        299,
+        -375
        ],
        "sp": [
         7.0,
-        -105,
-        -115
+        -107,
+        -112
        ],
        "tot": [
         43.5,
@@ -414,18 +414,18 @@
       },
       "betwhale": {
        "ml": [
-        290,
-        -417
+        280,
+        -400
        ],
        "sp": [
         7.0,
-        -109,
-        -119
+        -111,
+        -116
        ],
        "tot": [
         44.5,
-        -105,
-        -122
+        -104,
+        -125
        ]
       },
       "rebet": {
@@ -522,18 +522,18 @@
       },
       "courtside": {
        "ml": [
-        320,
-        -380
+        307,
+        -364
        ],
        "sp": [
         7.0,
-        -103,
-        -113
+        -105,
+        -110
        ],
        "tot": [
         44.5,
-        -105,
-        -122
+        -103,
+        -123
        ]
       },
       "mybookieag": {
@@ -575,8 +575,8 @@
        ],
        "sp": [
         7.5,
-        -115,
-        -105
+        -120,
+        100
        ],
        "tot": [
         44.0,
@@ -592,7 +592,7 @@
        "sp": [
         7.0,
         -102,
-        -118
+        -115
        ],
        "tot": [
         44.0,
@@ -730,9 +730,9 @@
       }
      },
      "commence_time": "2027-01-03T01:01:00Z",
-     "blend_home_prob": 0.2244,
-     "home_ev_at_best": -0.0574,
-     "away_ev_at_best": -0.0266
+     "blend_home_prob": 0.2252,
+     "home_ev_at_best": -0.0542,
+     "away_ev_at_best": -0.0186
     }
    },
    "top_factors": [
@@ -763,7 +763,7 @@
     "team": "LAC",
     "price": 320,
     "book": "FanDuel",
-    "predicted_clv": 0.0195,
+    "predicted_clv": 0.0199,
     "grade": "A",
     "grading_version": 2
    },
@@ -773,7 +773,7 @@
      "team": "LAC",
      "price": 320,
      "book": "FanDuel",
-     "predicted_clv": 0.0195,
+     "predicted_clv": 0.0199,
      "grade": "A",
      "grading_version": 2
     }
@@ -787,7 +787,7 @@
     "predicted_clv": -0.0305,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 22.6,
+    "hours_before": 21.6,
     "consensus_total": 44.37,
     "sharp_total": 44.37
    },
@@ -929,43 +929,47 @@
     "best edge -2.7% below 3%"
    ],
    "ml_v2_check": [
-    "best price only -3.1% vs sharp books (need 2%)"
+    "best price only -2.5% vs sharp books (need 2%)",
+    "model disagrees"
    ],
    "ml_v2": {
-    "side": "home",
-    "team": "LAC",
-    "price": 320,
-    "book": "FanDuel",
-    "p_sharp": 0.2306,
-    "p_model": 0.28,
-    "p_market": 0.2381,
-    "p_needed": 0.2381,
-    "ev_sharp": -0.0315,
-    "ev_model": 0.176,
-    "gap": 4.761904761924063e-06,
+    "side": "away",
+    "team": "KC",
+    "price": -375,
+    "book": "DraftKings",
+    "p_sharp": 0.7694,
+    "p_model": 0.72,
+    "p_market": 0.7605,
+    "p_needed": 0.7895,
+    "ev_sharp": -0.0254,
+    "ev_model": -0.088,
+    "gap": 0.028973684210526374,
     "verdict": "pass",
     "reasons": [
-     "best price only -3.1% vs sharp books (need 2%)"
+     "best price only -2.5% vs sharp books (need 2%)",
+     "model disagrees"
     ]
    },
    "ml_v3_check": [
-    "best price only -3.1% vs sharp books (need 2%)"
+    "best price only -2.5% vs sharp books (need 2%)",
+    "model disagrees"
    ],
    "ml_v3": {
-    "side": "home",
-    "team": "LAC",
-    "price": 320,
-    "book": "FanDuel",
-    "p_sharp": 0.2306,
-    "p_model": 0.28,
-    "p_market": 0.2381,
-    "p_needed": 0.2381,
-    "ev_sharp": -0.0315,
-    "ev_model": 0.176,
-    "gap": 4.761904761924063e-06,
+    "side": "away",
+    "team": "KC",
+    "price": -375,
+    "book": "DraftKings",
+    "p_sharp": 0.7694,
+    "p_model": 0.72,
+    "p_market": 0.7605,
+    "p_needed": 0.7895,
+    "ev_sharp": -0.0254,
+    "ev_model": -0.088,
+    "gap": 0.028973684210526374,
     "verdict": "pass",
     "reasons": [
-     "best price only -3.1% vs sharp books (need 2%)"
+     "best price only -2.5% vs sharp books (need 2%)",
+     "model disagrees"
     ]
    },
    "ml_v4_check": [
@@ -1015,7 +1019,7 @@
     "ev_sharp": -0.0286,
     "sharp_total": 44.37,
     "consensus_total": 44.37,
-    "hours_before": 22.6,
+    "hours_before": 21.6,
     "verdict": "pass",
     "reasons": [
      "best under only -2.9% vs the sharp fair total (need +0%)",
@@ -1068,9 +1072,9 @@
     "side": "away",
     "team": "KC",
     "point": -7.0,
-    "price": -115,
+    "price": -112,
     "book": "DraftKings",
-    "ev": -0.0229,
+    "ev": -0.0113,
     "p_cover": 0.4957,
     "p_push": 0.0504,
     "grade": "B",
@@ -1101,7 +1105,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "best": {
      "h2h:away": {
       "label": "ProphetX",
@@ -1110,15 +1114,15 @@
       "price": -362,
       "ev": -0.0142,
       "best_book": "draftkings",
-      "best_book_price": -392,
-      "best_book_ev": -0.0304
+      "best_book_price": -375,
+      "best_book_ev": -0.0215
      },
      "h2h:home": {
       "label": "ProphetX",
       "side": "home",
       "point": null,
-      "price": 333,
-      "ev": -0.0147,
+      "price": 338,
+      "ev": -0.0035,
       "best_book": "fanduel",
       "best_book_price": 320,
       "best_book_ev": -0.0445
@@ -1127,8 +1131,8 @@
       "label": "ProphetX",
       "side": "away",
       "point": -7.5,
-      "price": 105,
-      "ev": -0.0095,
+      "price": 106,
+      "ev": -0.0048,
       "best_book": "fanduel",
       "best_book_price": -105,
       "best_book_ev": -0.056
@@ -1430,8 +1434,8 @@
         "prophetx",
         "ProphetX",
         43.5,
-        100,
-        -102
+        104,
+        -105
        ],
        [
         "kalshi",
@@ -1966,7 +1970,7 @@
     "predicted_clv": -0.0286,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 19.1,
+    "hours_before": 18.1,
     "consensus_total": 43.73,
     "sharp_total": 43.37
    },
@@ -2201,7 +2205,7 @@
     "ev_sharp": -0.0236,
     "sharp_total": 43.37,
     "consensus_total": 43.73,
-    "hours_before": 19.1,
+    "hours_before": 18.1,
     "verdict": "pass",
     "reasons": [
      "best under only -2.4% vs the sharp fair total (need +0%)",
@@ -2286,7 +2290,7 @@
     "team": "Under"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 73.0,
@@ -2320,8 +2324,8 @@
       "label": "ProphetX",
       "side": "home",
       "point": null,
-      "price": -281,
-      "ev": 0.0011,
+      "price": -286,
+      "ev": -0.0036,
       "best_book": "fanduel",
       "best_book_price": -300,
       "best_book_ev": -0.0159
@@ -3141,7 +3145,7 @@
     "predicted_clv": -0.0241,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "consensus_total": 44.69,
     "sharp_total": 44.77
    },
@@ -3390,7 +3394,7 @@
     "ev_sharp": -0.0474,
     "sharp_total": 44.77,
     "consensus_total": 44.69,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "verdict": "pass",
     "reasons": [
      "best under only -4.7% vs the sharp fair total (need +0%)",
@@ -3465,7 +3469,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 91.0,
@@ -3741,23 +3745,23 @@
        [
         "hardrockbet",
         "Hard Rock Bet",
-        39.0,
-        -110,
-        -110
+        38.5,
+        -115,
+        -105
        ],
        [
         "hardrockbet_oh",
         "Hard Rock Bet (OH)",
-        39.0,
-        -110,
-        -110
+        38.5,
+        -115,
+        -105
        ],
        [
         "hardrockbet_fl",
         "Hard Rock Bet (FL)",
-        39.0,
-        -110,
-        -110
+        38.5,
+        -115,
+        -105
        ],
        [
         "fanatics",
@@ -3798,14 +3802,14 @@
         "novig",
         "Novig",
         38.5,
-        -111,
+        -106,
         104
        ],
        [
         "prophetx",
         "ProphetX",
         38.5,
-        -110,
+        -109,
         104
        ],
        [
@@ -3905,7 +3909,7 @@
       "draftkings": {
        "ml": [
         125,
-        -148
+        -147
        ],
        "sp": [
         2.5,
@@ -4093,7 +4097,7 @@
       "courtside": {
        "ml": [
         128,
-        -145
+        -144
        ],
        "sp": [
         2.5,
@@ -4149,9 +4153,9 @@
         -110
        ],
        "tot": [
-        39.0,
-        -110,
-        -110
+        38.5,
+        -115,
+        -105
        ]
       },
       "hardrockbet_oh": {
@@ -4165,9 +4169,9 @@
         -110
        ],
        "tot": [
-        39.0,
-        -110,
-        -110
+        38.5,
+        -115,
+        -105
        ]
       },
       "hardrockbet_fl": {
@@ -4181,9 +4185,9 @@
         -110
        ],
        "tot": [
-        39.0,
-        -110,
-        -110
+        38.5,
+        -115,
+        -105
        ]
       },
       "fanatics": {
@@ -4323,7 +4327,7 @@
     "predicted_clv": -0.0237,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 46.9,
+    "hours_before": 45.9,
     "consensus_total": 38.97,
     "sharp_total": 38.62
    },
@@ -4582,7 +4586,7 @@
     "ev_sharp": -0.0187,
     "sharp_total": 38.62,
     "consensus_total": 38.97,
-    "hours_before": 46.9,
+    "hours_before": 45.9,
     "verdict": "pass",
     "reasons": [
      "best under only -1.9% vs the sharp fair total (need +0%)",
@@ -4656,7 +4660,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 57.1,
@@ -4700,8 +4704,8 @@
       "label": "ProphetX",
       "side": "home",
       "point": null,
-      "price": 129,
-      "ev": -0.0059,
+      "price": 127,
+      "ev": -0.0144,
       "best_book": "draftkings",
       "best_book_price": 125,
       "best_book_ev": -0.0249
@@ -4730,8 +4734,8 @@
       "label": "ProphetX",
       "side": "over",
       "point": 38.5,
-      "price": -112,
-      "ev": -0.0437,
+      "price": -111,
+      "ev": -0.0395,
       "best_book": "draftkings",
       "best_book_price": -115,
       "best_book_ev": -0.0544
@@ -4965,9 +4969,9 @@
        [
         "fanatics",
         "Fanatics",
-        49.5,
-        -105,
-        -115
+        49.0,
+        -110,
+        -110
        ],
        [
         "betmgm",
@@ -5043,8 +5047,8 @@
         "prophetx",
         "ProphetX",
         49.5,
-        104,
-        -107
+        102,
+        -105
        ],
        [
         "polymarket",
@@ -5056,9 +5060,9 @@
        [
         "betopenly",
         "BetOpenly",
-        49.5,
-        104,
-        -104
+        49.0,
+        100,
+        100
        ],
        [
         "pinnacle",
@@ -5070,7 +5074,7 @@
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.6864,
+     "consensus_home_prob": 0.6856,
      "sharp_home_prob": 0.6908,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.6888,
@@ -5095,12 +5099,12 @@
       "book": "Kalshi"
      },
      "best_exchange_away_ml": {
-      "price": 220,
-      "book": "ProphetX"
+      "price": 218,
+      "book": "BetOpenly"
      },
      "consensus_home_margin": 5.5,
      "best_home_ml": {
-      "price": -225,
+      "price": -226,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -5135,8 +5139,8 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        -225,
-        187
+        -226,
+        188
        ],
        "sp": [
         -5.5,
@@ -5323,8 +5327,8 @@
       },
       "courtside": {
        "ml": [
-        -220,
-        191
+        -221,
+        192
        ],
        "sp": [
         -5.5,
@@ -5364,9 +5368,9 @@
         -105
        ],
        "tot": [
-        49.5,
-        -105,
-        -115
+        49.0,
+        -110,
+        -110
        ]
       },
       "betmgm": {
@@ -5515,9 +5519,9 @@
       }
      },
      "commence_time": "2027-01-03T21:26:00Z",
-     "blend_home_prob": 0.6205,
-     "home_ev_at_best": -0.1037,
-     "away_ev_at_best": 0.1954
+     "blend_home_prob": 0.62,
+     "home_ev_at_best": -0.1057,
+     "away_ev_at_best": 0.197
     }
    },
    "top_factors": [
@@ -5554,8 +5558,8 @@
     "predicted_clv": -0.0001,
     "grade": "A",
     "grading_version": 2,
-    "hours_before": 43.0,
-    "consensus_total": 49.31,
+    "hours_before": 42.0,
+    "consensus_total": 49.29,
     "sharp_total": 48.89
    },
    "totals_grade_sides": {
@@ -5700,49 +5704,49 @@
     "line moved against this side since first seen"
    ],
    "ml_v2_check": [
-    "best price only +0.9% vs sharp books (need 2%)",
+    "best price only +0.7% vs sharp books (need 2%)",
     "model disagrees",
     "injury report not out"
    ],
    "ml_v2": {
     "side": "home",
     "team": "CHI",
-    "price": -225,
+    "price": -226,
     "book": "DraftKings",
     "p_sharp": 0.6984,
     "p_model": 0.5458,
-    "p_market": 0.6864,
-    "p_needed": 0.6923,
-    "ev_sharp": 0.0088,
-    "ev_model": -0.2116,
-    "gap": 0.0059076923076922805,
+    "p_market": 0.6856,
+    "p_needed": 0.6933,
+    "ev_sharp": 0.0074,
+    "ev_model": -0.2127,
+    "gap": 0.007651533742331296,
     "verdict": "lean",
     "reasons": [
-     "best price only +0.9% vs sharp books (need 2%)",
+     "best price only +0.7% vs sharp books (need 2%)",
      "model disagrees",
      "injury report not out"
     ]
    },
    "ml_v3_check": [
-    "best price only +0.9% vs sharp books (need 2%)",
+    "best price only +0.7% vs sharp books (need 2%)",
     "model disagrees",
     "injury report not out"
    ],
    "ml_v3": {
     "side": "home",
     "team": "CHI",
-    "price": -225,
+    "price": -226,
     "book": "DraftKings",
     "p_sharp": 0.6984,
     "p_model": 0.5458,
-    "p_market": 0.6864,
-    "p_needed": 0.6923,
-    "ev_sharp": 0.0088,
-    "ev_model": -0.2116,
-    "gap": 0.0059076923076922805,
+    "p_market": 0.6856,
+    "p_needed": 0.6933,
+    "ev_sharp": 0.0074,
+    "ev_model": -0.2127,
+    "gap": 0.007651533742331296,
     "verdict": "lean",
     "reasons": [
-     "best price only +0.9% vs sharp books (need 2%)",
+     "best price only +0.7% vs sharp books (need 2%)",
      "model disagrees",
      "injury report not out"
     ]
@@ -5798,8 +5802,8 @@
     "price": -105,
     "ev_sharp": 0.0216,
     "sharp_total": 48.89,
-    "consensus_total": 49.31,
-    "hours_before": 43.0,
+    "consensus_total": 49.29,
+    "hours_before": 42.0,
     "verdict": "lean",
     "reasons": [
      "less than 96 h before kickoff (rule: 96 h-7 days)"
@@ -5871,7 +5875,7 @@
     "current_grade": "A"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 69.0,
@@ -5908,15 +5912,15 @@
       "price": -230,
       "ev": -0.0021,
       "best_book": "draftkings",
-      "best_book_price": -225,
-      "best_book_ev": 0.004
+      "best_book_price": -226,
+      "best_book_ev": 0.0027
      },
      "h2h:away": {
       "label": "ProphetX",
       "side": "away",
       "point": null,
-      "price": 216,
-      "ev": -0.0378,
+      "price": 211,
+      "ev": -0.0528,
       "best_book": "fanduel",
       "best_book_price": 215,
       "best_book_ev": -0.0396
@@ -5935,8 +5939,8 @@
       "label": "ProphetX",
       "side": "away",
       "point": 5.5,
-      "price": -101,
-      "ev": -0.0239,
+      "price": -102,
+      "ev": -0.0287,
       "best_book": "fanduel",
       "best_book_price": -104,
       "best_book_ev": -0.0377
@@ -5945,8 +5949,8 @@
       "label": "ProphetX",
       "side": "over",
       "point": 49.5,
-      "price": 102,
-      "ev": 0.0003,
+      "price": -100,
+      "ev": -0.0094,
       "best_book": "draftkings",
       "best_book_price": -105,
       "best_book_ev": -0.0328
@@ -5955,8 +5959,8 @@
       "label": "ProphetX",
       "side": "under",
       "point": 49.5,
-      "price": -109,
-      "ev": -0.0332,
+      "price": -107,
+      "ev": -0.0244,
       "best_book": "espnbet",
       "best_book_price": -105,
       "best_book_ev": -0.0148
@@ -6560,7 +6564,7 @@
        "sp": [
         -6.5,
         -110,
-        -115
+        -110
        ],
        "tot": [
         41.5,
@@ -6787,7 +6791,7 @@
     "predicted_clv": -0.0357,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "consensus_total": 41.97,
     "sharp_total": 41.97
    },
@@ -7023,7 +7027,7 @@
     "ev_sharp": -0.0407,
     "sharp_total": 41.97,
     "consensus_total": 41.97,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "verdict": "pass",
     "reasons": [
      "best under only -4.1% vs the sharp fair total (need +0%)",
@@ -7111,7 +7115,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 73.0,
@@ -7461,7 +7465,7 @@
         "novig",
         "Novig",
         40.5,
-        102,
+        100,
         -106
        ],
        [
@@ -7502,7 +7506,7 @@
       ]
      },
      "books": 29,
-     "consensus_home_prob": 0.3601,
+     "consensus_home_prob": 0.3605,
      "sharp_home_prob": 0.3522,
      "sharp_books": 3,
      "pinnacle_home_prob": 0.3591,
@@ -7947,9 +7951,9 @@
       }
      },
      "commence_time": "2027-01-03T18:01:00Z",
-     "blend_home_prob": 0.3502,
-     "home_ev_at_best": -0.0545,
-     "away_ev_at_best": -0.0045
+     "blend_home_prob": 0.3504,
+     "home_ev_at_best": -0.0539,
+     "away_ev_at_best": -0.0049
     }
    },
    "top_factors": [
@@ -7986,7 +7990,7 @@
     "predicted_clv": -0.0264,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "consensus_total": 40.46,
     "sharp_total": 40.34
    },
@@ -8139,11 +8143,11 @@
     "book": "DraftKings",
     "p_sharp": 0.6526,
     "p_model": 0.6033,
-    "p_market": 0.6399,
+    "p_market": 0.6395,
     "p_needed": 0.6528,
     "ev_sharp": -0.0003,
     "ev_model": -0.0758,
-    "gap": 0.012877777777777766,
+    "gap": 0.013277777777777833,
     "verdict": "pass",
     "reasons": [
      "best price only -0.0% vs sharp books (need 2%)",
@@ -8163,11 +8167,11 @@
     "book": "DraftKings",
     "p_sharp": 0.6526,
     "p_model": 0.6033,
-    "p_market": 0.6399,
+    "p_market": 0.6395,
     "p_needed": 0.6528,
     "ev_sharp": -0.0003,
     "ev_model": -0.0758,
-    "gap": 0.012877777777777766,
+    "gap": 0.013277777777777833,
     "verdict": "pass",
     "reasons": [
      "best price only -0.0% vs sharp books (need 2%)",
@@ -8228,7 +8232,7 @@
     "ev_sharp": -0.022,
     "sharp_total": 40.34,
     "consensus_total": 40.46,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "verdict": "bet",
     "reasons": []
    },
@@ -8297,7 +8301,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 65.0,
@@ -8331,8 +8335,8 @@
       "label": "ProphetX",
       "side": "away",
       "point": null,
-      "price": -190,
-      "ev": -0.0147,
+      "price": -184,
+      "ev": -0.0033,
       "best_book": "draftkings",
       "best_book_price": -188,
       "best_book_ev": -0.0115
@@ -8739,7 +8743,7 @@
       "key": "espnbet"
      },
      "best_away_ml": {
-      "price": -237,
+      "price": -238,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -8770,7 +8774,7 @@
       "draftkings": {
        "ml": [
         197,
-        -237
+        -238
        ],
        "sp": [
         4.5,
@@ -8833,8 +8837,8 @@
       },
       "rebet": {
        "ml": [
-        182,
-        -218
+        185,
+        -222
        ],
        "sp": null,
        "tot": [
@@ -8958,7 +8962,7 @@
       "courtside": {
        "ml": [
         201,
-        -231
+        -232
        ],
        "sp": [
         4.5,
@@ -9151,7 +9155,7 @@
      "commence_time": "2027-01-03T21:06:00Z",
      "blend_home_prob": 0.3798,
      "home_ev_at_best": 0.1394,
-     "away_ev_at_best": -0.1181
+     "away_ev_at_best": -0.1192
     }
    },
    "top_factors": [
@@ -9206,7 +9210,7 @@
     "predicted_clv": -0.0101,
     "grade": "B",
     "grading_version": 2,
-    "hours_before": 42.7,
+    "hours_before": 41.7,
     "consensus_total": 46.68,
     "sharp_total": 46.28
    },
@@ -9358,7 +9362,7 @@
     "line moved against this side since first seen"
    ],
    "ml_v2_check": [
-    "best price only -0.1% vs sharp books (need 2%)",
+    "best price only -0.2% vs sharp books (need 2%)",
     "model disagrees",
     "starting QB not confirmed",
     "injury report not out"
@@ -9366,25 +9370,25 @@
    "ml_v2": {
     "side": "away",
     "team": "LV",
-    "price": -237,
+    "price": -238,
     "book": "DraftKings",
     "p_sharp": 0.7024,
     "p_model": 0.4958,
     "p_market": 0.6806,
-    "p_needed": 0.7033,
-    "ev_sharp": -0.0012,
-    "ev_model": -0.295,
-    "gap": 0.0226640949554896,
+    "p_needed": 0.7041,
+    "ev_sharp": -0.0025,
+    "ev_model": -0.2959,
+    "gap": 0.023542011834319476,
     "verdict": "pass",
     "reasons": [
-     "best price only -0.1% vs sharp books (need 2%)",
+     "best price only -0.2% vs sharp books (need 2%)",
      "model disagrees",
      "starting QB not confirmed",
      "injury report not out"
     ]
    },
    "ml_v3_check": [
-    "best price only -0.1% vs sharp books (need 2%)",
+    "best price only -0.2% vs sharp books (need 2%)",
     "model disagrees",
     "starting QB not confirmed",
     "injury report not out"
@@ -9392,18 +9396,18 @@
    "ml_v3": {
     "side": "away",
     "team": "LV",
-    "price": -237,
+    "price": -238,
     "book": "DraftKings",
     "p_sharp": 0.7024,
     "p_model": 0.4958,
     "p_market": 0.6806,
-    "p_needed": 0.7033,
-    "ev_sharp": -0.0012,
-    "ev_model": -0.295,
-    "gap": 0.0226640949554896,
+    "p_needed": 0.7041,
+    "ev_sharp": -0.0025,
+    "ev_model": -0.2959,
+    "gap": 0.023542011834319476,
     "verdict": "pass",
     "reasons": [
-     "best price only -0.1% vs sharp books (need 2%)",
+     "best price only -0.2% vs sharp books (need 2%)",
      "model disagrees",
      "starting QB not confirmed",
      "injury report not out"
@@ -9442,7 +9446,7 @@
     "ev_sharp": -0.0029,
     "sharp_total": 46.28,
     "consensus_total": 46.68,
-    "hours_before": 42.7,
+    "hours_before": 41.7,
     "verdict": "pass",
     "reasons": [
      "best under only -0.3% vs the sharp fair total (need +0%)",
@@ -9528,7 +9532,7 @@
     "current_grade": "B"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 31.0,
@@ -9537,10 +9541,10 @@
       "ev": -0.0648
      },
      "away": {
-      "quoted_cents": 69.0,
-      "all_in_cents": 70.54,
-      "price": -239,
-      "ev": -0.0126
+      "quoted_cents": 70.0,
+      "all_in_cents": 71.44,
+      "price": -250,
+      "ev": -0.0251
      }
     },
     "robinhood": {
@@ -9551,10 +9555,10 @@
       "ev": -0.0791
      },
      "away": {
-      "quoted_cents": 69.0,
-      "all_in_cents": 71.04,
-      "price": -245,
-      "ev": -0.0196
+      "quoted_cents": 70.0,
+      "all_in_cents": 71.97,
+      "price": -257,
+      "ev": -0.0323
      }
     },
     "best": {
@@ -9575,8 +9579,8 @@
       "price": -235,
       "ev": -0.0066,
       "best_book": "draftkings",
-      "best_book_price": -237,
-      "best_book_ev": -0.0096
+      "best_book_price": -238,
+      "best_book_ev": -0.0109
      },
      "spreads:home": {
       "label": "Polymarket US",
@@ -9917,7 +9921,7 @@
         "Novig",
         37.5,
         -108,
-        102
+        104
        ],
        [
         "prophetx",
@@ -10434,7 +10438,7 @@
     "predicted_clv": -0.033,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "consensus_total": 38.27,
     "sharp_total": 38.62
    },
@@ -10684,7 +10688,7 @@
     "ev_sharp": -0.045,
     "sharp_total": 38.62,
     "consensus_total": 38.27,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "verdict": "pass",
     "reasons": [
      "best under only -4.5% vs the sharp fair total (need +0%)",
@@ -10756,7 +10760,7 @@
     "team": "Over"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 66.0,
@@ -11627,7 +11631,7 @@
     "predicted_clv": -0.0237,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "consensus_total": 45.57,
     "sharp_total": 45.42
    },
@@ -11859,7 +11863,7 @@
     "ev_sharp": -0.0211,
     "sharp_total": 45.42,
     "consensus_total": 45.57,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "verdict": "pass",
     "reasons": [
      "best under only -2.1% vs the sharp fair total (need +0%)",
@@ -11935,7 +11939,7 @@
     "team": "Under"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 46.1,
@@ -12303,7 +12307,7 @@
         "Polymarket",
         52.5,
         -113,
-        104
+        108
        ],
        [
         "betopenly",
@@ -12806,7 +12810,7 @@
     "predicted_clv": -0.0259,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "consensus_total": 53.53,
     "sharp_total": 53.61
    },
@@ -13032,7 +13036,7 @@
     "ev_sharp": -0.0524,
     "sharp_total": 53.61,
     "consensus_total": 53.53,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "verdict": "pass",
     "reasons": [
      "best under only -5.2% vs the sharp fair total (need +0%)",
@@ -13119,7 +13123,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 59.0,
@@ -13518,7 +13522,7 @@
         "ProphetX",
         38.5,
         105,
-        -108
+        -109
        ],
        [
         "polymarket",
@@ -13565,16 +13569,16 @@
      "pin_sharp_home_prob_shin": 0.9244,
      "pinnacle_home_prob_shin": 0.9249,
      "best_exchange_home_ml": {
-      "price": -1150,
-      "book": "Novig"
+      "price": -1200,
+      "book": "ProphetX"
      },
      "best_exchange_away_ml": {
-      "price": 1295,
+      "price": 1280,
       "book": "BetOpenly"
      },
      "consensus_home_margin": 16.0,
      "best_home_ml": {
-      "price": -1660,
+      "price": -1640,
       "book": "DraftKings",
       "key": "draftkings"
      },
@@ -13586,10 +13590,10 @@
      "spreads_by_book": [
       {
        "book": "DraftKings",
-       "home_point": -16.5,
-       "home_price": -104,
-       "away_point": 16.5,
-       "away_price": -115
+       "home_point": -15.5,
+       "home_price": -115,
+       "away_point": 15.5,
+       "away_price": -104
       },
       {
        "book": "FanDuel",
@@ -13609,13 +13613,13 @@
      "by_book": {
       "draftkings": {
        "ml": [
-        -1660,
-        930
+        -1640,
+        920
        ],
        "sp": [
-        -16.5,
-        -104,
-        -115
+        -15.5,
+        -115,
+        -104
        ],
        "tot": [
         38.5,
@@ -13686,12 +13690,12 @@
       "betwhale": {
        "ml": [
         -2000,
-        800
+        780
        ],
        "sp": [
-        -16.5,
-        -109,
-        -119
+        -15.5,
+        -119,
+        -109
        ],
        "tot": [
         38.5,
@@ -13797,13 +13801,13 @@
       },
       "courtside": {
        "ml": [
-        -1518,
-        986
+        -1501,
+        975
        ],
        "sp": [
         -16.5,
-        -102,
-        -113
+        -107,
+        -119
        ],
        "tot": [
         38.5,
@@ -13990,7 +13994,7 @@
      },
      "commence_time": "2027-01-03T21:26:00Z",
      "blend_home_prob": 0.9217,
-     "home_ev_at_best": -0.0228,
+     "home_ev_at_best": -0.0221,
      "away_ev_at_best": -0.0599
     }
    },
@@ -14028,7 +14032,7 @@
     "predicted_clv": -0.0156,
     "grade": "B",
     "grading_version": 2,
-    "hours_before": 43.0,
+    "hours_before": 42.0,
     "consensus_total": 38.41,
     "sharp_total": 37.9
    },
@@ -14174,7 +14178,7 @@
     "injury report not out"
    ],
    "ml_v2_check": [
-    "best price only -2.0% vs sharp books (need 2%)",
+    "best price only -1.9% vs sharp books (need 2%)",
     "model disagrees",
     "price looks like a data error",
     "injury report not out"
@@ -14182,25 +14186,25 @@
    "ml_v2": {
     "side": "home",
     "team": "SF",
-    "price": -1660,
+    "price": -1640,
     "book": "DraftKings",
     "p_sharp": 0.9244,
     "p_model": 0.9039,
     "p_market": 0.908,
-    "p_needed": 0.9432,
-    "ev_sharp": -0.0199,
-    "ev_model": -0.0416,
-    "gap": 0.03518181818181809,
+    "p_needed": 0.9425,
+    "ev_sharp": -0.0192,
+    "ev_model": -0.041,
+    "gap": 0.03452873563218384,
     "verdict": "pass",
     "reasons": [
-     "best price only -2.0% vs sharp books (need 2%)",
+     "best price only -1.9% vs sharp books (need 2%)",
      "model disagrees",
      "price looks like a data error",
      "injury report not out"
     ]
    },
    "ml_v3_check": [
-    "best price only -2.0% vs sharp books (need 2%)",
+    "best price only -1.9% vs sharp books (need 2%)",
     "model disagrees",
     "price looks like a data error",
     "injury report not out"
@@ -14208,18 +14212,18 @@
    "ml_v3": {
     "side": "home",
     "team": "SF",
-    "price": -1660,
+    "price": -1640,
     "book": "DraftKings",
     "p_sharp": 0.9244,
     "p_model": 0.9039,
     "p_market": 0.908,
-    "p_needed": 0.9432,
-    "ev_sharp": -0.0199,
-    "ev_model": -0.0416,
-    "gap": 0.03518181818181809,
+    "p_needed": 0.9425,
+    "ev_sharp": -0.0192,
+    "ev_model": -0.041,
+    "gap": 0.03452873563218384,
     "verdict": "pass",
     "reasons": [
-     "best price only -2.0% vs sharp books (need 2%)",
+     "best price only -1.9% vs sharp books (need 2%)",
      "model disagrees",
      "price looks like a data error",
      "injury report not out"
@@ -14276,7 +14280,7 @@
     "ev_sharp": -0.0041,
     "sharp_total": 37.9,
     "consensus_total": 38.41,
-    "hours_before": 43.0,
+    "hours_before": 42.0,
     "verdict": "pass",
     "reasons": [
      "best under only -0.4% vs the sharp fair total (need +0%)",
@@ -14351,7 +14355,7 @@
     "current_grade": "B"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 9.0,
@@ -14398,8 +14402,8 @@
       "price": -1224,
       "ev": 0.0004,
       "best_book": "draftkings",
-      "best_book_price": -1660,
-      "best_book_ev": -0.0194
+      "best_book_price": -1640,
+      "best_book_ev": -0.0187
      }
     }
    },
@@ -14691,7 +14695,7 @@
         "novig",
         "Novig",
         38.5,
-        100,
+        102,
         -106
        ],
        [
@@ -15227,7 +15231,7 @@
     "predicted_clv": -0.0285,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "consensus_total": 38.25,
     "sharp_total": 38.25
    },
@@ -15467,7 +15471,7 @@
     "ev_sharp": -0.0315,
     "sharp_total": 38.25,
     "consensus_total": 38.25,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "verdict": "pass",
     "reasons": [
      "best under only -3.1% vs the sharp fair total (need +0%)",
@@ -15553,7 +15557,7 @@
     "current_grade": "C"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "away": {
       "quoted_cents": 58.0,
@@ -16477,7 +16481,7 @@
     "predicted_clv": -0.0236,
     "grade": "C",
     "grading_version": 2,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "consensus_total": 45.82,
     "sharp_total": 45.42
    },
@@ -16718,7 +16722,7 @@
     "ev_sharp": -0.0211,
     "sharp_total": 45.42,
     "consensus_total": 45.82,
-    "hours_before": 39.6,
+    "hours_before": 38.6,
     "verdict": "pass",
     "reasons": [
      "best under only -2.1% vs the sharp fair total (need +0%)",
@@ -16803,7 +16807,7 @@
     "team": "Under"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 35.0,
@@ -17167,7 +17171,7 @@
         "prophetx",
         "ProphetX",
         41.5,
-        102,
+        103,
         -106
        ],
        [
@@ -17675,10 +17679,10 @@
     "price": -110,
     "book": "FanDuel",
     "book_key": "fanduel",
-    "predicted_clv": -0.0122,
+    "predicted_clv": -0.0134,
     "grade": "B",
     "grading_version": 2,
-    "hours_before": 70.8,
+    "hours_before": 69.8,
     "consensus_total": 41.36,
     "sharp_total": 41.36
    },
@@ -17689,7 +17693,7 @@
      "price": -105,
      "book": "DraftKings",
      "book_key": "draftkings",
-     "predicted_clv": -0.0664,
+     "predicted_clv": -0.065,
      "grade": "C",
      "grading_version": 2
     },
@@ -17699,7 +17703,7 @@
      "price": -110,
      "book": "FanDuel",
      "book_key": "fanduel",
-     "predicted_clv": -0.0122,
+     "predicted_clv": -0.0134,
      "grade": "B",
      "grading_version": 2
     }
@@ -17710,42 +17714,42 @@
      "draftkings",
      41.5,
      -105,
-     -0.0664
+     -0.065
     ],
     [
      "under",
      "draftkings",
      41.5,
      -115,
-     -0.0258
+     -0.027
     ],
     [
      "over",
      "fanduel",
      41.5,
      -110,
-     -0.0805
+     -0.0794
     ],
     [
      "under",
      "fanduel",
      41.5,
      -110,
-     -0.0122
+     -0.0134
     ],
     [
      "over",
      "espnbet",
      41.5,
      -105,
-     -0.0664
+     -0.065
     ],
     [
      "under",
      "espnbet",
      41.5,
      -115,
-     -0.0258
+     -0.027
     ]
    ],
    "bet_check": [
@@ -17919,7 +17923,7 @@
     "ev_sharp": -0.009,
     "sharp_total": 41.36,
     "consensus_total": 41.36,
-    "hours_before": 70.8,
+    "hours_before": 69.8,
     "verdict": "pass",
     "reasons": [
      "best under only -0.9% vs the sharp fair total (need +0%)",
@@ -18005,7 +18009,7 @@
     "current_grade": "B"
    },
    "exchanges": {
-    "checked_at": "2027-01-02T02:24+00:00",
+    "checked_at": "2027-01-02T03:24+00:00",
     "kalshi": {
      "home": {
       "quoted_cents": 64.0,
@@ -18079,8 +18083,8 @@
       "label": "ProphetX",
       "side": "over",
       "point": 41.5,
-      "price": -100,
-      "ev": -0.0233,
+      "price": 101,
+      "ev": -0.0185,
       "best_book": "draftkings",
       "best_book_price": -105,
       "best_book_ev": -0.0465
@@ -38054,70 +38058,6 @@
   "new": [],
   "checks": [
    {
-    "player": "Geno Smith",
-    "team": "NYJ",
-    "signal": "questionable",
-    "game_id": "2026_17_MIN_NYJ",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2027-01-01T21:24+00:00"
-   },
-   {
-    "player": "Geno Smith",
-    "team": "NYJ",
-    "signal": "questionable",
-    "game_id": "2026_18_NYJ_BUF",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2027-01-01T21:24+00:00"
-   },
-   {
-    "player": "Drew Allar",
-    "team": "PIT",
-    "signal": "will_start",
-    "game_id": "2026_17_PIT_TEN",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2027-01-01T21:24+00:00"
-   },
-   {
-    "player": "Drew Allar",
-    "team": "PIT",
-    "signal": "will_start",
-    "game_id": "2026_18_PIT_BAL",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2027-01-01T21:24+00:00"
-   },
-   {
-    "player": "Geno Smith",
-    "team": "NYJ",
-    "signal": "questionable",
-    "game_id": "2026_17_MIN_NYJ",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2027-01-01T21:24+00:00"
-   },
-   {
-    "player": "Geno Smith",
-    "team": "NYJ",
-    "signal": "questionable",
-    "game_id": "2026_18_NYJ_BUF",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2027-01-01T21:24+00:00"
-   },
-   {
-    "player": "Geno Smith",
-    "team": "NYJ",
-    "signal": "game_time_decision",
-    "game_id": "2026_17_MIN_NYJ",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2027-01-01T21:24+00:00"
-   },
-   {
-    "player": "Geno Smith",
-    "team": "NYJ",
-    "signal": "game_time_decision",
-    "game_id": "2026_18_NYJ_BUF",
-    "reason": "source accuracy below the bar",
-    "seen_at": "2027-01-01T21:24+00:00"
-   },
-   {
     "player": "Stetson Bennett",
     "team": "LA",
     "signal": "suspended",
@@ -42056,7 +41996,7 @@
    "min_precision": 0.95
   }
  },
- "odds_checked_at": "2027-01-02T02:24+00:00",
+ "odds_checked_at": "2027-01-02T03:24+00:00",
  "futures_shop_bets": {
   "track": "futures_shop",
   "mode": "shadow",
@@ -42344,7 +42284,7 @@
     "ev": -0.1379
    }
   },
-  "snapshot": "futures_2027-01-02T0144.json.gz",
+  "snapshot": "futures_2027-01-02T0336.json.gz",
   "record": {
    "graded": 0,
    "wins": 0,
@@ -42380,7 +42320,7 @@
   "new": [],
   "active": [
    {
-    "id": "kmk:KXNFLGAME-27JAN03DENNE-NE:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03DENNE-NE:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42396,12 +42336,12 @@
     "bid_cents": 40,
     "yes_bid": 42.0,
     "yes_ask": 43.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03DENNE-DEN:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03DENNE-DEN:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42417,12 +42357,12 @@
     "bid_cents": 53,
     "yes_bid": 56.00000000000001,
     "yes_ask": 56.99999999999999,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03LARTB-TB:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03LARTB-TB:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42438,12 +42378,12 @@
     "bid_cents": 32,
     "yes_bid": 35.0,
     "yes_ask": 36.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03LARTB-LAR:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03LARTB-LAR:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42459,12 +42399,12 @@
     "bid_cents": 61,
     "yes_bid": 64.0,
     "yes_ask": 65.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN02KCLAC-LAC:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN02KCLAC-LAC:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42480,12 +42420,12 @@
     "bid_cents": 19,
     "yes_bid": 22.0,
     "yes_ask": 23.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN02KCLAC-KC:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN02KCLAC-KC:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42501,12 +42441,12 @@
     "bid_cents": 74,
     "yes_bid": 77.0,
     "yes_ask": 78.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN02WASJAC-WAS:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN02WASJAC-WAS:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42522,12 +42462,12 @@
     "bid_cents": 23,
     "yes_bid": 27.0,
     "yes_ask": 28.000000000000004,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN02WASJAC-JAC:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN02WASJAC-JAC:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42543,12 +42483,12 @@
     "bid_cents": 70,
     "yes_bid": 72.0,
     "yes_ask": 73.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN04HOUGB-HOU:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN04HOUGB-HOU:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42564,12 +42504,12 @@
     "bid_cents": 33,
     "yes_bid": 36.0,
     "yes_ask": 37.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN04HOUGB-GB:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN04HOUGB-GB:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42585,12 +42525,12 @@
     "bid_cents": 60,
     "yes_bid": 63.0,
     "yes_ask": 64.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03DETCHI-DET:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03DETCHI-DET:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42606,12 +42546,12 @@
     "bid_cents": 27,
     "yes_bid": 31.0,
     "yes_ask": 32.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03DETCHI-CHI:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03DETCHI-CHI:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42627,12 +42567,12 @@
     "bid_cents": 66,
     "yes_bid": 68.0,
     "yes_ask": 69.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03LVARI-LV:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03LVARI-LV:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42646,14 +42586,14 @@
     "season": 2026,
     "fair": 0.6965,
     "bid_cents": 66,
-    "yes_bid": 68.0,
-    "yes_ask": 69.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "yes_bid": 69.0,
+    "yes_ask": 70.0,
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03LVARI-ARI:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03LVARI-ARI:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42669,12 +42609,12 @@
     "bid_cents": 27,
     "yes_bid": 30.0,
     "yes_ask": 31.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03MINNYJ-NYJ:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03MINNYJ-NYJ:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42690,12 +42630,12 @@
     "bid_cents": 32,
     "yes_bid": 35.0,
     "yes_ask": 36.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03MINNYJ-MIN:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03MINNYJ-MIN:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42711,12 +42651,12 @@
     "bid_cents": 61,
     "yes_bid": 65.0,
     "yes_ask": 66.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03INDCLE-IND:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03INDCLE-IND:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42732,12 +42672,12 @@
     "bid_cents": 24,
     "yes_bid": 26.0,
     "yes_ask": 27.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03INDCLE-CLE:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03INDCLE-CLE:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42753,12 +42693,12 @@
     "bid_cents": 69,
     "yes_bid": 72.0,
     "yes_ask": 73.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03SEACAR-SEA:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03SEACAR-SEA:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42774,12 +42714,12 @@
     "bid_cents": 62,
     "yes_bid": 65.0,
     "yes_ask": 66.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03SEACAR-CAR:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03SEACAR-CAR:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42795,12 +42735,12 @@
     "bid_cents": 31,
     "yes_bid": 34.0,
     "yes_ask": 35.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03NOATL-NO:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03NOATL-NO:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42816,12 +42756,12 @@
     "bid_cents": 51,
     "yes_bid": 54.0,
     "yes_ask": 55.00000000000001,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03NOATL-ATL:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03NOATL-ATL:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42837,12 +42777,12 @@
     "bid_cents": 42,
     "yes_bid": 45.0,
     "yes_ask": 46.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03PITTEN-TEN:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03PITTEN-TEN:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42858,12 +42798,12 @@
     "bid_cents": 39,
     "yes_bid": 42.0,
     "yes_ask": 43.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03PITTEN-PIT:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03PITTEN-PIT:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42879,12 +42819,12 @@
     "bid_cents": 54,
     "yes_bid": 56.99999999999999,
     "yes_ask": 57.99999999999999,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03NYGDAL-NYG:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03NYGDAL-NYG:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42900,12 +42840,12 @@
     "bid_cents": 38,
     "yes_bid": 41.0,
     "yes_ask": 42.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    },
    {
-    "id": "kmk:KXNFLGAME-27JAN03NYGDAL-DAL:20270102T0234",
+    "id": "kmk:KXNFLGAME-27JAN03NYGDAL-DAL:20270102T0342",
     "track": "kalshi_maker",
     "rules_version": 2,
     "sport": "nfl",
@@ -42921,8 +42861,8 @@
     "bid_cents": 55,
     "yes_bid": 57.99999999999999,
     "yes_ask": 59.0,
-    "posted_at": "2027-01-02T02:34+00:00",
-    "expires_at": "2027-01-02T03:49+00:00",
+    "posted_at": "2027-01-02T03:42+00:00",
+    "expires_at": "2027-01-02T04:57+00:00",
     "status": "active"
    }
   ],
@@ -43906,7 +43846,7 @@
    "rules_version": 2,
    "active": [
     {
-     "id": "kmk:KXNCAAFGAME-27JAN01TEXWAKE-WAKE:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN01TEXWAKE-WAKE:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -43918,16 +43858,16 @@
      "team": "Wake Forest Demon Deacons",
      "kickoff_utc": "2027-01-02T21:00:00+00:00",
      "season": 2026,
-     "fair": 0.3882,
+     "fair": 0.3852,
      "bid_cents": 35,
      "yes_bid": 38.0,
      "yes_ask": 39.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN01TEXWAKE-TEX:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN01TEXWAKE-TEX:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -43939,16 +43879,16 @@
      "team": "Texas Longhorns",
      "kickoff_utc": "2027-01-02T21:00:00+00:00",
      "season": 2026,
-     "fair": 0.6118,
+     "fair": 0.6148,
      "bid_cents": 58,
      "yes_bid": 61.0,
      "yes_ask": 62.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN02ISULSU-LSU:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN02ISULSU-LSU:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -43964,12 +43904,12 @@
      "bid_cents": 67,
      "yes_bid": 68.0,
      "yes_ask": 69.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN02ISULSU-ISU:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN02ISULSU-ISU:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -43985,12 +43925,12 @@
      "bid_cents": 26,
      "yes_bid": 31.0,
      "yes_ask": 32.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN02OHIONDSU-OHIO:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN02OHIONDSU-OHIO:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -44006,12 +43946,12 @@
      "bid_cents": 18,
      "yes_bid": 23.0,
      "yes_ask": 24.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN02OHIONDSU-NDSU:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN02OHIONDSU-NDSU:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -44027,12 +43967,12 @@
      "bid_cents": 75,
      "yes_bid": 77.0,
      "yes_ask": 78.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN02MEMLT-MEM:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN02MEMLT-MEM:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -44046,14 +43986,14 @@
      "season": 2026,
      "fair": 0.8088,
      "bid_cents": 77,
-     "yes_bid": 80.0,
-     "yes_ask": 81.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "yes_bid": 81.0,
+     "yes_ask": 82.0,
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN02MEMLT-LT:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN02MEMLT-LT:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -44069,12 +44009,12 @@
      "bid_cents": 16,
      "yes_bid": 18.0,
      "yes_ask": 19.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN02OKLAWIS-WIS:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN02OKLAWIS-WIS:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -44086,16 +44026,16 @@
      "team": "Wisconsin Badgers",
      "kickoff_utc": "2027-01-02T17:00:00+00:00",
      "season": 2026,
-     "fair": 0.4733,
-     "bid_cents": 44,
+     "fair": 0.4592,
+     "bid_cents": 42,
      "yes_bid": 47.0,
      "yes_ask": 48.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     },
     {
-     "id": "kmk:KXNCAAFGAME-27JAN02OKLAWIS-OKLA:20270102T0234",
+     "id": "kmk:KXNCAAFGAME-27JAN02OKLAWIS-OKLA:20270102T0342",
      "track": "kalshi_maker",
      "rules_version": 2,
      "sport": "cfb",
@@ -44107,12 +44047,12 @@
      "team": "Oklahoma Sooners",
      "kickoff_utc": "2027-01-02T17:00:00+00:00",
      "season": 2026,
-     "fair": 0.5267,
-     "bid_cents": 49,
+     "fair": 0.5408,
+     "bid_cents": 51,
      "yes_bid": 52.0,
-     "yes_ask": 54.0,
-     "posted_at": "2027-01-02T02:34+00:00",
-     "expires_at": "2027-01-02T03:49+00:00",
+     "yes_ask": 53.0,
+     "posted_at": "2027-01-02T03:42+00:00",
+     "expires_at": "2027-01-02T04:57+00:00",
      "status": "active"
     }
    ],
