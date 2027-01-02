@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T07:34+00:00",
+ "generated_at": "2027-01-02T08:02+00:00",
  "season": 2026,
- "odds_checked_at": "2027-01-02T07:33+00:00",
+ "odds_checked_at": "2027-01-02T08:02+00:00",
  "model": {
   "n_games_fit": 5292,
   "note": "Model spreads are display only (no model rule passed its holdout). College bets come only from price rules: shop-vs-sharp (spreads, totals, moneylines vs Pinnacle) and the moneyline price track."
@@ -27,15 +27,11 @@
    "model_total": 34.9,
    "model_home_prob": 0.433,
    "odds": {
-    "spread": 1.5,
+    "spread": 1.25,
     "total": 38.5,
-    "home_prob": 0.4789,
-    "n_books": 20,
-    "pinnacle": {
-     "spread": 2.0,
-     "home_prob": 0.471,
-     "total": 38.0
-    },
+    "home_prob": 0.4885,
+    "n_books": 18,
+    "pinnacle": {},
     "best_ml": {
      "home": {
       "price": 100,
@@ -49,13 +45,13 @@
     "best_spread": {
      "home": {
       "point": 1.5,
-      "price": -110,
-      "book": "theScore Bet"
+      "price": -112,
+      "book": "FanDuel"
      },
      "away": {
       "point": -1.5,
-      "price": -108,
-      "book": "FanDuel"
+      "price": -102,
+      "book": "DraftKings"
      }
     },
     "best_total": {
@@ -75,23 +71,23 @@
      "spread": {
       "home": {
        "point": 1.5,
-       "price": -110,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0395,
-       "grade": "C",
-       "p_win": 0.5031,
-       "p_push": 0.0
+       "price": -112,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": null,
+       "grade": null,
+       "p_win": null,
+       "p_push": null
       },
       "away": {
        "point": -1.5,
-       "price": -108,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.043,
-       "grade": "C",
-       "p_win": 0.4969,
-       "p_push": 0.0
+       "price": -102,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": null,
+       "grade": null,
+       "p_win": null,
+       "p_push": null
       }
      },
      "ml": {
@@ -100,54 +96,48 @@
        "price": 100,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0579,
-       "grade": "C",
-       "p_win": 0.471,
-       "p_push": 0.0
+       "edge": null,
+       "grade": null,
+       "p_win": null,
+       "p_push": null
       },
       "away": {
        "point": null,
        "price": -115,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0111,
-       "grade": "C",
-       "p_win": 0.529,
-       "p_push": 0.0
+       "edge": null,
+       "grade": null,
+       "p_win": null,
+       "p_push": null
       }
      },
      "total": {
       "over": {
        "point": 38.5,
-       "price": -105,
-       "book": "theScore Bet",
-       "book_key": "espnbet",
-       "edge": -0.0372,
-       "grade": "C",
-       "p_win": 0.4932,
-       "p_push": 0.0
+       "price": -106,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": null,
+       "grade": null,
+       "p_win": null,
+       "p_push": null
       },
       "under": {
        "point": 38.5,
        "price": -114,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0486,
-       "grade": "C",
-       "p_win": 0.5068,
-       "p_push": 0.0
+       "edge": null,
+       "grade": null,
+       "p_win": null,
+       "p_push": null
       }
      }
     },
-    "sharp": {
-     "mu_m": -0.84,
-     "pin_spread": 2.0,
-     "mu_t": 38.21,
-     "pin_total": 38.0,
-     "q_ml": 0.47
-    }
+    "sharp": {}
    },
-   "gap": -1.2,
+   "gap": -1.5,
    "total_gap": -3.6,
    "news": {
     "home": [
@@ -613,6 +603,27 @@
     ],
     "away": [
      {
+      "seen_at": "2027-01-02T08:02+00:00",
+      "published": "2027-01-02T06:14+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/texas-steve-sarkisian-sees-silver-061428676.html",
+      "title": "Texas\u2019 Steve Sarkisian Sees Silver Lining in Rose Bowl Postponement",
+      "team": "Texas",
+      "category": "weather_or_logistics",
+      "summary": "Rose Bowl Game postponed to Jan. 2, coach sees silver lining.",
+      "player": null,
+      "direction": "unclear",
+      "game_week_relevant": true,
+      "certainty": 0.7,
+      "quote": "postpone the Rose Bowl Game for Jan. 2",
+      "line_move": null,
+      "verify": {
+       "roster": "no_player",
+       "team_verified": "Texas"
+      },
+      "kind": "cx"
+     },
+     {
       "seen_at": "2027-01-02T06:36+00:00",
       "published": "2027-01-02T03:55+00:00",
       "source": "google_cfb_logistics",
@@ -626,27 +637,6 @@
       "game_week_relevant": true,
       "certainty": 1.0,
       "quote": "Rose Bowl postponed due to weather, Texas football to play Wake Forest on Saturday",
-      "line_move": null,
-      "verify": {
-       "roster": "no_player",
-       "team_verified": "Texas"
-      },
-      "kind": "cx"
-     },
-     {
-      "seen_at": "2027-01-02T05:34+00:00",
-      "published": "2027-01-02T02:25+00:00",
-      "source": "google_cfb_depth",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1pMZDNNMk9zY0E1QkRTdG9oQ3R5NHEyTWk0VVdSMk42bkIyOEJOeVZBSXpIc2NpLTdrZDY0Slp0RFUxMlNpUVdYZV9uNzY3YTlqQ3VmMS0wSFJCSGlGNDBpZy1CWTJ2X3JXdEhWVXpWNnlMT2J1WGdCZWtybEU3YTdidk9XNkQyYldJ?oc=5",
-      "title": "Rose Bowl Postponed for First Time in History After Floods: New Texas-Wake Forest Kickoff Time, TV, Tickets - International Business Times Australia",
-      "team": "Texas",
-      "category": "weather_or_logistics",
-      "summary": "Rose Bowl postponed for first time in history after floods; Texas opponent is Wake Forest not No. 5 opponent.",
-      "player": null,
-      "direction": "unclear",
-      "game_week_relevant": true,
-      "certainty": 0.9,
-      "quote": "Rose Bowl Postponed for First Time in History After Floods",
       "line_move": null,
       "verify": {
        "roster": "no_player",
@@ -760,7 +750,7 @@
    "odds": {
     "spread": 13.5,
     "total": 54.5,
-    "home_prob": 0.182,
+    "home_prob": 0.18,
     "n_books": 20,
     "pinnacle": {
      "spread": 14.0,
@@ -1140,7 +1130,7 @@
    "odds": {
     "spread": -6.5,
     "total": 53.0,
-    "home_prob": 0.699,
+    "home_prob": 0.6984,
     "n_books": 20,
     "pinnacle": {
      "spread": -6.5,
