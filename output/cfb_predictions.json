@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T03:42+00:00",
+ "generated_at": "2027-01-02T04:34+00:00",
  "season": 2026,
- "odds_checked_at": "2027-01-02T03:41+00:00",
+ "odds_checked_at": "2027-01-02T04:33+00:00",
  "model": {
   "n_games_fit": 5292,
   "note": "Model spreads are display only (no model rule passed its holdout). College bets come only from price rules: shop-vs-sharp (spreads, totals, moneylines vs Pinnacle) and the moneyline price track."
@@ -29,20 +29,20 @@
    "odds": {
     "spread": 1.5,
     "total": 38.5,
-    "home_prob": 0.4661,
+    "home_prob": 0.4671,
     "n_books": 20,
     "pinnacle": {
      "spread": 2.0,
-     "home_prob": 0.4592,
+     "home_prob": 0.471,
      "total": 38.0
     },
     "best_ml": {
      "home": {
-      "price": 110,
-      "book": "DraftKings"
+      "price": 105,
+      "book": "theScore Bet"
      },
      "away": {
-      "price": -115,
+      "price": -118,
       "book": "FanDuel"
      }
     },
@@ -78,9 +78,9 @@
        "price": -108,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0544,
+       "edge": -0.0311,
        "grade": "C",
-       "p_win": 0.491,
+       "p_win": 0.5031,
        "p_push": 0.0
       },
       "away": {
@@ -88,31 +88,31 @@
        "price": -108,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0196,
+       "edge": -0.043,
        "grade": "C",
-       "p_win": 0.509,
+       "p_win": 0.4969,
        "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": 110,
-       "book": "DraftKings",
-       "book_key": "draftkings",
-       "edge": -0.0357,
+       "price": 105,
+       "book": "theScore Bet",
+       "book_key": "espnbet",
+       "edge": -0.0344,
        "grade": "C",
-       "p_win": 0.4592,
+       "p_win": 0.471,
        "p_push": 0.0
       },
       "away": {
        "point": null,
-       "price": -115,
+       "price": -118,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": 0.0111,
-       "grade": "B",
-       "p_win": 0.5408,
+       "edge": -0.0227,
+       "grade": "C",
+       "p_win": 0.529,
        "p_push": 0.0
       }
      },
@@ -122,9 +122,9 @@
        "price": -105,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0352,
+       "edge": -0.0372,
        "grade": "C",
-       "p_win": 0.4942,
+       "p_win": 0.4932,
        "p_push": 0.0
       },
       "under": {
@@ -132,19 +132,19 @@
        "price": -114,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0504,
+       "edge": -0.0486,
        "grade": "C",
-       "p_win": 0.5058,
+       "p_win": 0.5068,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": -1.34,
+     "mu_m": -0.84,
      "pin_spread": 2.0,
-     "mu_t": 38.25,
+     "mu_t": 38.21,
      "pin_total": 38.0,
-     "q_ml": 0.46
+     "q_ml": 0.47
     }
    },
    "gap": -1.2,
@@ -216,6 +216,27 @@
     ],
     "away": [
      {
+      "seen_at": "2027-01-02T04:33+00:00",
+      "published": "2027-01-02T03:37+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/oklahoma-missing-six-key-players-033743652.html",
+      "title": "Oklahoma Missing Six Key Players for Citrus Bowl Against Wisconsin",
+      "team": "Oklahoma",
+      "category": "depth_chart_change",
+      "summary": "Oklahoma missing six key players for Citrus Bowl due to NFL Draft opt-outs and injuries, forcing reliance on unproven depth against Wisconsin.",
+      "player": null,
+      "direction": "hurts",
+      "game_week_relevant": true,
+      "certainty": 0.9,
+      "quote": "NFL Draft opt-outs and injuries leave the Sooners shorthanded in Orlando, forcing Brent Venables to rely on unproven depth",
+      "line_move": null,
+      "verify": {
+       "roster": "no_player",
+       "team_verified": "Oklahoma"
+      },
+      "kind": "cx"
+     },
+     {
       "seen_at": "2027-01-02T02:34+00:00",
       "published": "2027-01-01T21:42+00:00",
       "source": "google_cfb_injury",
@@ -229,27 +250,6 @@
       "game_week_relevant": true,
       "certainty": 0.85,
       "quote": "Oklahoma shorthanded vs. Wisconsin",
-      "line_move": null,
-      "verify": {
-       "roster": "no_player",
-       "team_verified": "Oklahoma"
-      },
-      "kind": "cx"
-     },
-     {
-      "seen_at": "2027-01-01T19:33+00:00",
-      "published": "2027-01-01T19:00+00:00",
-      "source": "yahoo_cfb",
-      "link": "https://sports.yahoo.com/college-football/articles/brent-venables-reveals-oklahoma-without-190030007.html",
-      "title": "Brent Venables reveals Oklahoma will be without several key starters",
-      "team": "Oklahoma",
-      "category": "depth_chart_change",
-      "summary": "Nearly half of Oklahoma's defense will make its first start, testing depth at multiple positions.",
-      "player": null,
-      "direction": "hurts",
-      "game_week_relevant": true,
-      "certainty": 0.85,
-      "quote": "nearly half of Oklahoma's defense will make its first start, testing the Sooners' depth",
       "line_move": null,
       "verify": {
        "roster": "no_player",
@@ -367,7 +367,7 @@
     "n_books": 20,
     "pinnacle": {
      "spread": 3.0,
-     "home_prob": 0.3852,
+     "home_prob": 0.3801,
      "total": 49.5
     },
     "best_ml": {
@@ -412,9 +412,9 @@
        "price": -118,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0303,
+       "edge": -0.0402,
        "grade": "C",
-       "p_win": 0.5249,
+       "p_win": 0.5195,
        "p_push": 0.0
       },
       "away": {
@@ -422,9 +422,9 @@
        "price": 100,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0497,
+       "edge": -0.039,
        "grade": "C",
-       "p_win": 0.4751,
+       "p_win": 0.4805,
        "p_push": 0.0
       }
      },
@@ -434,9 +434,9 @@
        "price": 154,
        "book": "DraftKings",
        "book_key": "draftkings",
-       "edge": -0.0216,
+       "edge": -0.0345,
        "grade": "C",
-       "p_win": 0.3852,
+       "p_win": 0.3801,
        "p_push": 0.0
       },
       "away": {
@@ -444,9 +444,9 @@
        "price": -166,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0148,
+       "edge": -0.0067,
        "grade": "C",
-       "p_win": 0.6148,
+       "p_win": 0.6199,
        "p_push": 0.0
       }
      },
@@ -474,11 +474,11 @@
      }
     },
     "sharp": {
-     "mu_m": -3.35,
+     "mu_m": -3.57,
      "pin_spread": 3.0,
      "mu_t": 49.67,
      "pin_total": 49.5,
-     "q_ml": 0.39
+     "q_ml": 0.38
     }
    },
    "gap": -1.5,
@@ -613,19 +613,19 @@
     ],
     "away": [
      {
-      "seen_at": "2027-01-02T03:41+00:00",
-      "published": "2027-01-02T01:56+00:00",
-      "source": "google_cfb_logistics",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1c1RHkyalBNZzJ2SnJCd0lDUTdSalhoRTRGaTlyYWpwQVZsdkMyRE05RVhrbXUweVM3N0hDUmg0REJoMXNBM0RtaHRiQW4xZzNVMXRZQ1RyNGs4RFlmQWZYOHR3anhhYk1yakk0Z2dKZnRVNEtDUVBmMGNLemFzM0dOMi1ROWljc0ltSjZId3p2cWVMVDRMc2w0WERjLVhLcGh5SHZmZTRFMTRqZXFlaGRzcWFlby1x?oc=5",
-      "title": "Texas-Wake Forest CFP matchup at Rose Bowl postponed due to inclement weather in LA area - Dallas News",
+      "seen_at": "2027-01-02T04:33+00:00",
+      "published": "2027-01-02T04:06+00:00",
+      "source": "yahoo_cfb",
+      "link": "https://sports.yahoo.com/college-football/articles/texas-faces-unusual-college-football-040616025.html",
+      "title": "Texas Faces Unusual College Football Playoff Situation Following Georgia\u2019s Victory",
       "team": "Texas",
       "category": "kickoff_time_or_venue_change",
-      "summary": "Texas-Wake Forest CFP matchup at Rose Bowl postponed due to inclement weather in LA area.",
+      "summary": "Texas vs. Wake Forest Rose Bowl quarterfinal rescheduled from New Year's Day to Saturday due to severe weather and flooding concerns in Southern California.",
       "player": null,
       "direction": "unclear",
       "game_week_relevant": true,
-      "certainty": 0.95,
-      "quote": "Texas-Wake Forest CFP matchup at Rose Bowl postponed due to inclement weather in LA area",
+      "certainty": 1.0,
+      "quote": "game was originally scheduled for New Year's Day but was postponed due to severe weather and flooding concerns in Southern California",
       "line_move": null,
       "verify": {
        "roster": "no_player",
@@ -758,7 +758,7 @@
    "model_total": 57.3,
    "model_home_prob": 0.443,
    "odds": {
-    "spread": 13.0,
+    "spread": 13.5,
     "total": 54.5,
     "home_prob": 0.1911,
     "n_books": 20,
@@ -780,13 +780,13 @@
     "best_spread": {
      "home": {
       "point": 13.5,
-      "price": -110,
-      "book": "FanDuel"
+      "price": -105,
+      "book": "theScore Bet"
      },
      "away": {
-      "point": -12.5,
-      "price": -112,
-      "book": "DraftKings"
+      "point": -13.5,
+      "price": -110,
+      "book": "FanDuel"
      }
     },
     "best_total": {
@@ -806,22 +806,22 @@
      "spread": {
       "home": {
        "point": 13.5,
-       "price": -110,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.0412,
+       "price": -105,
+       "book": "theScore Bet",
+       "book_key": "espnbet",
+       "edge": -0.0195,
        "grade": "C",
        "p_win": 0.5022,
        "p_push": 0.0
       },
       "away": {
-       "point": -12.5,
-       "price": -112,
-       "book": "DraftKings",
-       "book_key": "draftkings",
-       "edge": -0.0327,
+       "point": -13.5,
+       "price": -110,
+       "book": "FanDuel",
+       "book_key": "fanduel",
+       "edge": -0.0497,
        "grade": "C",
-       "p_win": 0.511,
+       "p_win": 0.4978,
        "p_push": 0.0
       }
      },
@@ -878,7 +878,7 @@
      "q_ml": 0.19
     }
    },
-   "gap": 10.7,
+   "gap": 11.2,
    "total_gap": 2.8,
    "news": {
     "home": [
@@ -951,16 +951,16 @@
    "odds": {
     "spread": -10.0,
     "total": 43.5,
-    "home_prob": 0.7822,
+    "home_prob": 0.7798,
     "n_books": 19,
     "pinnacle": {
-     "spread": -10.5,
-     "home_prob": 0.7862,
+     "spread": -9.5,
+     "home_prob": 0.7774,
      "total": 44.0
     },
     "best_ml": {
      "home": {
-      "price": -400,
+      "price": -385,
       "book": "FanDuel"
      },
      "away": {
@@ -971,7 +971,7 @@
     "best_spread": {
      "home": {
       "point": -10.0,
-      "price": -112,
+      "price": -110,
       "book": "DraftKings"
      },
      "away": {
@@ -997,12 +997,12 @@
      "spread": {
       "home": {
        "point": -10.5,
-       "price": 100,
+       "price": 102,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0134,
+       "edge": -0.0401,
        "grade": "C",
-       "p_win": 0.4933,
+       "p_win": 0.4752,
        "p_push": 0.0
       },
       "away": {
@@ -1010,21 +1010,21 @@
        "price": -115,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0527,
+       "edge": -0.0188,
        "grade": "C",
-       "p_win": 0.5067,
+       "p_win": 0.5248,
        "p_push": 0.0
       }
      },
      "ml": {
       "home": {
        "point": null,
-       "price": -400,
+       "price": -385,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.0173,
+       "edge": -0.0206,
        "grade": "C",
-       "p_win": 0.7862,
+       "p_win": 0.7774,
        "p_push": 0.0
       },
       "away": {
@@ -1032,9 +1032,9 @@
        "price": 320,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.102,
+       "edge": -0.0653,
        "grade": "C",
-       "p_win": 0.2138,
+       "p_win": 0.2226,
        "p_push": 0.0
       }
      },
@@ -1044,9 +1044,9 @@
        "price": -110,
        "book": "theScore Bet",
        "book_key": "espnbet",
-       "edge": -0.0356,
+       "edge": -0.0378,
        "grade": "C",
-       "p_win": 0.5051,
+       "p_win": 0.504,
        "p_push": 0.0
       },
       "under": {
@@ -1054,19 +1054,19 @@
        "price": -108,
        "book": "FanDuel",
        "book_key": "fanduel",
-       "edge": -0.047,
+       "edge": -0.0447,
        "grade": "C",
-       "p_win": 0.4949,
+       "p_win": 0.496,
        "p_push": 0.0
       }
      }
     },
     "sharp": {
-     "mu_m": 11.66,
-     "pin_spread": -10.5,
-     "mu_t": 43.14,
+     "mu_m": 10.95,
+     "pin_spread": -9.5,
+     "mu_t": 43.1,
      "pin_total": 44.0,
-     "q_ml": 0.79
+     "q_ml": 0.78
     }
    },
    "gap": -2.2,
@@ -1139,7 +1139,7 @@
    "model_home_prob": 0.903,
    "odds": {
     "spread": -6.5,
-    "total": 52.75,
+    "total": 52.5,
     "home_prob": 0.699,
     "n_books": 20,
     "pinnacle": {
@@ -1229,13 +1229,13 @@
      },
      "total": {
       "over": {
-       "point": 52.5,
-       "price": -114,
-       "book": "FanDuel",
-       "book_key": "fanduel",
-       "edge": -0.049,
+       "point": 53.5,
+       "price": -105,
+       "book": "DraftKings",
+       "book_key": "draftkings",
+       "edge": -0.0401,
        "grade": "C",
-       "p_win": 0.5066,
+       "p_win": 0.4917,
        "p_push": 0.0
       },
       "under": {
@@ -1259,7 +1259,7 @@
     }
    },
    "gap": 14.3,
-   "total_gap": -3.2,
+   "total_gap": -3.0,
    "news": {
     "home": [
      {
